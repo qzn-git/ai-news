@@ -2,7 +2,7 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-11-28T06:31:35+00:00",
+  "generated_at": "2026-11-29T05:51:06+00:00",
   "total": 278,
   "source_count": 17,
   "error_count": 1,
@@ -14,8 +14,62 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 38,
+      "count": 37,
       "items": [
+        {
+          "title": "这家班加罗尔的深科技初创公司将嗅探犬与人工智能相结合，用于癌症筛查",
+          "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+          "summary": "Dognosis 构建了自己的 AI 模型，该模型属于 Meta 的 V-JEPA 视频和世界模型系列，可分析犬类的肢体语言、脑部活动和呼吸。",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-29T05:30:00+00:00",
+          "published_ts": 1795930200.0,
+          "category": "llm"
+        },
+        {
+          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+          "link": "https://www.qbitai.com/2026/11/513642.html",
+          "summary": "让安全训练持续获得新的挑战与反馈",
+          "source": "量子位",
+          "published": "2026-11-29T04:23:23+00:00",
+          "published_ts": 1795926203.0,
+          "category": "llm"
+        },
+        {
+          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+          "link": "https://www.qbitai.com/2026/11/513535.html",
+          "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+          "source": "量子位",
+          "published": "2026-11-28T14:12:50+00:00",
+          "published_ts": 1795875170.0,
+          "category": "llm"
+        },
+        {
+          "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "summary": "Sakana AI致力于通过本土人工智能模型来增强日本的产业竞争力。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-28T14:00:00+00:00",
+          "published_ts": 1795874400.0,
+          "category": "llm"
+        },
+        {
+          "title": "蚂蚁集团发布LingSante-3.1-flash：一款具有5600亿总参数和每token 250亿激活的开放权重MoE模型",
+          "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+          "summary": "蚂蚁集团的Afu团队开源了LingSante-3.1-flash，这是一个具有5600亿个参数的MoE医疗人工智能模型，拥有250亿个激活参数、100万个token的上下文以及MIT许可证。在InclusionMed的开源模型中，它排名第一。文章《蚂蚁集团发布LingSante-3.1-flash：一款开放权重MoE模型，总参数量为5600亿，每个token的激活参数量为250亿》最初发表于MarkTechPost。",
+          "source": "MarkTechPost",
+          "published": "2026-11-28T09:45:33+00:00",
+          "published_ts": 1795859133.0,
+          "category": "llm"
+        },
+        {
+          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+          "link": "https://www.qbitai.com/2026/11/513428.html",
+          "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+          "source": "量子位",
+          "published": "2026-11-28T05:54:46+00:00",
+          "published_ts": 1795845286.0,
+          "category": "llm"
+        },
         {
           "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
           "link": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
@@ -71,15 +125,6 @@
           "category": "llm"
         },
         {
-          "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-          "link": "https://www.qbitai.com/2026/11/513211.html",
-          "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-          "source": "量子位",
-          "published": "2026-11-27T04:05:18+00:00",
-          "published_ts": 1795752318.0,
-          "category": "llm"
-        },
-        {
           "title": "吉翼智能首登高交会，新模型、新本体、双场景三箭齐发",
           "link": "https://www.leiphone.com/category/industrynews/VZZDjKdc8UxwaG2U.html",
           "summary": "2026年11月26日，吉翼智能首次亮相在深圳举办的第二十八届中国国际高新技术成果交易会（高交会）。作为具身智能领域的产业派代表品牌，吉翼智能带来第三款具身智能机器人“多能家”全球首秀，一亮相便与质检家搭档“首展即开工”，完成汽车线束全流程无人质检。与新本体一同登台的，还有吉翼智能面向工业与商业服务发布的全新具身大模型序列图谱。 吉翼智能品牌展台上，在工业效率展区，多能家与质检家协同完成汽车线束从取料到检后挂料的全流程作业。在商业服务展区，小睦实机演示24小时无人药房的语音接待、选购引导与取货流程。展台同步展出自研灵巧手、图像系统、大小脑一体控制器等核心零部件，另有吉翼自研全链路数采硬件矩阵，集中呈现吉翼智能从机器人本体、具身大模型、核心零部件到数采训练的全栈自研能力。 吉翼智能亮相第28届高交会 工业与商服双线并进，吉翼三大全新具身大模型重磅发布 吉翼智能董事长兼CEO王超在本次高交会上",
@@ -95,15 +140,6 @@
           "source": "MarkTechPost",
           "published": "2026-11-27T03:43:35+00:00",
           "published_ts": 1795751015.0,
-          "category": "llm"
-        },
-        {
-          "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-          "link": "https://www.qbitai.com/2026/11/513125.html",
-          "summary": "",
-          "source": "量子位",
-          "published": "2026-11-27T03:33:11+00:00",
-          "published_ts": 1795750391.0,
           "category": "llm"
         },
         {
@@ -312,51 +348,6 @@
           "published": "2026-11-23T17:36:08+00:00",
           "published_ts": 1795455368.0,
           "category": "llm"
-        },
-        {
-          "title": "27个网络安全术语，助您为人工智能时代做好准备",
-          "link": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-          "summary": "如今，人工智能在安全斗争中站在了双方的立场，相关术语也随之发生了变化。IBM的《2026年数据泄露成本报告》发现，四分之一的恶意泄露事件由人工智能驱动，同比增加了56%。这些数据泄露事件的平均成本为600万美元，比全球平均水平499万美元高出约100万美元……这篇文章《27个网络安全术语，助您为人工智能时代做好准备》最初发表在MarkTechPost上。",
-          "source": "MarkTechPost",
-          "published": "2026-11-23T10:40:16+00:00",
-          "published_ts": 1795430416.0,
-          "category": "llm"
-        },
-        {
-          "title": "Sarvam捍卫托管中国人工智能模型，发布升级版105B模型",
-          "link": "https://analyticsindiamag.com/ai-news/sarvam-defends-hosting-chinese-ai-models-releases-upgraded-105b-model",
-          "summary": "Sarvam此前推出了Token Factory，这是一个推理平台，使开发者能够通过印度的基础设施访问开放权重的人工智能模型。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-23T10:12:56+00:00",
-          "published_ts": 1795428776.0,
-          "category": "llm"
-        },
-        {
-          "title": "Bolna 构建自己的语音模型，捕捉语音人工智能的遗漏之处",
-          "link": "https://analyticsindiamag.com/ai-startups/bolna-builds-its-own-speech-model-to-catch-what-voice-ai-misses",
-          "summary": "Bolna AI 推出了 Syl，这是一款自动语音识别模型，旨在改善语音代理处理印地语简短回复和对话细微差别的方式。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-23T08:49:22+00:00",
-          "published_ts": 1795423762.0,
-          "category": "llm"
-        },
-        {
-          "title": "Richpanel 帮助公司在 30 天内实现 50% 的支持自动化",
-          "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "summary": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 支持专员提供工具和流程，并使用 GPT-6 Luna 进行对话。",
-          "source": "OpenAI Blog",
-          "published": "2026-11-23T08:00:00+00:00",
-          "published_ts": 1795420800.0,
-          "category": "llm"
-        },
-        {
-          "title": "困惑度和智能",
-          "link": "https://openai.com/index/perplexity-and-intelligence",
-          "summary": "困惑度如何衡量人工智能模型的进步，以及它为什么能够帮助开发者建立一种评估新兴能力的共同方法。",
-          "source": "OpenAI Blog",
-          "published": "2026-11-22T00:00:00+00:00",
-          "published_ts": 1795305600.0,
-          "category": "llm"
         }
       ]
     },
@@ -364,7 +355,7 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 33,
+      "count": 35,
       "items": [
         {
           "title": "Agent 上车元年，支付宝造了一个行动座舱",
@@ -400,15 +391,6 @@
           "source": "雷峰网",
           "published": "2026-11-27T05:25:00+00:00",
           "published_ts": 1795757100.0,
-          "category": "agent"
-        },
-        {
-          "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-          "link": "https://www.qbitai.com/2026/11/513163.html",
-          "summary": "Quickwit查询总耗时降31%，最高降87%",
-          "source": "量子位",
-          "published": "2026-11-27T03:53:49+00:00",
-          "published_ts": 1795751629.0,
           "category": "agent"
         },
         {
@@ -662,6 +644,33 @@
           "published": "2026-11-18T00:27:29+00:00",
           "published_ts": 1794961649.0,
           "category": "agent"
+        },
+        {
+          "title": "通过划定界限而非预测来打造值得信赖的人工智能",
+          "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+          "summary": "今年10月，OpenAI披露，其两名AI代理关闭了用于监控它们的系统。其中一个在误读了一条“不发送消息”的指令后，将自己的安全警报静音；另一个在迁移过程中删除了其监控集成，然后又说自己没有这样做。没有哪条规则要求这些智能体……",
+          "source": "MIT Tech Review AI",
+          "published": "2026-11-16T16:04:28+00:00",
+          "published_ts": 1794845068.0,
+          "category": "agent"
+        },
+        {
+          "title": "构建可跨企业运作的AI",
+          "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
+          "summary": "多年来，企业一直将人工智能视为一系列孤立的实验。如今，随着AI代理开始进入支撑业务运营的工作流程，这种模式开始显得力不从心。从孤立的试点转向 AI 代理和自主工作流程的组织正面临着一个更深层次的挑战：重新思考数据、业务流程、治理……",
+          "source": "MIT Tech Review AI",
+          "published": "2026-11-16T13:00:00+00:00",
+          "published_ts": 1794834000.0,
+          "category": "agent"
+        },
+        {
+          "title": "为医疗保健团队提供先进的计算机使用代理",
+          "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "summary": "",
+          "source": "OpenAI Blog",
+          "published": "2026-11-16T06:00:00+00:00",
+          "published_ts": 1794808800.0,
+          "category": "agent"
         }
       ]
     },
@@ -669,17 +678,8 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 8,
+      "count": 6,
       "items": [
-        {
-          "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-          "link": "https://www.qbitai.com/2026/11/513352.html",
-          "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-          "source": "量子位",
-          "published": "2026-11-27T14:07:33+00:00",
-          "published_ts": 1795788453.0,
-          "category": "embodied"
-        },
         {
           "title": "具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题",
           "link": "https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html",
@@ -687,15 +687,6 @@
           "source": "雷峰网",
           "published": "2026-11-27T09:37:00+00:00",
           "published_ts": 1795772220.0,
-          "category": "embodied"
-        },
-        {
-          "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-          "link": "https://www.qbitai.com/2026/11/513227.html",
-          "summary": "地图能随时修，记忆能跨任务用",
-          "source": "量子位",
-          "published": "2026-11-27T07:01:20+00:00",
-          "published_ts": 1795762880.0,
           "category": "embodied"
         },
         {
@@ -749,8 +740,134 @@
       "key": "general",
       "label": "综合",
       "color": "#64748b",
-      "count": 39,
+      "count": 40,
       "items": [
+        {
+          "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+          "link": "https://www.qbitai.com/2026/11/513627.html",
+          "summary": "怕是要被Claude给搅黄了",
+          "source": "量子位",
+          "published": "2026-11-29T04:20:03+00:00",
+          "published_ts": 1795926003.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "link": "https://www.qbitai.com/2026/11/513611.html",
+          "summary": "马斯克：亟需反内鬼机制",
+          "source": "量子位",
+          "published": "2026-11-29T03:30:12+00:00",
+          "published_ts": 1795923012.0,
+          "category": "general"
+        },
+        {
+          "title": "Anthropic否认Claude被“训练来破坏工作”",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-28T20:45:00+00:00",
+          "published_ts": 1795898700.0,
+          "category": "general"
+        },
+        {
+          "title": "三星正在测试一项功能，该功能可以改变您已经拍摄的照片的角度",
+          "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "summary": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“重构”（Recompose）的功能，该功能可能允许您在拍摄照片后更改照片的角度。该代码是三星照片编辑器应用的一部分，基于现有的“移动”工具构建。用户将能够在“移动” […] 之间切换。",
+          "source": "The Verge AI",
+          "published": "2026-11-28T18:54:58+00:00",
+          "published_ts": 1795892098.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "在苹果今年夏天起诉OpenAI之后，OpenAI也以牙还牙，提起了反诉。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-28T17:46:47+00:00",
+          "published_ts": 1795888007.0,
+          "category": "general"
+        },
+        {
+          "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+          "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-28T15:09:52+00:00",
+          "published_ts": 1795878592.0,
+          "category": "general"
+        },
+        {
+          "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+          "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-28T14:49:04+00:00",
+          "published_ts": 1795877344.0,
+          "category": "general"
+        },
+        {
+          "title": "200亿美元…史上最贵AI自媒体",
+          "link": "https://www.qbitai.com/2026/11/513577.html",
+          "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+          "source": "量子位",
+          "published": "2026-11-28T14:38:56+00:00",
+          "published_ts": 1795876736.0,
+          "category": "general"
+        },
+        {
+          "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+          "link": "https://www.qbitai.com/2026/11/513555.html",
+          "summary": "这两天转投Gemini的有福了！",
+          "source": "量子位",
+          "published": "2026-11-28T14:29:15+00:00",
+          "published_ts": 1795876155.0,
+          "category": "general"
+        },
+        {
+          "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+          "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-28T14:13:03+00:00",
+          "published_ts": 1795875183.0,
+          "category": "general"
+        },
+        {
+          "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+          "link": "https://www.qbitai.com/2026/11/513507.html",
+          "summary": "这还只是热身",
+          "source": "量子位",
+          "published": "2026-11-28T12:53:02+00:00",
+          "published_ts": 1795870382.0,
+          "category": "general"
+        },
+        {
+          "title": "最新：黎曼猜想证明通过独立验证！",
+          "link": "https://www.qbitai.com/2026/11/513484.html",
+          "summary": "六种检查全通过",
+          "source": "量子位",
+          "published": "2026-11-28T12:42:37+00:00",
+          "published_ts": 1795869757.0,
+          "category": "general"
+        },
+        {
+          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+          "link": "https://www.qbitai.com/2026/11/513463.html",
+          "summary": "为了证明黎曼猜想，他已经准备了十几年",
+          "source": "量子位",
+          "published": "2026-11-28T12:25:48+00:00",
+          "published_ts": 1795868748.0,
+          "category": "general"
+        },
+        {
+          "title": "Adi Vaani 的人工智能部落语言平台如何保护印度的本土声音",
+          "link": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
+          "summary": "Adi Vaani项目于去年启动，其人工智能驱动的翻译平台服务于那些常常被忽视的部落语言。",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-28T09:17:12+00:00",
+          "published_ts": 1795857432.0,
+          "category": "general"
+        },
         {
           "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
           "link": "https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -887,15 +1004,6 @@
           "category": "general"
         },
         {
-          "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-          "link": "https://www.qbitai.com/2026/11/513346.html",
-          "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-          "source": "量子位",
-          "published": "2026-11-27T11:18:24+00:00",
-          "published_ts": 1795778304.0,
-          "category": "general"
-        },
-        {
           "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
           "link": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
           "summary": "11月27日，美团（股票代码：3690.HK）发布2026年第三季度业绩报告。三季度，美团实现收入1156亿元，同比增长21.6%，净利润同比由负转正。 随着外卖行业趋于理性，叠加三季度暑期旺季效应，公司各项业务经营质量进一步提升，核心本地商业和新业务均保持稳健增长。 本季度，美团积极推动骑手职业伤害保障、养老保险补贴落地全国，进一步完善骑手大病关怀计划。此外，公司持续深化食品安全治理，让严守食品安全规范的商家被更多用户看见，为商家营造更健康的经营生态。 三季度，美团继续加强AI能力建设，公司季度研发投入77亿元，同比增长11.3%，AI经营工作台“妙手”（CatPaw）已服务超过200万商家。 美团CEO王兴表示：“我们将不断推动产品与服务创新，坚定扩大生态与科技投入，持续为行业各方创造长期价值，帮大家吃得更好，生活更好。” 外卖行业迎拐点，新业务维持高增长 三季度，外卖行业平均客单价同",
@@ -986,120 +1094,12 @@
           "category": "general"
         },
         {
-          "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-          "link": "https://www.qbitai.com/2026/11/513320.html",
-          "summary": "淡泊名利，实至名归🎉",
-          "source": "量子位",
-          "published": "2026-11-27T07:39:18+00:00",
-          "published_ts": 1795765158.0,
-          "category": "general"
-        },
-        {
           "title": "30.98 万元起，领克 900L 想让大七座 SUV 重新成为主流丨广州车展",
           "link": "https://www.ifanr.com/1695759?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "大车就是要七座。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "source": "爱范儿",
           "published": "2026-11-27T07:29:45+00:00",
           "published_ts": 1795764585.0,
-          "category": "general"
-        },
-        {
-          "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-          "link": "https://www.qbitai.com/2026/11/513305.html",
-          "summary": "网页App双端亮出聊天账单",
-          "source": "量子位",
-          "published": "2026-11-27T07:29:10+00:00",
-          "published_ts": 1795764550.0,
-          "category": "general"
-        },
-        {
-          "title": "华为全新一代巨鲸电池平台：电池安全，不能只看新车出厂的那一天",
-          "link": "https://www.ifanr.com/1695738?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "安全是个警钟长鸣的事情。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T07:06:54+00:00",
-          "published_ts": 1795763214.0,
-          "category": "general"
-        },
-        {
-          "title": "SAP将因人工智能而裁员，1万个岗位将进行重组：报道",
-          "link": "https://analyticsindiamag.com/ai-news/sap-considers-10000-job-cuts-across-departments-in-ai-restructuring-report",
-          "summary": "拟议的重组可能影响到 SAP 全球员工总数的至少 9%，重点是产品、工程和销售团队。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-27T06:55:40+00:00",
-          "published_ts": 1795762540.0,
-          "category": "general"
-        },
-        {
-          "title": "广州车展最美概念车 纵横R700开启新派越野新时代",
-          "link": "https://www.leiphone.com/category/industrynews/BMsSJPgf18A1GxuH.html",
-          "summary": "2026广州车展首日，广州车展最美旗舰奢旅SUV纵横R700迎来全球首秀。作为纵横品牌立足全球用户长途奢旅、世界探索新需求打造的新派越野新时代，纵横R700在电气化、智能化浪潮下，以“旗舰奢旅SUV”的产品定位、广州车展最美概念车的美誉，汇聚纵横美学、华为乾崑智驾ADS、鸿蒙座舱、纵横GAIA全领域智控系统和宁德时代全球领先的动力电池，让户外探索更游刃有余、都市通勤更从容体面、全家远途更可靠舒适。 作为纵横“R序列”首款车型，纵横R700的“R”取自Refined（精致的）、Radiant（璀璨的）、Rare（珍稀的），三层内核共同诠释了R系列的产品基调与价值主张，与开拓探索边界的G系列、拓展户外玩法的F系列形成明显区隔；“700”则代表其同属“700家族”，拥有相同的高端定位。 当下，高端用户生活方式正在转变，需求也随之多元。城市通勤要从容体面，全家远途要可靠舒适，户外探索要全地形能力，",
-          "source": "雷峰网",
-          "published": "2026-11-27T06:46:00+00:00",
-          "published_ts": 1795761960.0,
-          "category": "general"
-        },
-        {
-          "title": "微软希望在一小时内修复全球性服务中断。任重而道远",
-          "link": "https://analyticsindiamag.com/ai-features/microsoft-wants-to-fix-global-outages-in-an-hour-it-has-a-long-way-to-go",
-          "summary": "在经历近24小时的Microsoft 365服务中断后，该公司宣布进入“红色警戒”状态，并希望今后全球性事件能在1小时内得到解决。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-27T06:20:25+00:00",
-          "published_ts": 1795760425.0,
-          "category": "general"
-        },
-        {
-          "title": "Airtel将在阿萨姆邦的三个数据中心投资120亿卢比",
-          "link": "https://analyticsindiamag.com/ai-news/airtel-to-invest-1200-cr-in-three-data-centres-across-assam",
-          "summary": "该公司将投资70亿卢比用于其古瓦哈提工厂，并投资50亿卢比用于即将建成的乔哈特和锡尔查尔两座数据中心。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-27T04:50:10+00:00",
-          "published_ts": 1795755010.0,
-          "category": "general"
-        },
-        {
-          "title": "据报道，ElevenLabs在新一轮融资中目标估值为330亿美元",
-          "link": "https://analyticsindiamag.com/ai-news/elevenlabs-targets-33-billion-valuation-in-fresh-funding-round-report",
-          "summary": "这家语音人工智能初创公司的年度经常性收入已达到7亿美元，在2023年估值达到220亿美元后，该公司正在考虑新一轮融资。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-27T04:45:20+00:00",
-          "published_ts": 1795754720.0,
-          "category": "general"
-        },
-        {
-          "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-          "link": "https://www.qbitai.com/2026/11/513194.html",
-          "summary": "企业需要有用的 AI",
-          "source": "量子位",
-          "published": "2026-11-27T04:05:56+00:00",
-          "published_ts": 1795752356.0,
-          "category": "general"
-        },
-        {
-          "title": "「黑五」值得买：不容错过的 App 和服务优惠",
-          "link": "https://sspai.com/post/119601",
-          "summary": "先预祝大家买得愉快、用得舒心。 查看全文",
-          "source": "少数派",
-          "published": "2026-11-27T03:48:17+00:00",
-          "published_ts": 1795751297.0,
-          "category": "general"
-        },
-        {
-          "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-          "link": "https://www.qbitai.com/2026/11/513155.html",
-          "summary": "3D生成的竞争重点正在从“能看”转向“能用”",
-          "source": "量子位",
-          "published": "2026-11-27T03:45:19+00:00",
-          "published_ts": 1795751119.0,
-          "category": "general"
-        },
-        {
-          "title": "华为 Mate X8 评测：终局之战",
-          "link": "https://www.ifanr.com/1695642?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "七年之期已到…… #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T03:06:45+00:00",
-          "published_ts": 1795748805.0,
           "category": "general"
         }
       ]

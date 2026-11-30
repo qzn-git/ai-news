@@ -2,8 +2,8 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-11-29T05:51:06+00:00",
-  "total": 278,
+  "generated_at": "2026-11-30T06:29:00+00:00",
+  "total": 277,
   "source_count": 17,
   "error_count": 1,
   "errors": [
@@ -14,8 +14,44 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 37,
+      "count": 36,
       "items": [
+        {
+          "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
+          "link": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+          "summary": "11 月 30 日，阶跃星辰官方发布一则预热视频，配文“HungerG, step into the light. Step 5 is coming.”，正式认领近期在海外开发者社区引发广泛关注的匿名模型 HungerG。随后，阶跃星辰董事长印奇也在社交平台发布该视频，进一步透露了模型相关信息：“HungerG，灵感来自《饥饿游戏》。它是 Step 5 的早期测试版本，和 Step 5 Preview 使用相同架构，但更聪明、也更高效。这几天看到很多开发者在测 HungerG，反馈很硬核，感谢社区的力量。Step 5 马上来，敬请期待！” 此前，HungerG 在未公开研发团队、模型架构及参数等信息的情况下登陆 OpenCode、Qoder 两大编程平台，凭借在编程和复杂任务执行中的出色表现，迅速吸引全球开发者参与测试，火速冲进 OpenCode 周总调用量前三。与此同时，HungerG ",
+          "source": "雷峰网",
+          "published": "2026-11-30T02:25:00+00:00",
+          "published_ts": 1796005500.0,
+          "category": "llm"
+        },
+        {
+          "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
+          "link": "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html",
+          "summary": "要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨 7.韩国主播直播展开iPhone Duo时屏幕直接碎裂，瞬间大量漏液 8.马斯克畅想：SpaceX未来市值将达128000000000000000000美元 今日头条 SK海力士员工，人均全年奖金或近400万元 11 月 29 日消息，存储芯片行情持续火热，SK海力士、三星半导体三季度盈利暴增，两家公司的员工也将收获丰厚奖金。 据韩媒报道，据估算，仅今年第三季度，SK海力士员工人均计提绩效奖金就达到2.3亿韩",
+          "source": "雷峰网",
+          "published": "2026-11-30T01:36:00+00:00",
+          "published_ts": 1796002560.0,
+          "category": "llm"
+        },
+        {
+          "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+          "link": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-30T00:32:59+00:00",
+          "published_ts": 1795998779.0,
+          "category": "llm"
+        },
+        {
+          "title": "海尔大暖通整合效应显现：1+1大于2",
+          "link": "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html",
+          "summary": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？ 从单打独斗到协同共享，重构内部效率模型 效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团，如今则是底层能力全面拉通的协同共享。 在研发端，从“各自为战”转向“技术共享”。 过去空调、热泵、热水器分属不同体系，重复攻关多；整合后，底层研发平台得以打通。例如，家空与商空的电控平台拉通整合，内外机通讯协议实现互配。各板块技术共享避免了重复研发，并实现优势互补，大幅缩短了新品落地周期，也提高了产品的可靠性与兼容性。 在供应链与制造端，从“单点采购”转向“产能协同”。 通用零部件实现集中采购，提升了",
+          "source": "雷峰网",
+          "published": "2026-11-30T00:02:00+00:00",
+          "published_ts": 1795996920.0,
+          "category": "llm"
+        },
         {
           "title": "这家班加罗尔的深科技初创公司将嗅探犬与人工智能相结合，用于癌症筛查",
           "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
@@ -32,15 +68,6 @@
           "source": "量子位",
           "published": "2026-11-29T04:23:23+00:00",
           "published_ts": 1795926203.0,
-          "category": "llm"
-        },
-        {
-          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-          "link": "https://www.qbitai.com/2026/11/513535.html",
-          "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-          "source": "量子位",
-          "published": "2026-11-28T14:12:50+00:00",
-          "published_ts": 1795875170.0,
           "category": "llm"
         },
         {
@@ -62,21 +89,21 @@
           "category": "llm"
         },
         {
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "link": "https://www.qbitai.com/2026/11/513428.html",
-          "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-          "source": "量子位",
-          "published": "2026-11-28T05:54:46+00:00",
-          "published_ts": 1795845286.0,
-          "category": "llm"
-        },
-        {
           "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
           "link": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
           "summary": "一个AI应用从想法到落地，往往要跨过不少门槛： 从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。 但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模型上线后还要重新部署和管理。研发与运维的时间，常常消耗在环境对齐、资源协调和系统切换上。 能不能让AI开发的每一步，都在同一个平台完成？ 能！共绩科技持续升级平台产品能力，将底层算力调度与上层 AI 训推服务深度结合。 11月27日，在深圳第28届中国国际高新技术成果交易会和北京2026东升全球创业者峰会上双城联动，全新升级发布共绩算力云平台。 从开发调试、数据处理，到模型训练、微调与在线推理，共绩算力云平台将AI训推服务与算力资源管理整合进同一平台，面向大模型厂商、AI",
           "source": "雷峰网",
           "published": "2026-11-28T02:40:00+00:00",
           "published_ts": 1795833600.0,
+          "category": "llm"
+        },
+        {
+          "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+          "link": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-28T00:50:17+00:00",
+          "published_ts": 1795827017.0,
           "category": "llm"
         },
         {
@@ -98,42 +125,6 @@
           "category": "llm"
         },
         {
-          "title": "魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭；英伟达暂停向东南亚四国出货服务器；腾讯、小红书都在招人加码个人智能体",
-          "link": "https://www.leiphone.com/category/zaobao/VrpGC0c4wtt3NcEi.html",
-          "summary": "要闻提示 1.突发断供！英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家 2.魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭 3.腾讯、小红书都在招人加码个人智能体 4.阿里加码北美招聘，Qwen团队今年已吸纳数百名AI人才 5.平头哥冲刺IPO之际，马云闪现办公区与员工亲切合影 6.腾讯被曝全公司推混元 HY4 模型，12 月起非技术岗外部模型额度降至 10% 7.离职秒变百万富翁！宝马拟推新一轮自愿离职补偿方案，此前补偿金超65万欧元 今日头条 突发断供！英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家 11月26日消息，英伟达通知合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运搭载其芯片的服务器，以配合美国商务部新出口管制措施，要求向部分东南亚国家运送先进芯片需取得许可证。据知情人士透露，负责将英伟达芯片组装成服务器的戴尔和超微电脑已告知当地买家，相关订单",
-          "source": "雷峰网",
-          "published": "2026-11-27T07:10:00+00:00",
-          "published_ts": 1795763400.0,
-          "category": "llm"
-        },
-        {
-          "title": "第二十八届高交会科学智能分论坛：从理解科学到自主实验，AI4S如何跨越产业化拐点？",
-          "link": "https://www.leiphone.com/category/ai/c8sG7O6YKz3vKB6a.html",
-          "summary": "当大模型开始调用科研软件，机器人能够执行实验，算法直接进入电池与中药研发流程，AI for Science所改变的，已不只是科研中的某一个环节，也在改变科学发现走向产业应用的方式。 2026年11月26日，深圳宝安。 第二十八届中国国际高新技术成果交易会（以下简称“高交会”）在深圳国际会展中心开幕。作为高新技术成果展示、交流与合作的重要平台，本届高交会汇集人工智能、机器人、新能源、新材料等领域的创新成果，也让基础研究与产业需求在同一空间内展开更直接的对话。 开幕当日下午，“科学智能：发现新范式与未来产业创新”分论坛在深圳国际会展中心14号会议室B厅举行。论坛由中国科学院深圳先进技术研究院集成所所长、深圳市人工智能学会理事长李光林博士，北京大学深圳研究生院信息工程学院教授、博士生导师，深圳市人工智能学会常务副理事长兼秘书长邹月娴博士主持。 李光林 邹月娴 活动上，中国科学院深圳先进技术研究院",
-          "source": "雷峰网",
-          "published": "2026-11-27T06:26:00+00:00",
-          "published_ts": 1795760760.0,
-          "category": "llm"
-        },
-        {
-          "title": "千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"",
-          "link": "https://www.leiphone.com/category/industrynews/CFGZPziprklwXuQw.html",
-          "summary": "11月27日，针对自媒体\"Top华人科创社\"当日发布的《Qwen 后训练负责人周浩离职》一文，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。 千问指出，该文章不仅杜撰事实，连当事人姓名都写错——被涉及人员实为\"周昊\"，而非文中所称\"周浩\"。千问称，近期针对Qwen大模型团队的不实信息持续出现，公司将依法追究相关主体的法律责任。",
-          "source": "雷峰网",
-          "published": "2026-11-27T05:52:00+00:00",
-          "published_ts": 1795758720.0,
-          "category": "llm"
-        },
-        {
-          "title": "吉翼智能首登高交会，新模型、新本体、双场景三箭齐发",
-          "link": "https://www.leiphone.com/category/industrynews/VZZDjKdc8UxwaG2U.html",
-          "summary": "2026年11月26日，吉翼智能首次亮相在深圳举办的第二十八届中国国际高新技术成果交易会（高交会）。作为具身智能领域的产业派代表品牌，吉翼智能带来第三款具身智能机器人“多能家”全球首秀，一亮相便与质检家搭档“首展即开工”，完成汽车线束全流程无人质检。与新本体一同登台的，还有吉翼智能面向工业与商业服务发布的全新具身大模型序列图谱。 吉翼智能品牌展台上，在工业效率展区，多能家与质检家协同完成汽车线束从取料到检后挂料的全流程作业。在商业服务展区，小睦实机演示24小时无人药房的语音接待、选购引导与取货流程。展台同步展出自研灵巧手、图像系统、大小脑一体控制器等核心零部件，另有吉翼自研全链路数采硬件矩阵，集中呈现吉翼智能从机器人本体、具身大模型、核心零部件到数采训练的全栈自研能力。 吉翼智能亮相第28届高交会 工业与商服双线并进，吉翼三大全新具身大模型重磅发布 吉翼智能董事长兼CEO王超在本次高交会上",
-          "source": "雷峰网",
-          "published": "2026-11-27T03:47:00+00:00",
-          "published_ts": 1795751220.0,
-          "category": "llm"
-        },
-        {
           "title": "nexos.ai AI 采用平台将 200 多个模型整合到一个 AI 网关中，并内置预算限制和治理功能",
           "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
           "summary": "nexos.ai AI采用平台将200多个模型整合到一个AI网关中，并内置预算限制和治理功能。这篇文章《nexos.ai AI采用平台将200多个模型整合到一个AI网关中，并内置预算限制和治理功能》最初发表在MarkTechPost上。",
@@ -149,24 +140,6 @@
           "source": "MarkTechPost",
           "published": "2026-11-27T03:31:30+00:00",
           "published_ts": 1795750290.0,
-          "category": "llm"
-        },
-        {
-          "title": "江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？| ACM MM 2026",
-          "link": "https://www.leiphone.com/category/private/O7QLSVU8zvpfzY6B.html",
-          "summary": "工业现场不需要“最聪明”的模型，够用、可靠、可验证才是硬道理。 作者丨 董雨頔 编辑丨 徐晓飞 在工业现场，模型识别出异常，只是第一步。 它还要把每一次传感器或相机观测对应到正确的设备、位置和任务状态，规划下一步行动，控制机器人完成操作，并验证动作是否真正满足了客户要求、规程和监管规则。 这正是工业物理AI与单纯感知系统之间的一道分界线：它不仅要感知环境、识别目标，还需要控制现实设备，并根据执行结果形成反馈。 在ACM MM 2026的一场国际工业物理AI研讨会（WIPAI 2026）上，江行智能基础模型CTO陈龙博士以《End-to-End Physical AI Closed-Loop Execution System for Industrial Applications》为题，详细介绍了面向工业应用的端到端物理AI闭环执行系统，并阐释了工业物理AI如何从“看得见”走向“动手做”。 ",
-          "source": "雷峰网",
-          "published": "2026-11-27T03:07:00+00:00",
-          "published_ts": 1795748820.0,
-          "category": "llm"
-        },
-        {
-          "title": "xAI 三杰造了台「互联网时光机」：AI 能预测未来，才是真正的智能？",
-          "link": "https://www.leiphone.com/category/yanxishe/e60A2os7y71EKeLI.html",
-          "summary": "90 天搭出万亿级历史索引，他们先做出 AI 预测“训练场” 作者丨 高允毅 编辑丨岑 峰 达里奥又被人骂“虚伪”了。 先是前 Meta 首席 AI 科学家杨立昆指责 Anthropic CEO 达里奥炒作 AI 危险论，并直言他当年离开 OpenAI，不过是因为无法掌握控制权。昨天，达里奥在 X 发万字长文回应，称“向 AI 交出人类自由意志”的指控纯属荒谬，并再次表明态度：写代码、搞研发可以交给 AI，但政治决策、社会治理和 AI 自我进化的决定权，必须牢牢握在人类手里。 虽然这篇长文大方向好像没啥毛病，但结合 Anthropic 长期以来“说一套做一套”的操作，网友并不买账。其实，关于“ AI 加速”的争议由来已久，本质上都在争论同一个问题：当 AI 越来越强，人类到底该用它做什么？ 就在大佬们吵得不可开交之时，三位从 xAI 出走的联创提供了一个新思路： 与其争论如何限制 AI，不",
-          "source": "雷峰网",
-          "published": "2026-11-27T02:58:00+00:00",
-          "published_ts": 1795748280.0,
           "category": "llm"
         },
         {
@@ -212,15 +185,6 @@
           "source": "Hugging Face Blog",
           "published": "2026-11-26T05:05:36+00:00",
           "published_ts": 1795669536.0,
-          "category": "llm"
-        },
-        {
-          "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-          "link": "https://sspai.com/post/119560",
-          "summary": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。 查看全文",
-          "source": "少数派",
-          "published": "2026-11-26T00:08:07+00:00",
-          "published_ts": 1795651687.0,
           "category": "llm"
         },
         {
@@ -275,15 +239,6 @@
           "source": "MarkTechPost",
           "published": "2026-11-24T23:06:17+00:00",
           "published_ts": 1795561577.0,
-          "category": "llm"
-        },
-        {
-          "title": "大卫·芬奇因在他的最新电影中涉嫌使用人工智能而被拖拽",
-          "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-          "summary": "尽管大卫·芬奇的粉丝们一直热切期待《克里夫·布斯的进一步不幸冒险》，但布拉德·皮特主演的《好莱坞往事》续集的早期放映引发了人们对电影中是否使用了生成人工智能的质疑。人们声称这部电影充满了不可思议的、不一致的视觉效果，这使得它[...]",
-          "source": "The Verge AI",
-          "published": "2026-11-24T18:38:16+00:00",
-          "published_ts": 1795545496.0,
           "category": "llm"
         },
         {
@@ -348,6 +303,42 @@
           "published": "2026-11-23T17:36:08+00:00",
           "published_ts": 1795455368.0,
           "category": "llm"
+        },
+        {
+          "title": "Richpanel 帮助公司在 30 天内实现 50% 的支持自动化",
+          "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+          "summary": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 支持专员提供工具和流程，并使用 GPT-6 Luna 进行对话。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-23T08:00:00+00:00",
+          "published_ts": 1795420800.0,
+          "category": "llm"
+        },
+        {
+          "title": "困惑度和智能",
+          "link": "https://openai.com/index/perplexity-and-intelligence",
+          "summary": "困惑度如何衡量人工智能模型的进步，以及它为什么能够帮助开发者建立一种评估新兴能力的共同方法。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-22T00:00:00+00:00",
+          "published_ts": 1795305600.0,
+          "category": "llm"
+        },
+        {
+          "title": "人工智能领域最被误解的图表刚刚进行了重大更新",
+          "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+          "summary": "人工智能评估非营利组织METR的一份新报告发现，一些人工智能能力正以指数级轨迹持续提升，但报告也指出，在需要判断的任务上，模型的表现并不像在编程方面那样出色。该报告是对该组织时间范围图的更新，该图曾被广泛……",
+          "source": "MIT Tech Review AI",
+          "published": "2026-11-20T18:15:15+00:00",
+          "published_ts": 1795198515.0,
+          "category": "llm"
+        },
+        {
+          "title": "对抗对抗性蒸馏",
+          "link": "https://openai.com/index/combatting-adversarial-distillation",
+          "summary": "OpenAI 对对抗性蒸馏的分层方法将模型训练、保障措施、检测和执行相结合，以防范能力提取。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-20T10:00:00+00:00",
+          "published_ts": 1795168800.0,
+          "category": "llm"
         }
       ]
     },
@@ -355,8 +346,53 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 35,
+      "count": 36,
       "items": [
+        {
+          "title": "自主式人工智能如何改变数据中心的运作方式",
+          "link": "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
+          "summary": "随着对 CPU 和 GPU 的需求不断增加，智能体 AI 正在重塑数据中心架构。与聊天机器人不同，智能体可以规划任务、检索企业数据",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-30T06:24:43+00:00",
+          "published_ts": 1796019883.0,
+          "category": "agent"
+        },
+        {
+          "title": "2027款极氪7X广州车展上市，限时21.68万起",
+          "link": "https://www.leiphone.com/category/transportation/RRDsnsqsxEM3hmi0.html",
+          "summary": "11月27日，在 2026广州车展 上 ，2027款极氪7X 正式 上市。新车共推 出后驱Max版、后驱Max+版和四驱Ultra版三款配置版型，官方零售价分别为 22.98 万元、 23.98 万元和 26.98 万元。 上市限时售价21.68 万元 起 。 七大 豪华 全面升级 产品实力持续进阶 2027款极氪7X围绕 豪华、智能、舒适等 七大 豪华配置进行 产品升级，在延续原有安全与操控优势的基础上， 全面 提升豪华质感与智能体验，产品实力更加 均衡，被不少媒体评价为“七边形战士” 。 安全性能进一步强化。2027款极氪7X全系标配爆胎安全稳行系统，车辆在高速行驶中发生爆胎时，系统可快速联动底盘与制动系统，主动调整车身姿态，保障车辆平稳制动。车身采用第四代纤晶车身与“金箍棒”穹甲结构，全车10处使用2000MPa超高强度热成型钢，配合多项被动安全技术，车身刚性与碰撞防护能力处于同级领",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:38:00+00:00",
+          "published_ts": 1796009880.0,
+          "category": "agent"
+        },
+        {
+          "title": "Forrester：超过一半的首席信息官将在2027年错过人工智能投资回报率目标",
+          "link": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester",
+          "summary": "随着人工智能进入业务关键型运营，印度企业也将面临着更新旧有系统和管理自主代理的压力。",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-30T03:25:00+00:00",
+          "published_ts": 1796009100.0,
+          "category": "agent"
+        },
+        {
+          "title": "树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来",
+          "link": "https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html",
+          "summary": "近日，bauma CHINA 2026在上海启幕。作为亚太地区极具影响力的工程机械行业盛会，本届展会围绕“新质无界，共生未来”主题，汇聚全球超30个国家和地区的预计4000余家参展商。 树根科技基于“企业大脑”与“机器人大脑”两大战略，围绕工程机械行业，带来五大智能体、ROOTPILOT 3D智能施工辅助系统以及平衡重无人叉车等智能化软硬件产品。这些产品贯穿研发、生产、供应链、销售、服务等全业务环节，完整向海内外客户展示了企业的全栈式服务能力。 展会期间，相关产品吸引了大量行业观众驻足参观，多位海外客户主动交流咨询。其中，“企业大脑”的最新成果——五大智能体备受关注。它们分别是设备维修、配件识别、日常运营、作业指导、任务协同智能体。设备维修智能体物理仿真定位故障，自动化产出引导性维修方案；配件识别智能体通过多模态精准识别设备配件快速匹配；日常运营智能体面向不同岗位推送精准信息，实现设备异常",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:09:00+00:00",
+          "published_ts": 1796008140.0,
+          "category": "agent"
+        },
+        {
+          "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+          "link": "https://www.qbitai.com/2026/11/513753.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-11-29T14:27:14+00:00",
+          "published_ts": 1795962434.0,
+          "category": "agent"
+        },
         {
           "title": "Agent 上车元年，支付宝造了一个行动座舱",
           "link": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -382,15 +418,6 @@
           "source": "雷峰网",
           "published": "2026-11-27T08:41:00+00:00",
           "published_ts": 1795768860.0,
-          "category": "agent"
-        },
-        {
-          "title": "2027款极氪7X正式上市，限时权益价21.68万元起",
-          "link": "https://www.leiphone.com/category/industrynews/IcCp66sNRwAbvDSF.html",
-          "summary": "11月27日，2027款极氪7X在2026广州车展正式上市，共推出后驱Max版、后驱Max+版和四驱Ultra版三款版型，官方零售价分别为22.98万元、23.98万元和26.98万元，限时权益价21.68万元起。即日起，用户可通过极氪App、官网、小程序及全国极氪门店预订新车。上市期间，支付5,000元定金，可享受至高1.3万元现金直减的「限时臻享礼」、总价值3.1万元的「豪华进阶礼」、以及老车主免费充电、两年0息金融及三电终身质保等。 据悉，2027款极氪7X主要针对设计、性能、空间及智能化等进行升级，在延续原有安全与操控优势的基础上，提升豪华质感与智能体验，被不少媒体评价为“七边形战士”。新车新增晨曦金、云珀红两款车色及玄米内饰，增加85kWh神盾金砖电池、前排双云感零重力座椅等配置。全系标配爆胎安全稳行系统、CCD电磁减振系统和RNC主动降噪，并首次搭载千里浩瀚G-ASD 4.1，",
-          "source": "雷峰网",
-          "published": "2026-11-27T05:25:00+00:00",
-          "published_ts": 1795757100.0,
           "category": "agent"
         },
         {
@@ -520,24 +547,6 @@
           "category": "agent"
         },
         {
-          "title": "即使是最好的人工智能代理也会在日常生活中挣扎",
-          "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-          "summary": "随着数百万人拥抱个人人工智能助理，一项新的基准显示，即使是最先进的人工智能模型也很难在不引入潜在新问题的情况下可靠、安全地完成日常任务。",
-          "source": "TechCrunch AI",
-          "published": "2026-11-24T21:33:29+00:00",
-          "published_ts": 1795556009.0,
-          "category": "agent"
-        },
-        {
-          "title": "沃尔玛与 Meta 合作，为人工智能代理 Muse 带来黑色星期五优惠",
-          "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-          "summary": "沃尔玛现在允许客户通过 Meta 的人工智能代理 Muse 购买黑色星期五优惠。",
-          "source": "TechCrunch AI",
-          "published": "2026-11-24T21:32:38+00:00",
-          "published_ts": 1795555958.0,
-          "category": "agent"
-        },
-        {
           "title": "氛围编码是否已使开源成为合成器的“新常态”？",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
           "summary": "强大的音色编码代理和Reverse Engineer Anything等工具的出现，在音乐器材界掀起了一场轩然大波，让各家公司纷纷忙于应对。虽然像Roland这样的公司目前仍保持沉默，但其他公司已经拥抱了改装社区。在过去的几周里，随着以下情况变得明朗：没有[…]",
@@ -662,15 +671,6 @@
           "published": "2026-11-16T13:00:00+00:00",
           "published_ts": 1794834000.0,
           "category": "agent"
-        },
-        {
-          "title": "为医疗保健团队提供先进的计算机使用代理",
-          "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-          "summary": "",
-          "source": "OpenAI Blog",
-          "published": "2026-11-16T06:00:00+00:00",
-          "published_ts": 1794808800.0,
-          "category": "agent"
         }
       ]
     },
@@ -678,8 +678,44 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 6,
+      "count": 8,
       "items": [
+        {
+          "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+          "link": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
+          "summary": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相。其中，小鹏P7正式推出暮金灰、晨曦粉两款全新外观色，选装价格均为6,000元，并同步推出云境灰全新内饰色；MONA L05、MONA L03的新月银ROAM套装版也正式亮相。 小鹏IRON广州车展正式“上岗”，加速物理AI应用落地 继小鹏科技日后，IRON广州车展上再次登台演讲。车展期间，IRON和伙伴们在小鹏展台全时段“营业”，承担迎宾接待、展区导览、车辆讲解等工作，让观众近距离感受人形机器人在真实服务场景中的应用价值。同时，小鹏公",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:47:00+00:00",
+          "published_ts": 1796010420.0,
+          "category": "embodied"
+        },
+        {
+          "title": "3年20倍，自动驾驶卡车开始收「复利」",
+          "link": "https://www.qbitai.com/2026/11/513789.html",
+          "summary": "原生货运物理AI",
+          "source": "量子位",
+          "published": "2026-11-30T00:41:41+00:00",
+          "published_ts": 1795999301.0,
+          "category": "embodied"
+        },
+        {
+          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "link": "https://sspai.com/post/119766",
+          "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+          "source": "少数派",
+          "published": "2026-11-29T23:29:35+00:00",
+          "published_ts": 1795994975.0,
+          "category": "embodied"
+        },
+        {
+          "title": "机器人也有“三折叠”了！明年量产进家庭",
+          "link": "https://www.qbitai.com/2026/11/513654.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-11-29T04:53:48+00:00",
+          "published_ts": 1795928028.0,
+          "category": "embodied"
+        },
         {
           "title": "具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题",
           "link": "https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html",
@@ -690,30 +726,12 @@
           "category": "embodied"
         },
         {
-          "title": "通用大脑再升级：蚂蚁灵波发布LingBot-Map 2.0和LingBot-Navi",
-          "link": "https://www.leiphone.com/category/industrynews/WFWuafAg4rdHjEEi.html",
-          "summary": "11月27日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0，并开源带空间记忆的导航模型 LingBot-Navi，进一步补强了蚂蚁灵波具身原生通用大脑的空间记忆与自主导航能力。其中LingBot-Map 2.0负责从单目 RGB 连续画面中实时重建三维空间，并在模型内部随时修正积累的漂移误差。LingBot-Navi 则依托 LingBot-Map 2.0，构建可跨任务复用的三维空间记忆，按自然语言指令快速查找目标、规划路线，并导航至目标附近的停靠点。 两款模型分别针对机器人长距离建图易漂移、跨任务导航记不住路这两大行业痛点，让机器人能在陌生大场景中边走边建图、随时校准空间记忆、对环境越走越熟悉。 自主移动是机器人进入真实物理世界的基础能力。无论是仓储搬运、园区巡检，还是楼宇配送、家庭服务，都要求机器人在大范围陌生环境中长时间连续作业，并在后续同一场景重复作业时更加高效",
-          "source": "雷峰网",
-          "published": "2026-11-27T05:22:00+00:00",
-          "published_ts": 1795756920.0,
-          "category": "embodied"
-        },
-        {
           "title": "亚马逊无人机送洗发水后坠毁在车库，引起美国联邦航空局调查",
           "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
           "summary": "亚马逊表示，Prime Air 无人机在 2026 年完成了“数十万次”送货。",
           "source": "Ars Technica AI",
           "published": "2026-11-24T18:47:57+00:00",
           "published_ts": 1795546077.0,
-          "category": "embodied"
-        },
-        {
-          "title": "从Sarvam合作到无人机，班加罗尔科技峰会2026的所有精彩内容",
-          "link": "https://analyticsindiamag.com/ai-features/from-sarvam-to-all-that-happened-at-the-bengaluru-tech-summit-2026",
-          "summary": "在2026年班加罗尔科技峰会上，卡纳塔克邦宣布了六项举措，以加强其研究和创新基础设施。",
-          "source": "Analytics India Magazine",
-          "published": "2026-11-23T10:55:02+00:00",
-          "published_ts": 1795431302.0,
           "category": "embodied"
         },
         {
@@ -740,8 +758,152 @@
       "key": "general",
       "label": "综合",
       "color": "#64748b",
-      "count": 40,
+      "count": 39,
       "items": [
+        {
+          "title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
+          "link": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "AI 创作的下个阶段，不只是要更快的生成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-11-30T06:25:24+00:00",
+          "published_ts": 1796019924.0,
+          "category": "general"
+        },
+        {
+          "title": "Rocket New在融资受挫后将关闭AI情绪编码平台",
+          "link": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+          "summary": "在拟议的 4000 万至 5000 万美元融资轮告吹后，这家初创公司将于 12 月 31 日关闭其平台。该公司对所报道的差异提出异议，称其",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-30T04:37:39+00:00",
+          "published_ts": 1796013459.0,
+          "category": "general"
+        },
+        {
+          "title": "埃隆·马斯克对人工智能加密技术的突破性传闻发表看法，21名密码学家组成评审小组",
+          "link": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+          "summary": "在破解广泛使用的加密系统方面取得的实用性突破可能会产生深远影响。现代金融交易、政府",
+          "source": "Analytics India Magazine",
+          "published": "2026-11-30T04:26:19+00:00",
+          "published_ts": 1796012779.0,
+          "category": "general"
+        },
+        {
+          "title": "解读丨鸿蒙终端破亿，华为下一步如何落子？",
+          "link": "https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html",
+          "summary": "2026年11月，华为正式宣布搭载HarmonyOS 5/6/7的手机、平板、电脑等终端设备数突破一亿，可获取的应用和服务超46万，注册开发者超1200万。 鸿蒙用了约一年多时间，将终端规模扩大了近十倍。从2025年7月鸿蒙终端设备数突破1000万，跨过了“生死线”，到现在突破1亿，则迎来一个规模临界点。 设备规模数的破亿，也将带动用户规模的破亿。 华为轮值董事长徐直军曾在今年8月的鸿蒙生态大会上公开表示：100万用户可用于验证操作系统底层能力；1000万用户能及时发现用户体验问题并快速优化；而1亿用户，则意味着开发者可以在生态中实现商业闭环，生态由此进入自我驱动的正循环。 如今鸿蒙迎来了新的机会。 01 原生鸿蒙的16个月攻坚战 时间回到2019年8月，华为正式发布HarmonyOS。 最初版本的鸿蒙未搭载智能手机，唯一量产搭载的设备是当时属于华为的荣耀智慧屏，它的设计目标是面向多种终端",
+          "source": "雷峰网",
+          "published": "2026-11-30T04:05:00+00:00",
+          "published_ts": 1796011500.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+          "link": "https://www.qbitai.com/2026/11/513824.html",
+          "summary": "AI在数学领域开无双了……",
+          "source": "量子位",
+          "published": "2026-11-30T03:49:14+00:00",
+          "published_ts": 1796010554.0,
+          "category": "general"
+        },
+        {
+          "title": "华为乾崑生态大会2026举行 联合众多伙伴共建繁荣生态",
+          "link": "https://www.leiphone.com/category/industrynews/jdLz3h7vSPtIh0Y4.html",
+          "summary": "【2026年11月26日，广州】以“乾崑生态 共赴热爱”为主题的华为乾崑生态大会2026在广州举行，一汽红旗、奕境汽车、启境汽车、猛士汽车、阿维塔科技等车企代表，宁德时代、小红书、支付宝等生态伙伴及车主用户代表和媒体，共上千位嘉宾参会。 覆盖26个品牌、超60款车型、智能化部件发货量破亿 大会宣布，华为智能汽车解决方案累计搭载的车型品牌数量达到26个，搭载车型超过60款，智能化部件发货量超过1亿件。车型包括轿车、SUV、MPV，动力形式覆盖纯电、增程、混动、燃油等多种形式。 2026年8月底，华为乾崑智驾搭载量、鸿蒙座舱搭载量双双突破200万。华为乾崑智驾首个100万搭载量的达成用了44个月，第二个100万仅用时12个月；鸿蒙座舱达成第二个100万搭载量，也从42个月缩短至15个月。用时在缩短，增速在提升。 “10分钟 乾崑智驾生活圈 ” 全面升级，高频用车服务触手可及 华为乾崑智驾与合作",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:44:00+00:00",
+          "published_ts": 1796010240.0,
+          "category": "general"
+        },
+        {
+          "title": "华系首款千伏旗舰正式上市！奕境X9纯电版树立30万级价值标杆",
+          "link": "https://www.leiphone.com/category/industrynews/KBjynYygG9kQ0qSt.html",
+          "summary": "11月27日，奕境X9纯电版于2026广州国际车展正式上市，推出纯电后驱Max+、纯电四驱Ultra+两款车型，限时优惠价27.98万元、31.98万元，2026年12月27日24点前下定，至高可享4.4万元配置选装优惠。作为东风与华为乾崑全栈原生融合打造的第二代家庭旗舰，奕境X9纯电版首创“天擎智电”全域千伏平台，成为华系首个千伏纯电车型，汇聚东风核心三电技术与华为乾崑智能化成果，引领华系纯电迈入千伏时代。 此次上市，奕境X9纯电版亮出“四大王牌”，涵盖全球首个量产千伏同轴电驱、全系标配四激光、全系搭载宁德时代千伏超充电池，以及最强双终身保障，是当之无愧的30万级华系纯电旗舰标杆。 华系首款千伏旗舰奕境 X9 ，起步即千伏，首车即量产！ 新能源汽车加速迈向高端化，千伏技术正成为下一代纯电发展的重要方向。依托东风汽车在全域千伏技术领域的前瞻布局，行业领先的“天擎智电”全域千伏平台在奕境X9",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:39:00+00:00",
+          "published_ts": 1796009940.0,
+          "category": "general"
+        },
+        {
+          "title": "启境汽车亮相广州车展，发布全新品牌标识，以超越豪华标准构建卓越服务",
+          "link": "https://www.leiphone.com/category/industrynews/Wxal8i83HJrf2eZz.html",
+          "summary": "11月27日，2026广州国际汽车展览会正式启幕，启境汽车携新一代智能猎装启境GT7及阔五座智能百变SUV启境GX7亮相，同步发布启境卓越服务体系、高端用户生态以及亮相全新品牌LOGO，集中呈现广汽集团与华为乾崑深度产业融合成果。 一年来，启境依托双大厂协同优势，产品稳步上市、交付规模落地、全国服务网络持续完善，品牌发展步入体系化落地的新阶段。为回馈广大用户的关注与支持，车展现场启境同步推出专属购车礼遇：消费者购车可享8000元购置税补贴，尾款直减；金融方案支持选择5年分期前3年0息；首任非营运车主可享整车及核心零部件终身质保。 锚定L3分水岭，打造下一代智能汽车 启境汽车是广汽集团携手华为乾崑打造的高端智能汽车品牌，也是广汽“番禺行动”深化落地、向科技型企业转型的关键落子。自品牌启动之初，双方便以顶级资源投入，从基因层面实现深度耦合，锚定L3分水岭打造下一代智能汽车。 功能可以通过OTA",
+          "source": "雷峰网",
+          "published": "2026-11-30T03:29:00+00:00",
+          "published_ts": 1796009340.0,
+          "category": "general"
+        },
+        {
+          "title": "思维导图：要自己「画」，不要「读」别人的",
+          "link": "https://sspai.com/post/119533",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-11-30T03:13:36+00:00",
+          "published_ts": 1796008416.0,
+          "category": "general"
+        },
+        {
+          "title": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "summary": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-29T21:54:57+00:00",
+          "published_ts": 1795989297.0,
+          "category": "general"
+        },
+        {
+          "title": "黄仁勋计划本周在国会作证",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "summary": "英伟达时任时不任的首席执行官定于本周在国会参众两院作证。周三，英伟达首席法务官蒂姆·泰特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的众议院三个不同委员会的成员将与黄仁勋会面……",
+          "source": "The Verge AI",
+          "published": "2026-11-29T21:43:48+00:00",
+          "published_ts": 1795988628.0,
+          "category": "general"
+        },
+        {
+          "title": "无论您如何使用人工智能，都不要用它来秘密录制您的约会",
+          "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "summary": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于偷偷录下了自己的约会。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-29T21:29:31+00:00",
+          "published_ts": 1795987771.0,
+          "category": "general"
+        },
+        {
+          "title": "Rocket是一家与Lovable和Replit竞争的印度公司，现已停业",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "summary": "Rocket 表示，在投资者取消计划中的融资轮后，公司仅剩下几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。",
+          "source": "TechCrunch AI",
+          "published": "2026-11-29T15:36:00+00:00",
+          "published_ts": 1795966560.0,
+          "category": "general"
+        },
+        {
+          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+          "link": "https://www.qbitai.com/2026/11/513767.html",
+          "summary": "辍学并加入AI实验室",
+          "source": "量子位",
+          "published": "2026-11-29T14:27:27+00:00",
+          "published_ts": 1795962447.0,
+          "category": "general"
+        },
+        {
+          "title": "ArcZip：更关心「下一步」的解压工具",
+          "link": "https://sspai.com/post/119133",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-11-29T07:54:33+00:00",
+          "published_ts": 1795938873.0,
+          "category": "general"
+        },
+        {
+          "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "link": "https://www.qbitai.com/2026/11/513695.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-11-29T06:37:47+00:00",
+          "published_ts": 1795934267.0,
+          "category": "general"
+        },
         {
           "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
           "link": "https://www.qbitai.com/2026/11/513627.html",
@@ -749,15 +911,6 @@
           "source": "量子位",
           "published": "2026-11-29T04:20:03+00:00",
           "published_ts": 1795926003.0,
-          "category": "general"
-        },
-        {
-          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-          "link": "https://www.qbitai.com/2026/11/513611.html",
-          "summary": "马斯克：亟需反内鬼机制",
-          "source": "量子位",
-          "published": "2026-11-29T03:30:12+00:00",
-          "published_ts": 1795923012.0,
           "category": "general"
         },
         {
@@ -806,57 +959,12 @@
           "category": "general"
         },
         {
-          "title": "200亿美元…史上最贵AI自媒体",
-          "link": "https://www.qbitai.com/2026/11/513577.html",
-          "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-          "source": "量子位",
-          "published": "2026-11-28T14:38:56+00:00",
-          "published_ts": 1795876736.0,
-          "category": "general"
-        },
-        {
-          "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-          "link": "https://www.qbitai.com/2026/11/513555.html",
-          "summary": "这两天转投Gemini的有福了！",
-          "source": "量子位",
-          "published": "2026-11-28T14:29:15+00:00",
-          "published_ts": 1795876155.0,
-          "category": "general"
-        },
-        {
           "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
           "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "source": "爱范儿",
           "published": "2026-11-28T14:13:03+00:00",
           "published_ts": 1795875183.0,
-          "category": "general"
-        },
-        {
-          "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-          "link": "https://www.qbitai.com/2026/11/513507.html",
-          "summary": "这还只是热身",
-          "source": "量子位",
-          "published": "2026-11-28T12:53:02+00:00",
-          "published_ts": 1795870382.0,
-          "category": "general"
-        },
-        {
-          "title": "最新：黎曼猜想证明通过独立验证！",
-          "link": "https://www.qbitai.com/2026/11/513484.html",
-          "summary": "六种检查全通过",
-          "source": "量子位",
-          "published": "2026-11-28T12:42:37+00:00",
-          "published_ts": 1795869757.0,
-          "category": "general"
-        },
-        {
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "link": "https://www.qbitai.com/2026/11/513463.html",
-          "summary": "为了证明黎曼猜想，他已经准备了十几年",
-          "source": "量子位",
-          "published": "2026-11-28T12:25:48+00:00",
-          "published_ts": 1795868748.0,
           "category": "general"
         },
         {
@@ -1001,105 +1109,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-11-27T12:00:10+00:00",
           "published_ts": 1795780810.0,
-          "category": "general"
-        },
-        {
-          "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
-          "link": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
-          "summary": "11月27日，美团（股票代码：3690.HK）发布2026年第三季度业绩报告。三季度，美团实现收入1156亿元，同比增长21.6%，净利润同比由负转正。 随着外卖行业趋于理性，叠加三季度暑期旺季效应，公司各项业务经营质量进一步提升，核心本地商业和新业务均保持稳健增长。 本季度，美团积极推动骑手职业伤害保障、养老保险补贴落地全国，进一步完善骑手大病关怀计划。此外，公司持续深化食品安全治理，让严守食品安全规范的商家被更多用户看见，为商家营造更健康的经营生态。 三季度，美团继续加强AI能力建设，公司季度研发投入77亿元，同比增长11.3%，AI经营工作台“妙手”（CatPaw）已服务超过200万商家。 美团CEO王兴表示：“我们将不断推动产品与服务创新，坚定扩大生态与科技投入，持续为行业各方创造长期价值，帮大家吃得更好，生活更好。” 外卖行业迎拐点，新业务维持高增长 三季度，外卖行业平均客单价同",
-          "source": "雷峰网",
-          "published": "2026-11-27T10:28:00+00:00",
-          "published_ts": 1795775280.0,
-          "category": "general"
-        },
-        {
-          "title": "阿维塔 T09 中国首秀，这是一辆可以在四座和六座之间切换的旗舰 SUV丨广州车展",
-          "link": "https://www.ifanr.com/1695875?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "阿维塔的旗舰 SUV 虽迟但到。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T09:17:03+00:00",
-          "published_ts": 1795771023.0,
-          "category": "general"
-        },
-        {
-          "title": "Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？",
-          "link": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "这可能是我们见过最离谱的 AI 生成 PPT。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T09:06:19+00:00",
-          "published_ts": 1795770379.0,
-          "category": "general"
-        },
-        {
-          "title": "蔚来三大品牌首次同台亮相广州车展，ES8、乐道 L60 推出全新特别版车型丨广州车展",
-          "link": "https://www.ifanr.com/1695848?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "萤火虫渡过了最困难的时期。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T08:55:27+00:00",
-          "published_ts": 1795769727.0,
-          "category": "general"
-        },
-        {
-          "title": "限时 25.49 万元起！奔驰纯电 GLC「大件夹抵食」",
-          "link": "https://www.ifanr.com/1695815?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "智能化，不再是新势力的独角戏。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T08:49:16+00:00",
-          "published_ts": 1795769356.0,
-          "category": "general"
-        },
-        {
-          "title": "本周看什么 | 最近值得一看的 8 部作品",
-          "link": "https://sspai.com/post/119658",
-          "summary": "☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ... 查看全文",
-          "source": "少数派",
-          "published": "2026-11-27T08:32:46+00:00",
-          "published_ts": 1795768366.0,
-          "category": "general"
-        },
-        {
-          "title": "广汽丰田升级「厂家三担责」，不卡每年 3 万公里，磕碰起火也由厂家兜底｜广州车展",
-          "link": "https://www.ifanr.com/1695800?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "不再有「小字免责」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T08:31:22+00:00",
-          "published_ts": 1795768282.0,
-          "category": "general"
-        },
-        {
-          "title": "10.28 万元起，800V、后驱、原厂改装，零跑 Lafa5 想做一辆有趣的电动车丨广州车展",
-          "link": "https://www.ifanr.com/1695788?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "零跑 Lafa5 不是零跑卖得最好的车，但一定是零跑最有趣的车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T08:21:35+00:00",
-          "published_ts": 1795767695.0,
-          "category": "general"
-        },
-        {
-          "title": "30.98 万元起！换装 800V 和三联屏的问界新 M7 亮相｜广州车展",
-          "link": "https://www.ifanr.com/1695775?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "问界的拳头产品迎来换代。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T08:01:41+00:00",
-          "published_ts": 1795766501.0,
-          "category": "general"
-        },
-        {
-          "title": "多地启动2027年度城乡居民医保集中缴费，上支付宝可一站式办理",
-          "link": "https://www.leiphone.com/category/industrynews/10xzmIYoNuG6p12b.html",
-          "summary": "近日，多地陆续启动2027年度城乡居民基本医疗保险集中缴费。参保居民可打开支付宝，在首页搜索“社保缴费”或“医保缴费”，进入参保地缴费页面，按提示完成缴费。 城乡居民基本医疗保险主要面向未参加职工基本医疗保险的城乡居民，采取个人缴费与财政补助相结合的筹资方式，其中财政补助承担主要部分，是减轻居民医疗费用负担的重要制度保障。 参保的居民在当地集中缴费期内按规定缴费，可自2027年1月1日起享受新年度居民医保待遇。除新生儿等特殊群体外，未在集中参保期内参保或未连续参保的人员，待遇等待期按参保地规定执行。 近年来，随着数字化服务不断深入民生领域，城乡居民医保缴费的线上办理渠道也在持续完善。支付宝已对接各地税务部门，为居民提供线上缴费服务。缴费完成后，居民可在线查询缴费结果。当地缴费页面如提供电子缴费凭证下载服务，居民可按提示下载保存。在已开通代缴服务的地区，居民也可通过支付宝为家人缴费。 集中缴",
-          "source": "雷峰网",
-          "published": "2026-11-27T07:43:00+00:00",
-          "published_ts": 1795765380.0,
-          "category": "general"
-        },
-        {
-          "title": "30.98 万元起，领克 900L 想让大七座 SUV 重新成为主流丨广州车展",
-          "link": "https://www.ifanr.com/1695759?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "大车就是要七座。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-11-27T07:29:45+00:00",
-          "published_ts": 1795764585.0,
           "category": "general"
         }
       ]

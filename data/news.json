@@ -2,8 +2,8 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-12-04T13:19:28+00:00",
-  "total": 271,
+  "generated_at": "2026-12-05T06:16:27+00:00",
+  "total": 273,
   "source_count": 17,
   "error_count": 1,
   "errors": [
@@ -14,8 +14,53 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 36,
+      "count": 38,
       "items": [
+        {
+          "title": "卫星互联网希望在印度的电信塔上占有一席之地，而不是在每个屋顶上",
+          "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+          "summary": "TRAI 提出的批发模式和直连设备规则可能会使卫星通信从家用天线转向移动网络。其建议提供了更清晰的",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-05T03:30:00+00:00",
+          "published_ts": 1796441400.0,
+          "category": "llm"
+        },
+        {
+          "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "summary": "据报道，本季度的收入停滞不前，但该公司还表示，其两款全新Frontier车型存在计费问题，广告收入可能会有所改善。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T00:14:47+00:00",
+          "published_ts": 1796429687.0,
+          "category": "llm"
+        },
+        {
+          "title": "Mistral AI发布Crashtral，一款15亿参数的碰撞模拟基础模型",
+          "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "summary": "Mistral AI发布了Crashtral，这是一个拥有15亿个参数的物理基础模型，可预测整车正面碰撞变形、应力和塑性应变。与从头开始训练相比，微调所需的模拟次数要少6.8倍至27倍。开放权重将于1月上线Hugging Face。这篇题为《Mistral AI发布Crashtral，一款拥有15亿参数的碰撞模拟基础模型》的文章最早发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T16:37:31+00:00",
+          "published_ts": 1796402251.0,
+          "category": "llm"
+        },
+        {
+          "title": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "summary": "符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT Enterprise，无需支付每位用户的月度平台费，且使用费可享五折优惠。了解如何索取报价。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-04T16:00:00+00:00",
+          "published_ts": 1796400000.0,
+          "category": "llm"
+        },
+        {
+          "title": "Ash：专为边缘计算打造的领先物理 AI 模型",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-04T15:30:06+00:00",
+          "published_ts": 1796398206.0,
+          "category": "llm"
+        },
         {
           "title": "阿里巴巴发布Qwen4-35B-A3B：具有100万上下文的开放权重MoE模型",
           "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
@@ -206,15 +251,6 @@
           "category": "llm"
         },
         {
-          "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
-          "link": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
-          "summary": "要闻提示 1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元 3.华为给鸿蒙6万员工加工资 4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知 5.腾讯要求员工使用自研模型混元？知情人士回应 6.字节剪映系换帅，支颖出任负责人，张楠卸任 7.豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证 8.大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车 今日头条 跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 12月1日消息，美国太空探索技术公司（SpaceX）首席执行官马斯克当天接受采访时再次谈及外星人话题，引发关注。采访中，他表示自己没有看到外星人存在的证据，并称外星人不来地球，也许是因为人类对他们来说“太原始了”。 马斯克在",
-          "source": "雷峰网",
-          "published": "2026-12-03T10:55:00+00:00",
-          "published_ts": 1796295300.0,
-          "category": "llm"
-        },
-        {
           "title": "OpenAI 与埃隆·马斯克之间罕见休战，将其模型引入 Grok Build",
           "link": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
           "summary": "这一进展推翻了 8 月份宣布的一项有争议的决定，当时 OpenAI 表示，在 SpaceX 收购 AI 后，将终止与 Cursor 的协议",
@@ -321,24 +357,6 @@
           "published": "2026-12-02T05:32:11+00:00",
           "published_ts": 1796189531.0,
           "category": "llm"
-        },
-        {
-          "title": "OpenAI 将赠送 2500 万美元的 AWS 积分，帮助企业应对网络威胁",
-          "link": "https://analyticsindiamag.com/ai-news/openai-is-giving-away-25-million-in-aws-credits-to-help-businesses-fight-cyber-threats",
-          "summary": "基本服务行业的合格客户可以获得每人 50,000 美元的 AWS 积分，以便在 Amazon Bedrock 上部署 OpenAI 的 Daybreak 网络安全模型。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-02T05:21:41+00:00",
-          "published_ts": 1796188901.0,
-          "category": "llm"
-        },
-        {
-          "title": "在 ChatGPT 中为更多人带来点",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "summary": "现在，ChatGPT Plus 可在全球范围内使用 Dots。获得一个积极主动的助手，可以处理日常任务，跨应用程序工作，并在家庭和工作中提供帮助。",
-          "source": "OpenAI Blog",
-          "published": "2026-12-02T00:00:00+00:00",
-          "published_ts": 1796169600.0,
-          "category": "llm"
         }
       ]
     },
@@ -346,8 +364,26 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 37,
+      "count": 36,
       "items": [
+        {
+          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T04:00:48+00:00",
+          "published_ts": 1796443248.0,
+          "category": "agent"
+        },
+        {
+          "title": "人工智能失控的最大障碍是计算成本",
+          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "summary": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T13:00:00+00:00",
+          "published_ts": 1796389200.0,
+          "category": "agent"
+        },
         {
           "title": "随着代理编码的蓬勃发展，Devin的开发者Cognition的估值飙升至780亿美元",
           "link": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
@@ -382,15 +418,6 @@
           "source": "The Verge AI",
           "published": "2026-12-03T17:50:09+00:00",
           "published_ts": 1796320209.0,
-          "category": "agent"
-        },
-        {
-          "title": "Zocdoc 的负责人正在为一个没有网站的世界做准备",
-          "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-          "summary": "今天，我正在与 Zocdoc 的首席执行官 Oliver Kharraz 博士交谈，Zocdoc 是一款可以让您预约医疗保健的应用程序。我上次与奥利弗交谈是在一年多前，他当时告诉我，他并不担心人工智能代理会通过直接向医生和诊所预约来扰乱 Zocdoc。我引用了那次谈话[…]",
-          "source": "The Verge AI",
-          "published": "2026-12-03T15:28:29+00:00",
-          "published_ts": 1796311709.0,
           "category": "agent"
         },
         {
@@ -463,15 +490,6 @@
           "source": "TechCrunch AI",
           "published": "2026-12-02T19:29:16+00:00",
           "published_ts": 1796239756.0,
-          "category": "agent"
-        },
-        {
-          "title": "Sonar 首席执行官塔里克·肖卡特 (Tariq Shaukat) 表示，人工智能软件工厂仍然需要人类帮助",
-          "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-          "summary": "“至少在可预见的未来，人类在确保编码代理拥有正确的信息和正确的上下文方面发挥着巨大的作用。”",
-          "source": "TechCrunch AI",
-          "published": "2026-12-02T17:02:00+00:00",
-          "published_ts": 1796230920.0,
           "category": "agent"
         },
         {
@@ -610,15 +628,6 @@
           "category": "agent"
         },
         {
-          "title": "评测：华硕ProArt P16让人们一窥由本地AI驱动的未来",
-          "link": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-          "summary": "新款华硕ProArt笔记本电脑的售价高达7,000美元，但它可以运行一群本地AI代理。",
-          "source": "Ars Technica AI",
-          "published": "2026-11-23T12:00:00+00:00",
-          "published_ts": 1795435200.0,
-          "category": "agent"
-        },
-        {
           "title": "面向内部法务的互联智能",
           "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
           "summary": "观看OpenAI的Stacey Wang和Craig Bruney、LECG的Mary O’Carroll以及Cooley的Richard Segal探讨人工智能如何帮助内部法务团队关联业务背景、建立可重复使用的工作流程并从外部律师那里获得更多帮助。",
@@ -664,18 +673,18 @@
           "category": "agent"
         },
         {
-          "title": "为医疗保健团队提供先进的计算机使用代理",
-          "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-          "summary": "",
+          "title": "使用 ChatGPT for Healthcare，以更多方式推动医疗保健事业的发展",
+          "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+          "summary": "隆重推出计算机使用代理、更出色的临床答案以及适用于各种医疗保健软件的新型医疗保健插件，帮助您真正完成工作。",
           "source": "OpenAI Blog",
           "published": "2026-11-16T06:00:00+00:00",
           "published_ts": 1794808800.0,
           "category": "agent"
         },
         {
-          "title": "使用 ChatGPT for Healthcare，以更多方式推动医疗保健事业的发展",
-          "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-          "summary": "隆重推出计算机使用代理、更出色的临床答案以及适用于各种医疗保健软件的新型医疗保健插件，帮助您真正完成工作。",
+          "title": "为医疗保健团队提供先进的计算机使用代理",
+          "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "summary": "",
           "source": "OpenAI Blog",
           "published": "2026-11-16T06:00:00+00:00",
           "published_ts": 1794808800.0,
@@ -687,8 +696,26 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 14,
+      "count": 16,
       "items": [
+        {
+          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+          "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T00:28:37+00:00",
+          "published_ts": 1796430517.0,
+          "category": "embodied"
+        },
+        {
+          "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+          "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+          "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。 发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向交流。 今年9月，IFA 2026在柏林举行，共接待来自155个国家的24万名观众，以及来自51个国家的2000多家参展商。展会同期还吸引了5200多名记者、博主和内容创作者。 IFA管理公司首",
+          "source": "雷峰网",
+          "published": "2026-12-04T15:08:00+00:00",
+          "published_ts": 1796396880.0,
+          "category": "embodied"
+        },
         {
           "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
           "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
@@ -824,12 +851,120 @@
       "count": 40,
       "items": [
         {
+          "title": "用了 AI 之后，我变得不幸福了",
+          "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T02:03:35+00:00",
+          "published_ts": 1796436215.0,
+          "category": "general"
+        },
+        {
+          "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "summary": "该公司在解释季度报告为何迟交时，提到了“最高层基调”的问题。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T01:29:08+00:00",
+          "published_ts": 1796434148.0,
+          "category": "general"
+        },
+        {
+          "title": "关于加密人工智能末日的谣言不断出现",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "summary": "警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一些世界上最强大的科技公司宣称，“尽快”需要更先进的加密标准。谣言[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T22:09:09+00:00",
+          "published_ts": 1796422149.0,
+          "category": "general"
+        },
+        {
+          "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
+          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "summary": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T22:07:35+00:00",
+          "published_ts": 1796422055.0,
+          "category": "general"
+        },
+        {
+          "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "summary": "OpenAI 在其实验室中邀请独立评估人员的试点项目已经招致了投诉。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T21:02:42+00:00",
+          "published_ts": 1796418162.0,
+          "category": "general"
+        },
+        {
+          "title": "机器人士兵初创公司在联合创始人被解雇、错过发薪日后走向崩溃",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "summary": "联合创始人的诉讼指控基金会首席执行官是“惯犯诈骗犯”。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-04T20:37:49+00:00",
+          "published_ts": 1796416669.0,
+          "category": "general"
+        },
+        {
+          "title": "Ars Live：如何确保人工智能造福社会",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "summary": "与我们一起聆听Alondra Nelson的演讲，她曾参与制定《人工智能权利法案》。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-04T19:48:39+00:00",
+          "published_ts": 1796413719.0,
+          "category": "general"
+        },
+        {
+          "title": "硅谷，这是你的王吗？",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "summary": "你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。我在参议院银行业看到的[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T19:15:02+00:00",
+          "published_ts": 1796411702.0,
+          "category": "general"
+        },
+        {
+          "title": "黄仁勋的证词让英伟达的麻烦变得更大",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "summary": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T18:52:15+00:00",
+          "published_ts": 1796410335.0,
+          "category": "general"
+        },
+        {
+          "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "summary": "唐纳德·特朗普总统目前仍支持正深陷困境的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询后，特朗普对记者表示，他从听证会上离开时认为“绝对不存在任何犯罪行为”。就在前一天，特朗普对《纽约时报》表示，“共和党人应该……”",
+          "source": "The Verge AI",
+          "published": "2026-12-04T18:45:03+00:00",
+          "published_ts": 1796409903.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI 因其气候污染而遭到人权投诉",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "summary": "向联合国人权理事会提交的一份新投诉称，OpenAI 未能防止高耗能人工智能数据中心对气候变化的影响所带来的“人权损害”。投诉指出 OpenAI“未能采取适当行动来防止或减轻对 […] 的人权损害",
+          "source": "The Verge AI",
+          "published": "2026-12-04T17:44:43+00:00",
+          "published_ts": 1796406283.0,
+          "category": "general"
+        },
+        {
+          "title": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+          "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客使用“自动化人工智能工具”访问了其系统，并且已直接联系了信息被泄露的用户。“受影响的用户数据[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T17:11:26+00:00",
+          "published_ts": 1796404286.0,
+          "category": "general"
+        },
+        {
           "title": "AI视频现在可以重构现实，使人们比以往任何时候都更难分辨什么是真实的",
           "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
           "summary": "AI 生成的视频不是真实的。但是，如果一段视频以真实画面开头，向您展示真实人物，但同时又以虚假的摄像机角度来呈现他们，您会有什么感受呢？在2026年，这并不是一个假设性的想法。最新的视频工具可以使用在现实世界中拍摄的真实影像来为它们所创建的视频提供基础，[…]",
           "source": "The Verge AI",
-          "published": "2026-12-04T13:10:44+00:00",
-          "published_ts": 1796389844.0,
+          "published": "2026-12-04T13:20:48+00:00",
+          "published_ts": 1796390448.0,
           "category": "general"
         },
         {
@@ -1040,21 +1175,12 @@
           "category": "general"
         },
         {
-          "title": "硅谷，这是你的王吗？",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-          "summary": "你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。我在参议院银行业看到的[…]",
-          "source": "The Verge AI",
-          "published": "2026-12-03T23:34:16+00:00",
-          "published_ts": 1796340856.0,
-          "category": "general"
-        },
-        {
-          "title": "关于加密人工智能末日的谣言不断出现",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-          "summary": "警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一些世界上最强大的科技公司宣称，“尽快”需要更先进的加密标准。谣言[…]",
-          "source": "The Verge AI",
-          "published": "2026-12-03T23:24:01+00:00",
-          "published_ts": 1796340241.0,
+          "title": "Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "summary": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工查找答案、为会议做准备、交付代码等。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-04T00:00:00+00:00",
+          "published_ts": 1796342400.0,
           "category": "general"
         },
         {
@@ -1076,111 +1202,12 @@
           "category": "general"
         },
         {
-          "title": "OpenAI 因其气候污染而遭到人权投诉",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-          "summary": "向联合国人权理事会提交的一份新投诉称，OpenAI 未能防止高耗能人工智能数据中心对气候变化的影响所带来的“人权损害”。投诉指出 OpenAI“未能采取适当行动来防止或减轻对 […] 的人权损害",
-          "source": "The Verge AI",
-          "published": "2026-12-03T20:22:46+00:00",
-          "published_ts": 1796329366.0,
-          "category": "general"
-        },
-        {
           "title": "AI最重要的指标还没有变红",
           "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
           "summary": "随着计算市场评估 Nvidia 的状况，备受关注的 GPU 租赁价格保持稳定。",
           "source": "TechCrunch AI",
           "published": "2026-12-03T19:59:55+00:00",
           "published_ts": 1796327995.0,
-          "category": "general"
-        },
-        {
-          "title": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“泄密”",
-          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-          "summary": "英伟达首席执行官黄仁勋周四在参议院听证会上作证说，如果客户出售芯片，该公司将无法可靠地追踪其芯片。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T19:52:11+00:00",
-          "published_ts": 1796327531.0,
-          "category": "general"
-        },
-        {
-          "title": "微软被厌倦数据中心 24/7 噪音和高声尖叫的家庭起诉",
-          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-          "summary": "诉讼称，与微软相关的新泽西数据中心正在摧毁孩子们的生活。",
-          "source": "Ars Technica AI",
-          "published": "2026-12-03T18:39:06+00:00",
-          "published_ts": 1796323146.0,
-          "category": "general"
-        },
-        {
-          "title": "在 Gemini API 中引入对话中指令",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "summary": "对话中的说明和工具更改预览",
-          "source": "Google AI Blog",
-          "published": "2026-12-03T18:00:00+00:00",
-          "published_ts": 1796320800.0,
-          "category": "general"
-        },
-        {
-          "title": "黄仁勋说：“董事会没有要求我离开”",
-          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-          "summary": "英伟达首席执行官黄仁勋作证称，他从英伟达辞职是因为他与一名高级员工发生婚外情，违反了公司的行为准则。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T17:36:34+00:00",
-          "published_ts": 1796319394.0,
-          "category": "general"
-        },
-        {
-          "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "summary": "iframe 显示英雄资产在描述不同 AI 新闻更新的图像卡中移动",
-          "source": "Google AI Blog",
-          "published": "2026-12-03T17:00:00+00:00",
-          "published_ts": 1796317200.0,
-          "category": "general"
-        },
-        {
-          "title": "黄解释了 Nvidia 在 2025 年 6 月禁止 Megaspeed 的原因",
-          "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-          "summary": "英伟达首席执行官黄仁勋告诉立法者，由于担心芯片走私到中国，英伟达拒绝检查其设备，因此英伟达于 2025 年 6 月停止向马来西亚数据中心运营商 Megaspeed 提供人工智能芯片。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T16:40:08+00:00",
-          "published_ts": 1796316008.0,
-          "category": "general"
-        },
-        {
-          "title": "Aikido 估值翻两番，达到 4B 美元，成为欧洲最有价值的网络安全初创公司",
-          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-          "summary": "合气道的收入在 10 个月内增长了 400%，达到约 1 亿美元。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T16:27:49+00:00",
-          "published_ts": 1796315269.0,
-          "category": "general"
-        },
-        {
-          "title": "亚马逊禁止教孩子束缚和寻找刀具的人工智能玩具",
-          "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-          "summary": "在研究人员发现一些玩具没有适当的与儿童互动的护栏后，亚马逊正在打击人工智能玩具的销售。这家零售巨头表示，人工智能玩具的卖家现在需要在上市产品之前主动获得其批准，美国 PIRG 教育基金报告称，亚马逊正在 [...]",
-          "source": "The Verge AI",
-          "published": "2026-12-03T16:24:27+00:00",
-          "published_ts": 1796315067.0,
-          "category": "general"
-        },
-        {
-          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
-          "link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-03T16:11:51+00:00",
-          "published_ts": 1796314311.0,
-          "category": "general"
-        },
-        {
-          "title": "沃伦就中国芯片销售和特朗普关系对英伟达黄仁勋大加指责",
-          "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-          "summary": "马萨诸塞州民主党参议员伊丽莎白·沃伦 (Elizabeth Warren) 就英伟达首席执行官黄仁勋 (Jensen Huang) 在中国的芯片销售、涉嫌欺骗以及与特朗普政府的关系等问题对英伟达首席执行官黄仁勋 (Jensen Huang) 进行了猛烈抨击，并将这一争议定性为国家安全和政治腐败丑闻。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T15:48:02+00:00",
-          "published_ts": 1796312882.0,
           "category": "general"
         }
       ]

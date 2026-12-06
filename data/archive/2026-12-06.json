@@ -1,0 +1,1198 @@
+{
+  "title": "AI 日报",
+  "subtitle": "大模型 · 智能体 · 具身智能",
+  "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
+  "generated_at": "2026-12-06T06:00:11+00:00",
+  "total": 274,
+  "source_count": 17,
+  "error_count": 1,
+  "errors": [
+    "VentureBeat AI: <HTTPError 429: 'Too Many Requests'>"
+  ],
+  "categories": [
+    {
+      "key": "llm",
+      "label": "大模型",
+      "color": "#2563eb",
+      "count": 37,
+      "items": [
+        {
+          "title": "亚马逊发布由文本驱动的15亿参数时间序列模型Chronos-3",
+          "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+          "summary": "亚马逊发布了Chronos-3，这是一个采用Apache 2.0许可的时间序列基础模型系列，参数范围从2500万到15亿。它可以对 32K 上下文进行零样本预测，并且可以通过有关节假日或产品发布的纯文本注释来进行引导。这篇文章“亚马逊发布Chronos-3，一款由文本引导的15亿参数时间序列模型”最初发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-06T04:15:25+00:00",
+          "published_ts": 1796530525.0,
+          "category": "llm"
+        },
+        {
+          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+          "link": "https://www.qbitai.com/2026/12/515539.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-12-05T09:19:34+00:00",
+          "published_ts": 1796462374.0,
+          "category": "llm"
+        },
+        {
+          "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+          "link": "https://www.qbitai.com/2026/12/515458.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-12-05T07:43:14+00:00",
+          "published_ts": 1796456594.0,
+          "category": "llm"
+        },
+        {
+          "title": "卫星互联网希望在印度的电信塔上占有一席之地，而不是在每个屋顶上",
+          "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+          "summary": "TRAI 提出的批发模式和直连设备规则可能会使卫星通信从家用天线转向移动网络。其建议提供了更清晰的",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-05T03:30:00+00:00",
+          "published_ts": 1796441400.0,
+          "category": "llm"
+        },
+        {
+          "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "summary": "据报道，本季度的收入停滞不前，但该公司还表示，其两款全新Frontier车型存在计费问题，广告收入可能会有所改善。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T00:14:47+00:00",
+          "published_ts": 1796429687.0,
+          "category": "llm"
+        },
+        {
+          "title": "Mistral AI发布Crashtral，一款15亿参数的碰撞模拟基础模型",
+          "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "summary": "Mistral AI发布了Crashtral，这是一个拥有15亿个参数的物理基础模型，可预测整车正面碰撞变形、应力和塑性应变。与从头开始训练相比，微调所需的模拟次数要少6.8倍至27倍。开放权重将于1月上线Hugging Face。这篇题为《Mistral AI发布Crashtral，一款拥有15亿参数的碰撞模拟基础模型》的文章最早发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T16:37:31+00:00",
+          "published_ts": 1796402251.0,
+          "category": "llm"
+        },
+        {
+          "title": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "summary": "符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT Enterprise，无需支付每位用户的月度平台费，且使用费可享五折优惠。了解如何索取报价。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-04T16:00:00+00:00",
+          "published_ts": 1796400000.0,
+          "category": "llm"
+        },
+        {
+          "title": "Ash：专为边缘计算打造的领先物理 AI 模型",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-04T15:30:06+00:00",
+          "published_ts": 1796398206.0,
+          "category": "llm"
+        },
+        {
+          "title": "阿里巴巴发布Qwen4-35B-A3B：具有100万上下文的开放权重MoE模型",
+          "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+          "summary": "阿里巴巴的Qwen团队发布了Qwen4-35B-A3B，这是一款采用Apache 2.0开源权重的MoE模型，具有30亿个活动参数、原生100万个token的上下文以及文本、图像和视频输入。它在 8 项图表基准测试中优于 Qwen3.8-27B。文章“阿里巴巴发布Qwen4-35B-A3B：具有100万上下文的开放权重MoE模型”最初发表于MarkTechPost。",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T10:50:28+00:00",
+          "published_ts": 1796381428.0,
+          "category": "llm"
+        },
+        {
+          "title": "AI Coding狂飙，离企业生产力还有多远？",
+          "link": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
+          "summary": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。 但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？ “其实还没有。”在刘伟光看来，原因并不在于模型不够强大，而是要思考这三个问题：哪些更复杂的任务可以交给AI？AI如何进入企业内部？如何让AI生成的代码乃至系统级Agent真正在企业中落地？ AI Coding转化为生产力，卡在哪？ 对企业",
+          "source": "雷峰网",
+          "published": "2026-12-04T10:43:00+00:00",
+          "published_ts": 1796380980.0,
+          "category": "llm"
+        },
+        {
+          "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+          "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+          "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨 周蕾 编辑丨岑 峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该计划已在阶跃开放平台「阶跃科研助力计划」官网（https://platform.stepfun.com/stepthesis）正式上线并开放申请。 根据官方介绍，AI 正逐步进入科研工作的更多环节，从数据整理、仿真搭建、文献梳理，到参与实验计算和复杂科研任务等。 比如阶跃列举出的这四类场景，一定程度上代表了科研中那些最消耗时间和精力，但必不可少的基础工作： 一是构建科研数据分析系统。把模型接入课题组的数据平台",
+          "source": "雷峰网",
+          "published": "2026-12-04T09:35:00+00:00",
+          "published_ts": 1796376900.0,
+          "category": "llm"
+        },
+        {
+          "title": "黄仁勋与美国参议院的悲喜剧",
+          "link": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate",
+          "summary": "Jensen Huang发现自己正忙于应对各种指控，并面临着与Alice Huang关系的负面影响，而参议员们则嘲笑并斥责这位",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T09:34:11+00:00",
+          "published_ts": 1796376851.0,
+          "category": "llm"
+        },
+        {
+          "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+          "link": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+          "summary": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。 全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质量，自动保存在本地。即使云端改名或删除，本地文件也不受影响。目前，即梦桌面端已可通过官网下载，支持macOS与Windows系统。 最近一段时间，即梦产品更新频繁，先后上线短剧工作室、动效工作室、营销工作室等功能，同步上线Seedream 5.5、Seed Audio1.5等最新创作模型，针对创作者在淡季积分消耗少、容易闲置过期的情况，还特别推出延期卡。即梦相关负责人表示，未来即梦会持续优化产品功能，针",
+          "source": "雷峰网",
+          "published": "2026-12-04T08:47:00+00:00",
+          "published_ts": 1796374020.0,
+          "category": "llm"
+        },
+        {
+          "title": "Google AI发布MedGemma 2：具备工具调用功能的开放式医疗AI模型",
+          "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+          "summary": "Google 推出了 MedGemma 2，这是一款基于 Gemma 4 构建的开放权重医疗模型。26B MoE在MedAgentBench上的得分是86.3，而E4B版本则可以在手机、平板电脑和笔记本电脑上离线运行。这篇文章“Google AI发布MedGemma 2：具备工具调用功能的开放式医疗AI模型”最初发表于MarkTechPost。",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T08:17:08+00:00",
+          "published_ts": 1796372228.0,
+          "category": "llm"
+        },
+        {
+          "title": "MiniMax M4模型上架百度词元所",
+          "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+          "summary": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:57:00+00:00",
+          "published_ts": 1796371020.0,
+          "category": "llm"
+        },
+        {
+          "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+          "link": "https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html",
+          "summary": "12月1日至4日，由新华社品牌工作办公室、新华网、新华社海南分社主办的2026企业家博鳌论坛系列活动在海南博鳌举行。作为系列活动之一，以“AI赋能 质效双升”为主题的2026人工智能与产业数字化创新论坛于2日举行。论坛期间，面壁智能副总裁周树峰接受新华网专访。周树峰认为，密度定律推动智能从云端走向端侧，智能普惠的落点是让每个人拥有“能力够强、就在身边、只属于自己”的智能。 面壁智能副总裁周树峰接受新华网专访 他表示，大模型的最大能力密度随时间呈指数级增长。也就是说，随着数据、算力、算法协同发展，实现相同智能水平所需要的参数会越来越少。他把这看作通用AI走向普惠的前提。 面壁智能内部一直追踪两条曲线。以GPT-4V为标尺，2023年要提供同级别智能，需要上千亿参数的云端大模型；今天，几十亿参数就能直接装进手机。“同等智能所需最小模型”不断变小，“端侧设备能装下的模型”不断变大，两条曲线相交的",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:40:00+00:00",
+          "published_ts": 1796370000.0,
+          "category": "llm"
+        },
+        {
+          "title": "亚马逊云科技年度技术合作伙伴奖揭晓，中美AI数据厂商OceanBase、Snowflake分获区域奖",
+          "link": "https://www.leiphone.com/category/industrynews/ZSSWtlt2l4WenC2M.html",
+          "summary": "近日，在拉斯维加斯举行的亚马逊云科技re:Invent 2026 大会上，OceanBase 获得亚马逊云科技大中华区年度技术合作伙伴奖。该奖项旨在表彰合作伙伴依托亚马逊云科技降低成本、提升业务敏捷性以及加快业务创新的落地成果与商业化表现。奖项由亚马逊云科技专家小组基于严格的标准和第三方调研机构Canalys对申报数据进行审计评选而出。该奖项是对OceanBase 在亚马逊云科技Marketplace 上的业务进展和全球客户增长的进一步肯定和认可。 本届亚马逊云科技年度技术合作伙伴奖的六家得主中，有三家来自AI数据基础设施领域。MongoDB、Snowflake 和 OceanBase 分别获得拉美区、欧洲中东及非洲区和大中华区奖。全球奖由大模型公司 Anthropic 获得，北美区和亚太及日本区的得主则分别是可观测性厂商 Dynatrace 和身份管理厂商 Okta。 多云是 OB Cl",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:37:00+00:00",
+          "published_ts": 1796369820.0,
+          "category": "llm"
+        },
+        {
+          "title": "Mistral推出Crashtral，一款能在几秒钟内预测车辆碰撞结果的AI模型",
+          "link": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+          "summary": "该模型基于八种车型超过 40,000 次全车碰撞模拟进行训练，能够预测结构变形。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T06:00:12+00:00",
+          "published_ts": 1796364012.0,
+          "category": "llm"
+        },
+        {
+          "title": "谷歌推出具备原生工具调用功能的医疗保健人工智能MedGemma 2",
+          "link": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+          "summary": "",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T05:39:56+00:00",
+          "published_ts": 1796362796.0,
+          "category": "llm"
+        },
+        {
+          "title": "认识 MiniMax M4：专为芯片限制打造的 2.74T 开源权重 MoE 模型",
+          "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+          "summary": "MiniMax发布了M4，这是一款2.74万亿参数的开放权重MoE模型，具有660亿个激活参数和100万个token的上下文。它将KV缓存卸载到SSD上，每100万个token的成本为0.80美元/3.10美元，在30项基准测试中，有27项领先于开放权重同类模型。这篇文章《认识MiniMax M4：一款专为芯片限制而打造的2.74T开放权重MoE模型》最初发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T05:28:03+00:00",
+          "published_ts": 1796362083.0,
+          "category": "llm"
+        },
+        {
+          "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
+          "link": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html",
+          "summary": "2016 年的夏天，三百多人挤在一个会议厅里听 AI 方向的学者讲话。那一年，AlphaGo 刚刚击败李世石，整个行业都沉浸在“奇点要来了”的气氛里。 中国工程院院士、鹏城实验室主任高文站上台，提醒在座各位，学术界和产业界之间，沟通平台太少了。他是大会主席，也是 GAIR 的发起人之一。那届大会，200 多位演讲者，话题横跨机器人、计算机视觉、语音识别、金融科技。边界很宽，野心很大。 试图在学产之间架一座桥 ，这是第一届全球人工智能与机器人大会（GAIR）的底色。 此后，大会没有停下脚步。2017 年，主题转向产业落地；2018 年，拆分成十几个垂直专场；2019 年，以人工智能四十周年为节点，把历史感引入议程；2020 年，AI 新基建、联邦学习、城市大脑；2021 年，自主创新与数智转型；2023 年，出海新加坡，直面大模型时代；2025 年，回到深圳，世界模型、具身数据、国产算力全部",
+          "source": "雷峰网",
+          "published": "2026-12-04T03:30:00+00:00",
+          "published_ts": 1796355000.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+          "link": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html",
+          "summary": "2025年11月4日英国高等法院就Getty Images诉Stability-AI知识产权纠纷作出一审判决（基于英国高等法院2025年11月一审判决）。Getty Images在审判阶段主动放弃训练与开发、输出侵权及数据库权利侵权等多项主张；法院驳回了Getty“模型权重构成版权法意义上侵权复制品”的二次侵权主张。商标层面，法院认定v1.x、v2.x部分特定生成实例构成有限、历史性商标侵权，但未能证明SD XL、v1.6在英国真实用户场景下产生同类侵权水印。 截至2026-12-03，本案仍处于上诉阶段。Getty Images获得上诉许可，试图重新界定模型权重的法律属性；Stability-AI未获准就商标侵权认定提起上诉，但提交被上诉人通知（respondent’s notice），在应诉过程中挑战一审关于无形AI模型可以构成法律意义上“article”以及相关进口认定，意在从底层法",
+          "source": "雷峰网",
+          "published": "2026-12-04T02:20:00+00:00",
+          "published_ts": 1796350800.0,
+          "category": "llm"
+        },
+        {
+          "title": "谷歌推出新游戏制作工具，可与人工智能“共同创造”",
+          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "summary": "根据一篇博客文章，谷歌宣布推出一款名为 Pillowfort 的新实验性人工智能游戏制作工具，该工具旨在“与人工智能共同创造”。 Pillowfort 由 Gemini 4 模型系列提供支持，让人们可以构建、迭代和发布 2D 和 3D 游戏。谷歌表示，包括 Ustwo 在内的工作室（与《纪念碑谷》开发商不同）[...]",
+          "source": "The Verge AI",
+          "published": "2026-12-03T21:08:06+00:00",
+          "published_ts": 1796332086.0,
+          "category": "llm"
+        },
+        {
+          "title": "NVIDIA 发布 CodonFM 5B，一种开放密码子级 RNA 基础模型",
+          "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+          "summary": "NVIDIA 发布了 CodonFM 5B 和 5B-CDWT，这是两个用于 mRNA 设计和变异评分的开放 4.85B 参数密码子级 RNA 模型。 NVIDIA 发布 CodonFM 5B（一种开放密码子级 RNA 基础模型）一文首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-03T16:11:33+00:00",
+          "published_ts": 1796314293.0,
+          "category": "llm"
+        },
+        {
+          "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-03T15:55:32+00:00",
+          "published_ts": 1796313332.0,
+          "category": "llm"
+        },
+        {
+          "title": "我们如何衡量一致性",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "summary": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-03T12:00:00+00:00",
+          "published_ts": 1796299200.0,
+          "category": "llm"
+        },
+        {
+          "title": "Gnani AI推出Evon v3.5语言模型支持30种印度语言",
+          "link": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+          "summary": "根据该公司自己的测试，该模型在 148 毫秒内返回了第一个令牌，在 IndicSafe 基准测试中得分为 88.4%。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T11:35:23+00:00",
+          "published_ts": 1796297723.0,
+          "category": "llm"
+        },
+        {
+          "title": "OpenAI 与埃隆·马斯克之间罕见休战，将其模型引入 Grok Build",
+          "link": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
+          "summary": "这一进展推翻了 8 月份宣布的一项有争议的决定，当时 OpenAI 表示，在 SpaceX 收购 AI 后，将终止与 Cursor 的协议",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T05:04:22+00:00",
+          "published_ts": 1796274262.0,
+          "category": "llm"
+        },
+        {
+          "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+          "link": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-03T01:46:47+00:00",
+          "published_ts": 1796262407.0,
+          "category": "llm"
+        },
+        {
+          "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+          "link": "https://sspai.com/post/119930",
+          "summary": "",
+          "source": "少数派",
+          "published": "2026-12-02T23:35:33+00:00",
+          "published_ts": 1796254533.0,
+          "category": "llm"
+        },
+        {
+          "title": "2026 年生成式 AI 推荐报告：语义 ID、强化学习 RL 和单模型服务概况",
+          "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+          "summary": "2026 年生成推荐报告绘制了来自 12 家公司的 24 个系统。快手、腾讯和 Pinterest 将级联阶段合并为 1 个生产模型，Yandex SONA 将 A/B 中的活跃用户数提升了 4.53%。 《2026 年生成式 AI 推荐报告：语义 ID、强化学习 RL 和单模型服务的前景》一文首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-02T20:27:53+00:00",
+          "published_ts": 1796243273.0,
+          "category": "llm"
+        },
+        {
+          "title": "对前沿情报的需求",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "summary": "OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-02T20:00:00+00:00",
+          "published_ts": 1796241600.0,
+          "category": "llm"
+        },
+        {
+          "title": "你终于可以保留你的谷歌搜索历史而不用喂它的人工智能",
+          "link": "https://analyticsindiamag.com/ai-news/google-lets-users-keep-search-history-without-feeding-its-ai",
+          "summary": "很快，谷歌将允许用户在谷歌搜索和谷歌地图上保留他们的搜索历史，同时选择退出生成人工智能训练。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T13:29:44+00:00",
+          "published_ts": 1796218184.0,
+          "category": "llm"
+        },
+        {
+          "title": "Celonis 推出具有新上下文模型和预测模型的企业人工智能平台",
+          "link": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
+          "summary": "Cenlonis 的企业 AI 平台将业务上下文模型与 AI 代理编排和专业预测模型相结合。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T11:56:33+00:00",
+          "published_ts": 1796212593.0,
+          "category": "llm"
+        },
+        {
+          "title": "Zoho 学校不再招收学生参加软件培训，并明确了津贴政策",
+          "link": "https://analyticsindiamag.com/ai-news/zoho-schools-drops-stipends-for-2026-intake-as-saas-sector-faces-disruption",
+          "summary": "该公司为期两年的培训计划不会向2026届的学生发放津贴，安置将取决于他们入学时的空缺职位。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T06:41:05+00:00",
+          "published_ts": 1796193665.0,
+          "category": "llm"
+        },
+        {
+          "title": "在 ChatGPT 中为更多人带来点",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "summary": "现在，ChatGPT Plus 可在全球范围内使用 Dots。获得一个积极主动的助手，可以处理日常任务，跨应用程序工作，并在家庭和工作中提供帮助。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-02T00:00:00+00:00",
+          "published_ts": 1796169600.0,
+          "category": "llm"
+        },
+        {
+          "title": "Anthropic 推迟人工智能模型训练以解决安全和“自我改进”问题",
+          "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "summary": "而新的14天等待期旨在对人工智能“自我完善”施加“速度限制”。",
+          "source": "Ars Technica AI",
+          "published": "2026-11-30T17:22:08+00:00",
+          "published_ts": 1796059328.0,
+          "category": "llm"
+        }
+      ]
+    },
+    {
+      "key": "agent",
+      "label": "智能体",
+      "color": "#7c3aed",
+      "count": 36,
+      "items": [
+        {
+          "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+          "link": "https://www.qbitai.com/2026/12/515599.html",
+          "summary": "Agent框架也有苦涩的教训",
+          "source": "量子位",
+          "published": "2026-12-06T04:13:24+00:00",
+          "published_ts": 1796530404.0,
+          "category": "agent"
+        },
+        {
+          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+          "link": "https://www.qbitai.com/2026/12/515519.html",
+          "summary": "1999年，Agent就得有记忆了",
+          "source": "量子位",
+          "published": "2026-12-05T09:13:19+00:00",
+          "published_ts": 1796461999.0,
+          "category": "agent"
+        },
+        {
+          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T04:00:48+00:00",
+          "published_ts": 1796443248.0,
+          "category": "agent"
+        },
+        {
+          "title": "人工智能失控的最大障碍是计算成本",
+          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "summary": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T13:00:00+00:00",
+          "published_ts": 1796389200.0,
+          "category": "agent"
+        },
+        {
+          "title": "随着代理编码的蓬勃发展，Devin的开发者Cognition的估值飙升至780亿美元",
+          "link": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+          "summary": "Cognition 表示，这笔 30 亿美元的新资金将用于支持开发能够与工程团队协同工作的人工智能代理，并扩展其软件。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T05:51:10+00:00",
+          "published_ts": 1796363470.0,
+          "category": "agent"
+        },
+        {
+          "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+          "link": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作 · 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-04T00:24:25+00:00",
+          "published_ts": 1796343865.0,
+          "category": "agent"
+        },
+        {
+          "title": "我的人工智能购物代理在黑色星期五让我失望了",
+          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+          "summary": "在假日购物季到来之前，科技公司推出了面向消费者的机器人，这些机器人可以读取用户的电子邮件、浏览网页，并据称可以代表他们进行购物。承诺是人工智能可以搜索商品，在零售商网站上完成结帐流程，并在人类用户批准后自动完成购买[...]",
+          "source": "The Verge AI",
+          "published": "2026-12-03T17:50:09+00:00",
+          "published_ts": 1796320209.0,
+          "category": "agent"
+        },
+        {
+          "title": "Dew 的新网络浏览器是带有 AI 代理的 Arc 替代品",
+          "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+          "summary": "Dew 的新浏览器是带有 AI 代理的 Arc 替代品，仅在 Mac 上可用，并计划支持 Linux 和 Windows。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-03T15:17:42+00:00",
+          "published_ts": 1796311062.0,
+          "category": "agent"
+        },
+        {
+          "title": "Tech Mahindra 在“零客户端”代理人工智能推送中向 50,000 名员工推出 Gemini Enterprise",
+          "link": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+          "summary": "据该公司称，Tech Mahindra 与 Google Cloud 的内部技能计划已生成超过 12,500 个技能徽章。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T12:35:15+00:00",
+          "published_ts": 1796301315.0,
+          "category": "agent"
+        },
+        {
+          "title": "Ai2 发布 MolmoWeb 2：使用强化学习 RL 训练的开放视觉 Web 代理",
+          "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+          "summary": "Ai2 发布了 MolmoWeb 2，这是一个基于 Qwen3.5 构建的开放式可视化 Web 代理系列，有 4B、9B 和 27B 尺寸。在 Ai2 的测试中，27B 模型在 WebVoyager 上的得分为 94.2%，在 Online-Mind2Web 上的得分为 75.3%。 Ai2 发布 MolmoWeb 2：使用强化学习 RL 训练的开放视觉网络代理一文首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-03T06:50:44+00:00",
+          "published_ts": 1796280644.0,
+          "category": "agent"
+        },
+        {
+          "title": "Deepinder Goyal 开放 Ether，由“流氓”Zomato 工程师构建的企业人工智能平台",
+          "link": "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
+          "summary": "该平台允许员工使用自然语言构建和部署人工智能应用程序、工作流程和代理，而无需依赖工程团队。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T06:28:43+00:00",
+          "published_ts": 1796279323.0,
+          "category": "agent"
+        },
+        {
+          "title": "Vertage 开设海得拉巴 GCC，融合专业人才和人工智能工作编排",
+          "link": "https://analyticsindiamag.com/ai-news/vertage-opens-hyderabad-gcc-to-expand-specialist-talent-and-ai-services",
+          "summary": "GCC 将通过专注于工程、技术、数据、分析和科学的团队为印度的企业客户和 Vertage 的全球计划提供支持。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T06:16:49+00:00",
+          "published_ts": 1796278609.0,
+          "category": "agent"
+        },
+        {
+          "title": "OpenAI 为全球 ChatGPT Plus 用户带来 Dots 个人人工智能代理",
+          "link": "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide",
+          "summary": "该公司正在为每个 Dot 开发一个电子邮件地址，这将允许用户转发电子邮件并将其代理纳入安排对话中。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T05:28:51+00:00",
+          "published_ts": 1796275731.0,
+          "category": "agent"
+        },
+        {
+          "title": "Salesforce 的 Agentforce 推广遭遇人工智能收入增长质疑",
+          "link": "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth",
+          "summary": "该公司报告称，人工智能产品预订量增长了 180%，但其第四季度收入预测低于分析师预期。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T05:16:54+00:00",
+          "published_ts": 1796275014.0,
+          "category": "agent"
+        },
+        {
+          "title": "埃森哲、Jio 押注 4.8 亿美元向美国和欧洲巨头出售自主人工智能",
+          "link": "https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture",
+          "summary": "埃森哲和 Jio 的合资企业最初将瞄准美国和欧洲的电信、零售和能源客户，预计将于 2027 年开始运营。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T12:24:08+00:00",
+          "published_ts": 1796214248.0,
+          "category": "agent"
+        },
+        {
+          "title": "Coforge 推出七阶段 ADLC 平台以安全扩展 AI 代理",
+          "link": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
+          "summary": "Coforge 的 Nuuron 企业人工智能套件下的新平台引入了内置性能测试和治理检查的七个开发阶段。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T10:56:40+00:00",
+          "published_ts": 1796209000.0,
+          "category": "agent"
+        },
+        {
+          "title": "AWS 使用 DuckDB 来加速 AI 代理的数据查询",
+          "link": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
+          "summary": "此次集成为 Amazon Athena 带来了更快、成本更低的查询，AWS 计划将 DuckDB 支持扩展到 EMR 和 Redshift。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T09:55:33+00:00",
+          "published_ts": 1796205333.0,
+          "category": "agent"
+        },
+        {
+          "title": "构建 GenAI 应用程序和 AI 代理？英特尔可以告诉你如何在你的笔记本电脑上做到这一点",
+          "link": "https://analyticsindiamag.com/ai-highlights/building-genai-apps-and-ai-agents-intel-can-tell-how-to-do-it-on-your-laptop",
+          "summary": "英特尔将展示其平台如何帮助企业人工智能开发人员在本地构建和运行 GenAI 应用程序和人工智能代理。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T06:58:45+00:00",
+          "published_ts": 1796194725.0,
+          "category": "agent"
+        },
+        {
+          "title": "Momentic 构建可适应产品变化的软件测试",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "summary": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-02T00:00:00+00:00",
+          "published_ts": 1796169600.0,
+          "category": "agent"
+        },
+        {
+          "title": "构建下一个认知网络",
+          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "summary": "几十年来，经典的二进制计算已经形成了现代数字技术的基础。这种基于规则的确定性系统具有高度精确性和可预测性，非常适合数学逻辑、电子表格和数据库管理。但今天的工作负载本质上更加模糊和概率性。例如，代理人工智能、先进机器人技术和分子模拟本质上是",
+          "source": "MIT Tech Review AI",
+          "published": "2026-12-01T15:00:00+00:00",
+          "published_ts": 1796137200.0,
+          "category": "agent"
+        },
+        {
+          "title": "通过人工智能检测和响应保护企业安全",
+          "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+          "summary": "销售经理要求人工智能代理准备客户简报。它搜索内部文件、客户关系管理 (CRM) 系统和电子邮件线程，然后调用生产力工具并总结结果。结果看起来可信，但没有人能够解释代理使用了哪些文件、身份、应用程序或权限，或者是否跨越了……",
+          "source": "MIT Tech Review AI",
+          "published": "2026-12-01T13:00:00+00:00",
+          "published_ts": 1796130000.0,
+          "category": "agent"
+        },
+        {
+          "title": "通过人工智能现代化提高企业网络的风险",
+          "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "summary": "企业网络承受着巨大的压力。随着企业争相部署人工智能，该技术正迅速成为网络上最大的需求来源。现在，代理人工智能正在增加负载。与人类工作者执行的相同任务相比，人工智能代理执行的任务产生的网络流量估计多 450%。作为…",
+          "source": "MIT Tech Review AI",
+          "published": "2026-12-01T12:00:00+00:00",
+          "published_ts": 1796126400.0,
+          "category": "agent"
+        },
+        {
+          "title": "亚马逊再次尝试生产力软件，这次是人工智能代理",
+          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "summary": "人工智能代理可以对文档、电子表格、演示文稿进行编辑、留下评论。",
+          "source": "Ars Technica AI",
+          "published": "2026-11-30T20:13:36+00:00",
+          "published_ts": 1796069616.0,
+          "category": "agent"
+        },
+        {
+          "title": "代理如何重塑软件工程",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "summary": "谷歌反重力主角瓦伦·莫汉 (Varun Mohan) 的肖像在户外微笑，戴着眼镜，穿着深绿色针织 Polo 衫。",
+          "source": "Google AI Blog",
+          "published": "2026-11-30T17:00:00+00:00",
+          "published_ts": 1796058000.0,
+          "category": "agent"
+        },
+        {
+          "title": "Netomi 为企业解锁代理网络",
+          "link": "https://openai.com/business/customer-stories/netomi-2026",
+          "summary": "Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-30T08:00:00+00:00",
+          "published_ts": 1796025600.0,
+          "category": "agent"
+        },
+        {
+          "title": "完全在 Hub 上评估代理",
+          "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-11-28T00:00:00+00:00",
+          "published_ts": 1795824000.0,
+          "category": "agent"
+        },
+        {
+          "title": "群、群组、团伙：如何构建、训练和评估多智能体系统",
+          "link": "https://huggingface.co/blog/training-swarms",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-11-26T00:00:00+00:00",
+          "published_ts": 1795651200.0,
+          "category": "agent"
+        },
+        {
+          "title": "亚马逊表示，黑客的人工智能代理在几乎没有人类输入的情况下发现并利用了 0day",
+          "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+          "summary": "事实证明，Cairn 人工智能框架对于防御者和攻击者来说都是一个福音。",
+          "source": "Ars Technica AI",
+          "published": "2026-11-24T12:30:05+00:00",
+          "published_ts": 1795523405.0,
+          "category": "agent"
+        },
+        {
+          "title": "iFood 如何在 15,000 个存储库中扩展编码代理",
+          "link": "https://openai.com/business/customer-stories/ifood",
+          "summary": "",
+          "source": "OpenAI Blog",
+          "published": "2026-11-24T00:00:00+00:00",
+          "published_ts": 1795478400.0,
+          "category": "agent"
+        },
+        {
+          "title": "面向内部法务的互联智能",
+          "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+          "summary": "观看OpenAI的Stacey Wang和Craig Bruney、LECG的Mary O’Carroll以及Cooley的Richard Segal探讨人工智能如何帮助内部法务团队关联业务背景、建立可重复使用的工作流程并从外部律师那里获得更多帮助。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-23T08:00:00+00:00",
+          "published_ts": 1795420800.0,
+          "category": "agent"
+        },
+        {
+          "title": "如何建立和维持能动性评估",
+          "link": "https://huggingface.co/blog/agentic-evals",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-11-23T00:00:00+00:00",
+          "published_ts": 1795392000.0,
+          "category": "agent"
+        },
+        {
+          "title": "探索 Codex 安全插件",
+          "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+          "summary": "观看 Codex 安全插件的演示并查看实际工作流程，从入门到查看记录中显示的结果。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-19T00:00:00+00:00",
+          "published_ts": 1795046400.0,
+          "category": "agent"
+        },
+        {
+          "title": "查看 PR 扫描的实际应用",
+          "link": "https://openai.com/business/learn/pr-scans-demo",
+          "summary": "观看 PR 扫描的演练，并了解演示者如何在拉取请求工作流程中审查扫描结果。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-19T00:00:00+00:00",
+          "published_ts": 1795046400.0,
+          "category": "agent"
+        },
+        {
+          "title": "研究加速：不规则前沿",
+          "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+          "summary": "OpenAI 评估了编码代理如何加速人工智能研究，它们的表现仍不均衡，以及这对于递归自我改进意味着什么。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-18T08:00:00+00:00",
+          "published_ts": 1794988800.0,
+          "category": "agent"
+        },
+        {
+          "title": "为医疗保健团队提供先进的计算机使用代理",
+          "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "summary": "",
+          "source": "OpenAI Blog",
+          "published": "2026-11-16T06:00:00+00:00",
+          "published_ts": 1794808800.0,
+          "category": "agent"
+        },
+        {
+          "title": "使用 ChatGPT for Healthcare，以更多方式推动医疗保健事业的发展",
+          "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+          "summary": "隆重推出计算机使用代理、更出色的临床答案以及适用于各种医疗保健软件的新型医疗保健插件，帮助您真正完成工作。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-16T06:00:00+00:00",
+          "published_ts": 1794808800.0,
+          "category": "agent"
+        }
+      ]
+    },
+    {
+      "key": "embodied",
+      "label": "具身智能",
+      "color": "#059669",
+      "count": 16,
+      "items": [
+        {
+          "title": "Odyssey首席执行官Oliver Cameron教您如何训练机器人",
+          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "summary": "今天，我们有一期有趣的《解码器》节目——这是我们在AWS re:Invent大会上与Oliver Cameron一起进行的现场录制。他是Odyssey的首席执行官，这是一家人工智能公司，致力于构建所谓的“世界模型”，这些模型能够控制现实世界中的机器人和其他机械设备。Oliver花了数年时间从事自动驾驶 […]",
+          "source": "The Verge AI",
+          "published": "2026-12-05T14:09:12+00:00",
+          "published_ts": 1796479752.0,
+          "category": "embodied"
+        },
+        {
+          "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+          "link": "https://www.qbitai.com/2026/12/515122.html",
+          "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+          "source": "量子位",
+          "published": "2026-12-05T05:13:53+00:00",
+          "published_ts": 1796447633.0,
+          "category": "embodied"
+        },
+        {
+          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+          "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T00:28:37+00:00",
+          "published_ts": 1796430517.0,
+          "category": "embodied"
+        },
+        {
+          "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+          "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+          "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。 发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向交流。 今年9月，IFA 2026在柏林举行，共接待来自155个国家的24万名观众，以及来自51个国家的2000多家参展商。展会同期还吸引了5200多名记者、博主和内容创作者。 IFA管理公司首",
+          "source": "雷峰网",
+          "published": "2026-12-04T15:08:00+00:00",
+          "published_ts": 1796396880.0,
+          "category": "embodied"
+        },
+        {
+          "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
+          "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
+          "summary": "2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。 这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一段话”走到“迈出一步、想出一个世界”，其间拥有狂热与幻灭的几次轮回，有寒冬与盛夏的交替。这条从感知到认知、从数字到物理、从模仿到理解的攀登之路上，每一处里程碑旁几乎都站着这批华人学者的身影，他们的青涩与成熟，每一次高光与成就，GAIR 全球人工智能与机器人大会都一一见证着。 GAIR 全球人工智能与机器人大会创办于 2016 年，由鹏城实验室主任高文院士、香港中文大学（深圳）校长徐扬生院士、GAIR 研",
+          "source": "雷峰网",
+          "published": "2026-12-04T08:45:00+00:00",
+          "published_ts": 1796373900.0,
+          "category": "embodied"
+        },
+        {
+          "title": "中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？",
+          "link": "https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html",
+          "summary": "个体理性叠加起来，反而产生集体非理性。这是经典的「囚徒困境」。 如今，这场博弈正发生在扫地机器人行业。 扫地机已经是一个认知度非常高的清洁电器品类。IDC数据显示，2025年全球家用清洁机器人市场出货量达3272万台，同比增长20.1%，其中扫地机器人出货2412.4万台，增长17.1%。全球出货量前五，清一色是中国厂商的名字。 但牌桌的另一边，却没有多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中国市场？为什么偏偏是扫地机？ 01 一个不",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:19:00+00:00",
+          "published_ts": 1796368740.0,
+          "category": "embodied"
+        },
+        {
+          "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
+          "link": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
+          "summary": "要闻提示 1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 2.DeepSeek发布AI系统性风险管理政策 3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失 4.MiniMax、月之暗面开始招聘具身智能人才 5.安克创新回应3C证书暂停：系标识印刷问题，不涉电芯安全 6.奈雪的茶创始人夫妇已申报缴纳个税：企业生产运营未受影响 7.冲上热搜！苹果输入法被指输入“学校”会自动联想到贵阳某中学，客服回应 8.特斯拉已叫停车载AI芯片项目：开发过程遇阻，马斯克放弃AI4.5芯片 今日头条 巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 当地时间12月1日，伯克希尔-哈撒韦公司发布公告称，沃伦・巴菲特平静离世，终年96岁。巴菲特的个人财富约1600亿美元（约合人民币1.06万亿元），约有99.5%是伯克希尔的股票。2006年",
+          "source": "雷峰网",
+          "published": "2026-12-04T02:12:00+00:00",
+          "published_ts": 1796350320.0,
+          "category": "embodied"
+        },
+        {
+          "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+          "link": "https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html",
+          "summary": "一个聊天机器人，让航空公司赔了812加元，也赔上了信任。 这是碳硅道统案例库首篇标杆复盘，我们用“道术错位”框架，拆解这起AI事故的深层逻辑。 2022年11月，加拿大乘客杰克·莫法特的祖母离世，他需要安排丧亲出行，于是在加拿大航空官网咨询丧亲优惠票价，与网站内置聊天机器人展开交互。这款机器人是官网自动化客服渠道，负责政策答疑，但其内部考核指标、成本目标与底层技术细节并未对外公开。 机器人告知莫法特，如果需要即刻出行，或是已经完成旅行，可以在机票签发日起90天之内提交丧亲优惠票价申请。但就在同个官网的政策页面，白纸黑字写明：旅行结束之后，不再受理丧亲票价的追溯申请。同一企业的官方渠道，输出了两套互相矛盾的规则。 莫法特采信机器人给出的答复，完成购票，后续按照90天期限提交优惠申请，却遭到加拿大航空拒绝。莫法特也曾致电人工客服咨询丧亲票价，但公开裁判文书没有显示人工客服曾向其说明旅行结束后不",
+          "source": "雷峰网",
+          "published": "2026-12-04T02:11:00+00:00",
+          "published_ts": 1796350260.0,
+          "category": "embodied"
+        },
+        {
+          "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
+          "link": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html",
+          "summary": "2018年3月18日，美国亚利桑那州坦佩市。夜色中，一名推着自行车的行人横穿马路，被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，行人当场死亡。 依据NTSB调查报告记录：碰撞发生前5.6秒传感器已经探测到该行人，但系统始终未能将其准确识别为行人，也无法可靠预测行进轨迹；直至碰撞前约1.2秒，系统才判定碰撞迫近，而此时工况已经超出系统制动响应规格。同时系统在自动驾驶模式下被设计为禁止执行紧急制动与碰撞缓解动作，全部避险责任被移交车内安全员。 这起悲剧的根源，并非某一个孤立算法bug，而是一套多层安全闸门连环崩塌的复合闸门失效。如果说Getty案是数字世界里规则定义的博弈，Uber事故则是物理世界中，碳基安全防线在硅基执行链路里的执行之殇。 诊断：三道闸门的连环崩塌 NTSB（美国国家运输安全委员会）的调查报告揭开了一个残酷的真相：这不是一次简单的“技术意外”，而是C类：闸门失效的典",
+          "source": "雷峰网",
+          "published": "2026-12-04T02:03:00+00:00",
+          "published_ts": 1796349780.0,
+          "category": "embodied"
+        },
+        {
+          "title": "印度物理人工智能数据热潮有一个肮脏的秘密",
+          "link": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+          "summary": "印度物理人工智能初创公司正在收集真实世界的数据来训练机器人。但该行业仍在研究如何、做什么以及在谁的同意下进行。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T14:00:00+00:00",
+          "published_ts": 1796306400.0,
+          "category": "embodied"
+        },
+        {
+          "title": "从机器狗到人形机器人，中国收紧机器人出口管制",
+          "link": "https://analyticsindiamag.com/ai-news/china-imposes-export-controls-on-advanced-legged-robots-and-related-innovations",
+          "summary": "新规则涵盖高性能机器人、集成关节、专用软件和技术，出口商需要获得政府批准",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-03T07:12:02+00:00",
+          "published_ts": 1796281922.0,
+          "category": "embodied"
+        },
+        {
+          "title": "总部位于浦那的 Unbox Robotics 与德国 BUDDE 集团合作，拓展欧洲业务",
+          "link": "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
+          "summary": "此次合作将 Unbox Robotics 的仓库自动化系统与 BUDDE Group 的物流专业知识相结合，探索欧洲市场的项目。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T09:06:59+00:00",
+          "published_ts": 1796202419.0,
+          "category": "embodied"
+        },
+        {
+          "title": "随着 Robotaxi 网络的扩展，Waymo 利用 AMD 进行机载计算",
+          "link": "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands",
+          "summary": "根据多年合作伙伴关系，Waymo 将使用 AMD 的嵌入式处理器（包括 x86 芯片）在其整个系统中进行感知、规划和实时车辆控制。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-02T06:53:21+00:00",
+          "published_ts": 1796194401.0,
+          "category": "embodied"
+        },
+        {
+          "title": "中国的新出口规则可能会阻止美国获得机器人硬件",
+          "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "summary": "特斯拉等美国公司仍然严重依赖中国的机器人供应链。",
+          "source": "Ars Technica AI",
+          "published": "2026-11-30T22:07:30+00:00",
+          "published_ts": 1796076450.0,
+          "category": "embodied"
+        },
+        {
+          "title": "大苏黎世：物理人工智能前沿实验室",
+          "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "summary": "总部位于苏黎世的初创公司 Enact Intelligence 最近完成了 3000 万美元的种子前融资，由人工智能先驱 Yann LeCun、Mistral 首席执行官 Arthur Mensch 和 Hugging Face 联合创始人 Thomas Wolf 投资。他们的赌注是赋予机器人触觉。机器人可以在一瞬间识别出水杯，但知道如何牢牢地抓住它而不......",
+          "source": "MIT Tech Review AI",
+          "published": "2026-11-30T13:00:00+00:00",
+          "published_ts": 1796043600.0,
+          "category": "embodied"
+        },
+        {
+          "title": "亚马逊无人机送洗发水后坠毁在车库，引起美国联邦航空局调查",
+          "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
+          "summary": "亚马逊表示，Prime Air 无人机在 2026 年完成了“数十万次”送货。",
+          "source": "Ars Technica AI",
+          "published": "2026-11-24T18:47:57+00:00",
+          "published_ts": 1795546077.0,
+          "category": "embodied"
+        }
+      ]
+    },
+    {
+      "key": "general",
+      "label": "综合",
+      "color": "#64748b",
+      "count": 39,
+      "items": [
+        {
+          "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+          "link": "https://www.qbitai.com/2026/12/515585.html",
+          "summary": "皮衣换成了夹克，没变的是面临的危机。",
+          "source": "量子位",
+          "published": "2026-12-06T04:01:42+00:00",
+          "published_ts": 1796529702.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+          "link": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T23:42:33+00:00",
+          "published_ts": 1796514153.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T20:22:40+00:00",
+          "published_ts": 1796502160.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI和Anthropic在互联网加密技术中发现了“弱点”",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "summary": "OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷根植于我们当前加密系统的数学原理之中。这两家公司表示，他们立即向美国政府披露了这些漏洞，并承认他们就是所指的“前沿SI公司”……",
+          "source": "The Verge AI",
+          "published": "2026-12-05T19:52:40+00:00",
+          "published_ts": 1796500360.0,
+          "category": "general"
+        },
+        {
+          "title": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "summary": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T18:51:03+00:00",
+          "published_ts": 1796496663.0,
+          "category": "general"
+        },
+        {
+          "title": "鸿蒙星光盛典把排面留给伙伴",
+          "link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T15:42:51+00:00",
+          "published_ts": 1796485371.0,
+          "category": "general"
+        },
+        {
+          "title": "Sakana AI推出统一的几何深度学习框架HilbNets",
+          "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "summary": "Sakana AI和4所大学推出了HilbNets，这是一个几何深度学习框架，其中每个点都可以承载一个完整的函数。GCN、层网络和规范网络成为特殊情况，并有收敛性和可迁移性证明作为支撑。这篇文章“Sakana AI推出统一的几何深度学习框架HilbNets”最初发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-05T15:18:20+00:00",
+          "published_ts": 1796483900.0,
+          "category": "general"
+        },
+        {
+          "title": "人工智能几乎可以打造任何东西。但它能做得好吗？",
+          "link": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+          "summary": "随着人工智能降低了构建软件的门槛，Figma认为，设计判断、产品思维和人类创造力将变得更有价值。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-05T11:30:00+00:00",
+          "published_ts": 1796470200.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+          "link": "https://www.qbitai.com/2026/12/515507.html",
+          "summary": "两条技术路线，寻找四维空间的反例",
+          "source": "量子位",
+          "published": "2026-12-05T09:05:18+00:00",
+          "published_ts": 1796461518.0,
+          "category": "general"
+        },
+        {
+          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+          "link": "https://sspai.com/prime/story/inside-release-notes-261205",
+          "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+          "source": "少数派",
+          "published": "2026-12-05T09:01:11+00:00",
+          "published_ts": 1796461271.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI和Anthropic关于密码学最新进展的联合声明",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "summary": "OpenAI 和 Anthropic 报告了某些在线加密技术的弱点，并支持更快地采用不受影响的 NIST 后量子标准。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-05T09:00:00+00:00",
+          "published_ts": 1796461200.0,
+          "category": "general"
+        },
+        {
+          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+          "link": "https://sspai.com/post/120053",
+          "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
+          "source": "少数派",
+          "published": "2026-12-05T07:57:37+00:00",
+          "published_ts": 1796457457.0,
+          "category": "general"
+        },
+        {
+          "title": "最新研究：失眠怕不是缺维D了",
+          "link": "https://www.qbitai.com/2026/12/515422.html",
+          "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+          "source": "量子位",
+          "published": "2026-12-05T05:18:55+00:00",
+          "published_ts": 1796447935.0,
+          "category": "general"
+        },
+        {
+          "title": "Claude之父：黄仁勋是个贪婪的人",
+          "link": "https://www.qbitai.com/2026/12/515393.html",
+          "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+          "source": "量子位",
+          "published": "2026-12-05T05:16:43+00:00",
+          "published_ts": 1796447803.0,
+          "category": "general"
+        },
+        {
+          "title": "用了 AI 之后，我变得不幸福了",
+          "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-05T02:03:35+00:00",
+          "published_ts": 1796436215.0,
+          "category": "general"
+        },
+        {
+          "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "summary": "该公司在解释季度报告为何迟交时，提到了“最高层基调”的问题。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T01:29:08+00:00",
+          "published_ts": 1796434148.0,
+          "category": "general"
+        },
+        {
+          "title": "关于加密人工智能末日的谣言不断出现",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "summary": "警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一些世界上最强大的科技公司宣称，“尽快”需要更先进的加密标准。谣言[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T22:09:09+00:00",
+          "published_ts": 1796422149.0,
+          "category": "general"
+        },
+        {
+          "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
+          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "summary": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T22:07:35+00:00",
+          "published_ts": 1796422055.0,
+          "category": "general"
+        },
+        {
+          "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "summary": "OpenAI 在其实验室中邀请独立评估人员的试点项目已经招致了投诉。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T21:02:42+00:00",
+          "published_ts": 1796418162.0,
+          "category": "general"
+        },
+        {
+          "title": "机器人士兵初创公司在联合创始人被解雇、错过发薪日后走向崩溃",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "summary": "联合创始人的诉讼指控基金会首席执行官是“惯犯诈骗犯”。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-04T20:37:49+00:00",
+          "published_ts": 1796416669.0,
+          "category": "general"
+        },
+        {
+          "title": "Ars Live：如何确保人工智能造福社会",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "summary": "与我们一起聆听Alondra Nelson的演讲，她曾参与制定《人工智能权利法案》。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-04T19:48:39+00:00",
+          "published_ts": 1796413719.0,
+          "category": "general"
+        },
+        {
+          "title": "硅谷，这是你的王吗？",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "summary": "你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。我在参议院银行业看到的[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T19:15:02+00:00",
+          "published_ts": 1796411702.0,
+          "category": "general"
+        },
+        {
+          "title": "黄仁勋的证词让英伟达的麻烦变得更大",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "summary": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-04T18:52:15+00:00",
+          "published_ts": 1796410335.0,
+          "category": "general"
+        },
+        {
+          "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "summary": "唐纳德·特朗普总统目前仍支持正深陷困境的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询后，特朗普对记者表示，他从听证会上离开时认为“绝对不存在任何犯罪行为”。就在前一天，特朗普对《纽约时报》表示，“共和党人应该……”",
+          "source": "The Verge AI",
+          "published": "2026-12-04T18:45:03+00:00",
+          "published_ts": 1796409903.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI 因其气候污染而遭到人权投诉",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "summary": "向联合国人权理事会提交的一份新投诉称，OpenAI 未能防止高耗能人工智能数据中心对气候变化的影响所带来的“人权损害”。投诉指出 OpenAI“未能采取适当行动来防止或减轻对 […] 的人权损害",
+          "source": "The Verge AI",
+          "published": "2026-12-04T17:44:43+00:00",
+          "published_ts": 1796406283.0,
+          "category": "general"
+        },
+        {
+          "title": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+          "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客使用“自动化人工智能工具”访问了其系统，并且已直接联系了信息被泄露的用户。“受影响的用户数据[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T17:11:26+00:00",
+          "published_ts": 1796404286.0,
+          "category": "general"
+        },
+        {
+          "title": "AI视频现在可以重构现实，使人们比以往任何时候都更难分辨什么是真实的",
+          "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "summary": "AI 生成的视频不是真实的。但是，如果一段视频以真实画面开头，向您展示真实人物，但同时又以虚假的摄像机角度来呈现他们，您会有什么感受呢？在2026年，这并不是一个假设性的想法。最新的视频工具可以使用在现实世界中拍摄的真实影像来为它们所创建的视频提供基础，[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-04T13:20:48+00:00",
+          "published_ts": 1796390448.0,
+          "category": "general"
+        },
+        {
+          "title": "华为可能会让英伟达在中国失去地位",
+          "link": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
+          "summary": "英伟达首席执行官黄仁勋曾多次警告称，限制英伟达进入中国可能会壮大国内竞争对手，特别是华为。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T12:49:32+00:00",
+          "published_ts": 1796388572.0,
+          "category": "general"
+        },
+        {
+          "title": "三星表示已为11家美国芯片厂落实了用地",
+          "link": "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories",
+          "summary": "随着对先进半导体的需求不断增加，以及客户寻求更大的生产能力，这家韩国芯片制造商正在扩大其在美国的制造雄心。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T12:01:19+00:00",
+          "published_ts": 1796385679.0,
+          "category": "general"
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "link": "https://sspai.com/post/120038",
+          "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-04T10:39:05+00:00",
+          "published_ts": 1796380745.0,
+          "category": "general"
+        },
+        {
+          "title": "汇丰银行：人工智能通缩将对印度IT业的增长造成压力，直至2029财年",
+          "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+          "summary": "报告估计，到2027财年末，人工智能可能会影响多达75%的印度IT服务业务，预计该行业将在2029财年恢复增长。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T10:36:35+00:00",
+          "published_ts": 1796380595.0,
+          "category": "general"
+        },
+        {
+          "title": "2200MPa/2400MPa 小米超强钢获评“国际领先水平”",
+          "link": "https://www.leiphone.com/category/industrynews/ToowaQqwU6W8y2i3.html",
+          "summary": "12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。 评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。 2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰撞时的变形与侵入风险；在同等强度目标下，更先进的材料还能实现更好的轻量化，带来更低能耗与更好的动态操控。 不过，此类材料的研发门槛极高——强度、韧性、制造工艺、氢脆开裂、成本等多项指标需同时满足，且强",
+          "source": "雷峰网",
+          "published": "2026-12-04T09:07:00+00:00",
+          "published_ts": 1796375220.0,
+          "category": "general"
+        },
+        {
+          "title": "LTM 在班加罗尔开设 Gemini 体验中心",
+          "link": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+          "summary": "班加罗尔中心将展示Gemini在包括制造业、银行业和零售业在内的五个行业的应用。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-04T08:55:06+00:00",
+          "published_ts": 1796374506.0,
+          "category": "general"
+        },
+        {
+          "title": "AI 已经能「开盒」所有人",
+          "link": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "AI 已经不知不觉中，改变了人类社会里太多的规则 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-04T08:48:03+00:00",
+          "published_ts": 1796374083.0,
+          "category": "general"
+        },
+        {
+          "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
+          "link": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html",
+          "summary": "12月4日，全新一代大折叠华为Mate X8迎来首销。全渠道同步开售之后，线上平台迅速售罄，线下门店客流云集、购机队伍有序排起，市场热度远超预期。从预约阶段持续攀升的关注度，到首销当日集中释放的抢购热潮，华为Mate X8延续大折叠系列一贯强劲的市场号召力，以“眼前一亮，大不一样”的全方位焕新体验，回应消费者对“史上最强大折叠”的热切期待。 这份高涨的市场反响，首先来自消费者对华为Mate X8外观设计的认可。新机推出青云锦、紫金锦、丹霞锦、苍穹黑、雪域白五款焕新配色，并对背板、摄像头模组、腰线进行全面重构，辨识度与高级感同步拉满，是华为大折叠史上外观升级幅度最大的一次。其中，紫金锦沉稳大气而不失张力；青云锦清雅利落且富有科技感，既能在商务场合中尽显从容格调，又契合日常多样穿搭风格，让折叠机不再只是一款通讯工具，更成为承载审美品味的随身单品。 屏幕作为折叠手机的核心载体，华为Mate X8",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:49:00+00:00",
+          "published_ts": 1796370540.0,
+          "category": "general"
+        },
+        {
+          "title": "2026稀土掘金JueJinXLab 年度大会观众报名开启",
+          "link": "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html",
+          "summary": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名 2026 年 12 月 26 日（周六）09:00–17:00，2026JueJinXLab年度大会将在深圳举行。本届大会由稀土掘金主办，以「AI 带来的新生意」为主题，通过主论坛、四个分论坛、现场开放麦和 AI 作品展区，探讨 AI 如何让过去成本过高的产品与服务成为可能，以及开发者和小团队如何找到第一批愿意付费的客户。 大会已开放线下观众报名，活动免费，采用审核制。据主办方介绍，目前已超过几百人报名，报名者以 AI 深度使用者和 AI 行业从业者为主。 上午主论坛：主题演讲与圆桌对谈 月比特科技创始人、IDEA 研究院荣誉首席科学家张宏波将发表题为《当 AI 开始写代码，为什么还值得做一门新语言？》的主题演讲。，以及字节开发者社区产品运营负责人也已确认出席主论坛。 少数派创始人老麦、锦秋基金董事总经理周琪、Z",
+          "source": "雷峰网",
+          "published": "2026-12-04T07:43:00+00:00",
+          "published_ts": 1796370180.0,
+          "category": "general"
+        },
+        {
+          "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+          "link": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "好日子真的会过去 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-04T07:05:30+00:00",
+          "published_ts": 1796367930.0,
+          "category": "general"
+        },
+        {
+          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "link": "https://sspai.com/post/119145",
+          "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
+          "source": "少数派",
+          "published": "2026-12-04T06:48:59+00:00",
+          "published_ts": 1796366939.0,
+          "category": "general"
+        },
+        {
+          "title": "超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长",
+          "link": "https://www.leiphone.com/category/industrynews/x1jmgfwEAygIFZjs.html",
+          "summary": "欧盟税改之下，速卖通逆势拿下新的好成绩。 据研究机构CBCommerce.eu最新发布的《2026欧洲跨境电商平台百强》报告显示，阿里旗下的跨境电商平台速卖通AliExpress超越eBay，冲进榜单前三。 不仅如此，从单个国家来看速卖通表现更加稳定。据意大利电商研究机构Yocabe最新发布的《2026电商平台版图》显示：欧盟税改以来，多个跨境电商平台网站流量下滑明显，在这波集体遇冷下，速卖通仍以1800万次的月均访问量位列意大利电商平台第三，在西班牙位列第二、法国荷兰均进入前五，进一步巩固市场地位。 值得注意的是，两份报告均将\"本地履约\"列为欧洲头部电商平台的核心竞争力，Yocabe还在报告中明确指出：“速卖通自 2025 年 6 月起，在欧洲多国布局数十个仓库，商品从欧洲本地仓数日即可送达，价格极具竞争力”。 据悉，过去一年速卖通持续推进本地履约能力建设，目前官方仓配服务已覆盖欧洲多个",
+          "source": "雷峰网",
+          "published": "2026-12-04T06:23:00+00:00",
+          "published_ts": 1796365380.0,
+          "category": "general"
+        }
+      ]
+    }
+  ]
+}

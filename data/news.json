@@ -2,8 +2,8 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-12-12T13:50:46+00:00",
-  "total": 260,
+  "generated_at": "2026-12-13T11:53:20+00:00",
+  "total": 259,
   "source_count": 17,
   "error_count": 1,
   "errors": [
@@ -14,8 +14,26 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 35,
+      "count": 32,
       "items": [
+        {
+          "title": "法学硕士如何培训：从原始网络文本到推理模型的分步指南",
+          "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+          "summary": "法学硕士的培训分两个阶段。预训练可以预测数万亿个令牌中的下一个令牌。训练后添加了 SFT、偏好优化和 RL。这是每个阶段的数据，包括 Llama 3、Chinchilla、InstructGPT 和 DeepSeek 的数据。 《如何训练法学硕士：从原始网络文本到推理模型的分步指南》一文首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-13T11:27:32+00:00",
+          "published_ts": 1797161252.0,
+          "category": "llm"
+        },
+        {
+          "title": "OpenAI 的新水和电力数据缺乏大局观",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "summary": "OpenAI 用芝麻籽和看电视的时间来衡量其对环境的影响，而不是数据中心在社区中实际产生的费用。在本周发布的一份新技术报告和博客文章中，OpenAI 透露，单个 ChatGPT 查询平均消耗 0.33 瓦时的能量，或者大约 15 秒的电视时间 […]",
+          "source": "The Verge AI",
+          "published": "2026-12-12T17:24:57+00:00",
+          "published_ts": 1797096297.0,
+          "category": "llm"
+        },
         {
           "title": "2026 全球主流 AI 大模型实测盘点",
           "link": "https://sspai.com/post/120297",
@@ -23,6 +41,15 @@
           "source": "少数派",
           "published": "2026-12-12T06:40:34+00:00",
           "published_ts": 1797057634.0,
+          "category": "llm"
+        },
+        {
+          "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+          "link": "https://www.qbitai.com/2026/12/516713.html",
+          "summary": "机器人必须及时应对变化",
+          "source": "量子位",
+          "published": "2026-12-12T04:21:43+00:00",
+          "published_ts": 1797049303.0,
           "category": "llm"
         },
         {
@@ -82,7 +109,7 @@
         {
           "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
           "link": "https://www.qbitai.com/2026/12/516571.html",
-          "summary": "",
+          "summary": "感知新现实",
           "source": "量子位",
           "published": "2026-12-11T13:53:48+00:00",
           "published_ts": 1796997228.0,
@@ -197,15 +224,6 @@
           "category": "llm"
         },
         {
-          "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
-          "link": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
-          "summary": "要闻提示 1.美国拟切断中国企业获取美国境内 AI 算力的渠道 2.曝DeepSeek拟春节前提交IPO申请，最新估值或达1.67万亿元 3.法拉第未来面临退市压力：贾跃亭主动降薪只拿最低工资 4.百度宣布首次现金分红，派息总额约1.5亿美元 5.华为星芒上市不到1月降价千元，官方回应 6.月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理 7.玛莎拉蒂官宣：与江淮、引望、鸿蒙智行达成合作 8.马斯克一周四次为梁杰财发声 今日头条 美国拟切断中国企业获取美国境内 AI 算力的渠道 12 月 10 日，据外媒报道，美国国会拟通过新的联邦法律，限制中国企业远程访问部署在美国境内数据中心的先进 AI 芯片，进一步收紧中国企业获取先进 AI 算力的渠道。 12 月 8 日，美国众议院和参议院分别公布了各自版本的国防授权法案（NDAA）。尽管两院仍在就法案最终文本进行协商，但",
-          "source": "雷峰网",
-          "published": "2026-12-11T01:15:00+00:00",
-          "published_ts": 1796951700.0,
-          "category": "llm"
-        },
-        {
           "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
           "link": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -221,15 +239,6 @@
           "source": "The Verge AI",
           "published": "2026-12-10T21:59:56+00:00",
           "published_ts": 1796939996.0,
-          "category": "llm"
-        },
-        {
-          "title": "谷歌的新 Gemini 转录模型直接内置于应用程序中",
-          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "summary": "该公司表示，谷歌正在推出两种新的音频转录人工智能模型，它们将可在 Gemini 应用程序中使用。据谷歌称，Gemini Transcribe Live 1 和 Gemini Transcribe 1 模型“提供了更高的准确性”，并允许用户添加多达 1,000 个自定义术语。以下是谷歌如何描述新的[...]",
-          "source": "The Verge AI",
-          "published": "2026-12-10T19:46:23+00:00",
-          "published_ts": 1796931983.0,
           "category": "llm"
         },
         {
@@ -294,42 +303,6 @@
           "published": "2026-12-10T06:20:18+00:00",
           "published_ts": 1796883618.0,
           "category": "llm"
-        },
-        {
-          "title": "OpenAI披露ChatGPT的用电量和用水量",
-          "link": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
-          "summary": "该公司报告称，3月至7月期间，平均能耗下降了27%，现场用水量减少了49%。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-10T05:54:44+00:00",
-          "published_ts": 1796882084.0,
-          "category": "llm"
-        },
-        {
-          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-          "link": "https://sspai.com/post/120288",
-          "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-10T00:15:46+00:00",
-          "published_ts": 1796861746.0,
-          "category": "llm"
-        },
-        {
-          "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
-          "link": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-10T00:09:32+00:00",
-          "published_ts": 1796861372.0,
-          "category": "llm"
-        },
-        {
-          "title": "通过开放模型加速 Color 的测试版开发",
-          "link": "https://huggingface.co/blog/color-speech",
-          "summary": "",
-          "source": "Hugging Face Blog",
-          "published": "2026-12-10T00:00:00+00:00",
-          "published_ts": 1796860800.0,
-          "category": "llm"
         }
       ]
     },
@@ -337,8 +310,35 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 25,
+      "count": 26,
       "items": [
+        {
+          "title": "研究人员通过视频游戏阻止人工智能网络攻击",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "summary": "安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。在实验环境中，研究人员要求多个代理对易受攻击的 AWS 环境进行安全评估。但研究人员在他们的道路上留下了障碍，以俄罗斯方块、太空入侵者、突破等为模型的游戏，[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-12T19:13:34+00:00",
+          "published_ts": 1797102814.0,
+          "category": "agent"
+        },
+        {
+          "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+          "link": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+          "summary": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。 但从整个赛道看，热度之下，AI办公落地仍是难题。 企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把原本依赖个人经验的工作沉淀下来。 在12月9日WPS Comate先锋先行年终峰会上，金山办公CEO章庆元也谈到AI落地时指出，企业真正关心的不是AI会写多少PPT、文档， 而是能否帮助公司降",
+          "source": "雷峰网",
+          "published": "2026-12-12T13:49:00+00:00",
+          "published_ts": 1797083340.0,
+          "category": "agent"
+        },
+        {
+          "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+          "link": "https://www.qbitai.com/2026/12/516677.html",
+          "summary": "把自家生态整闭环了…",
+          "source": "量子位",
+          "published": "2026-12-12T02:40:24+00:00",
+          "published_ts": 1797043224.0,
+          "category": "agent"
+        },
         {
           "title": "TCS为美国健康保险公司推出代理人工智能工具",
           "link": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
@@ -385,30 +385,12 @@
           "category": "agent"
         },
         {
-          "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-          "link": "https://www.qbitai.com/2026/12/516501.html",
-          "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-          "source": "量子位",
-          "published": "2026-12-11T02:35:21+00:00",
-          "published_ts": 1796956521.0,
-          "category": "agent"
-        },
-        {
           "title": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
           "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
           "summary": "",
           "source": "Google AI Blog",
           "published": "2026-12-09T22:30:00+00:00",
           "published_ts": 1796855400.0,
-          "category": "agent"
-        },
-        {
-          "title": "X的前产品总监创立了名为Foil的信任基础设施初创公司",
-          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "summary": "随着智能体日益融入数字生活，一家新成立的初创公司正致力于帮助企业区分有益的智能体和有害的智能体。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-09T22:26:39+00:00",
-          "published_ts": 1796855199.0,
           "category": "agent"
         },
         {
@@ -570,8 +552,44 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 11,
+      "count": 14,
       "items": [
+        {
+          "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+          "link": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+          "summary": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化为贴合当地生活的实用体验，旗下产品也屡次斩获德国iF设计奖、德国红点设计大奖等国际权威奖项。 围绕高速数字马达、智能算法和仿生机械结构等核心技术，追觅扫地机持续推动技术研发与产品应用结合，并在全球市场拓展业务。 面对全球消费电子行业的结构性调整，追觅扫地机依托研发、供应链与全球渠道的高效协同，保持着稳健有序的发展节奏。目前，追觅扫地机不仅全面入驻欧洲主流电商平台与大型连锁商超，还在欧洲多国核心城市落地多",
+          "source": "雷峰网",
+          "published": "2026-12-13T06:22:00+00:00",
+          "published_ts": 1797142920.0,
+          "category": "embodied"
+        },
+        {
+          "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
+          "link": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
+          "summary": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技术，不断提升产品在复杂家庭环境下的综合清洁能力。 从核心技术突破到产品体验升级，追觅扫地机持续巩固在欧洲高端市场的竞争优势。此次出货量与销售额份额双双位居欧洲第一，也进一步体现了追觅扫地机技术创新与产品价值获得海外市场认可。 雷峰网 雷峰网",
+          "source": "雷峰网",
+          "published": "2026-12-13T06:21:00+00:00",
+          "published_ts": 1797142860.0,
+          "category": "embodied"
+        },
+        {
+          "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+          "link": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+          "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。 从率先推出仿生机械臂技术，解决扫地机沿边清洁难题，到引入180°C蒸汽清洁技术，拓展家庭深度清洁场景，追觅扫地机不断以技术创新带动产品迭代，推动市场份额持续提升。 相较于单个季度的市场表现，前三季度的出货量与销售额双双位居欧洲第一，更能体现追觅扫地机在成熟市场的竞争韧性。这一成绩背后，是追觅扫地机多年技术创新、渠道建设和用户口碑积累所形成的市场基础。 雷峰网 雷峰网",
+          "source": "雷峰网",
+          "published": "2026-12-13T06:21:00+00:00",
+          "published_ts": 1797142860.0,
+          "category": "embodied"
+        },
+        {
+          "title": "追觅扫地机欧洲市场双第一，筑牢增长基本盘",
+          "link": "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html",
+          "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、品质及售后服务有着较高要求，企业能否在这一市场长期保持领先，很大程度上体现了其综合竞争实力。 自进入欧洲市场以来，追觅扫地机始终坚持核心技术创新，逐步扩大欧洲市场份额，并在高端价格段建立起领先优势。 2023年，追觅推出行业内第一个搭载仿生机械臂技术的L20 Ultra扫地机，解决了长期困扰行业的沿边清洁难题。这款售价1199欧元的产品上市后迅速获得欧洲消费者认可，成为追觅扫地机打开欧洲高端市场的重要产品，也推动仿生机械臂逐渐成为行业旗舰产品的标配。 之后，追觅扫地机围绕边角",
+          "source": "雷峰网",
+          "published": "2026-12-13T06:21:00+00:00",
+          "published_ts": 1797142860.0,
+          "category": "embodied"
+        },
         {
           "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
           "link": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
@@ -597,15 +615,6 @@
           "source": "雷峰网",
           "published": "2026-12-11T03:18:00+00:00",
           "published_ts": 1796959080.0,
-          "category": "embodied"
-        },
-        {
-          "title": "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
-          "link": "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html",
-          "summary": "实验室多项成果，曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。 作者丨黄艳冰 编辑丨姚单 雷峰网·鲸犀独家获悉， 华南理工大学未来技术学院博士团队已于今年 10 月创立广州类颜智能科技有限公司（下称“类颜科技”），主攻仿生人脸表情控制与情感交互技术。 类颜科技创始人佘东，为华南理工大学未来技术学院博士生。目前其项目孵化于学院旗下 HAI 实验室，并获得早期支持。实验室团队多项研究成果 曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收 。 团队优先瞄准 B 端市场，应用方向包括 影视拍摄 、 文旅展陈 与 IP 角色展示 ，例如历史人物复原、场馆讲解接待，以及动漫 IP 与观众互动，未来也考虑延伸至仿生宠物。 成立两个月，类颜科技已与仿生人形机器人面部制作公司灵肌宇宙合作， 推出两款仿生人形机器人“曜K01”“昭V01” ，于此前的高交会现场展",
-          "source": "雷峰网",
-          "published": "2026-12-11T02:26:00+00:00",
-          "published_ts": 1796955960.0,
           "category": "embodied"
         },
         {
@@ -680,12 +689,75 @@
       "count": 39,
       "items": [
         {
+          "title": "“印度需要一个世界人工智能使命”",
+          "link": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+          "summary": "最小的人工智能首席执行官表示，印度发展国内人工智能能力的努力很重要，但如果过于关注本地人工智能，该国就有落后的风险",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-13T05:30:00+00:00",
+          "published_ts": 1797139800.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+          "link": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "GitHub 快成「野生数学顶刊」了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-13T03:00:08+00:00",
+          "published_ts": 1797130808.0,
+          "category": "general"
+        },
+        {
+          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+          "link": "https://sspai.com/post/118271",
+          "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
+          "source": "少数派",
+          "published": "2026-12-13T02:48:46+00:00",
+          "published_ts": 1797130126.0,
+          "category": "general"
+        },
+        {
+          "title": "谷歌可能暂停了与数据标签初创公司 Mercor 的合作",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "summary": "该消息表面上与对美科在中国业务的指控无关。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-12T20:50:56+00:00",
+          "published_ts": 1797108656.0,
+          "category": "general"
+        },
+        {
+          "title": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "summary": "前 OpenAI 和 Anthropic 安全员工正在推动立法以减缓前沿人工智能的发展，理由是担心实验室内部的竞争压力削弱了确保人工智能安全的努力。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-12T18:00:00+00:00",
+          "published_ts": 1797098400.0,
+          "category": "general"
+        },
+        {
+          "title": "据报道 OpenAI 收入大幅放缓",
+          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "summary": "据报道，OpenAI 未能实现 11 月份的大部分收入目标。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-12T17:27:55+00:00",
+          "published_ts": 1797096475.0,
+          "category": "general"
+        },
+        {
           "title": "如何看待可穿戴设备给出的健康建议？",
           "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
           "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
           "source": "少数派",
           "published": "2026-12-12T07:53:54+00:00",
           "published_ts": 1797062034.0,
+          "category": "general"
+        },
+        {
+          "title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "link": "https://www.qbitai.com/2026/12/516721.html",
+          "summary": "纯代码Coding出有声视频",
+          "source": "量子位",
+          "published": "2026-12-12T06:51:10+00:00",
+          "published_ts": 1797058270.0,
           "category": "general"
         },
         {
@@ -704,6 +776,15 @@
           "source": "爱范儿",
           "published": "2026-12-12T04:08:33+00:00",
           "published_ts": 1797048513.0,
+          "category": "general"
+        },
+        {
+          "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+          "link": "https://www.qbitai.com/2026/12/516705.html",
+          "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+          "source": "量子位",
+          "published": "2026-12-12T02:52:20+00:00",
+          "published_ts": 1797043940.0,
           "category": "general"
         },
         {
@@ -956,78 +1037,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-11T05:08:02+00:00",
           "published_ts": 1796965682.0,
-          "category": "general"
-        },
-        {
-          "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
-          "link": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "技术之外，智己也在研究怎么做好一辆家用车 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-11T04:41:31+00:00",
-          "published_ts": 1796964091.0,
-          "category": "general"
-        },
-        {
-          "title": "二线城市2026年获GCC政策。地铁获GCC",
-          "link": "https://analyticsindiamag.com/gcc/tier-2-cities-gccs-2026",
-          "summary": "印度二线城市在 2026 年海湾合作委员会招聘中的表现如何：艾哈迈达巴德和 GIFT 城、哥印拜陀、高知、特里凡得琅、维沙卡帕特南、斋浦尔和印多尔。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-11T03:30:00+00:00",
-          "published_ts": 1796959800.0,
-          "category": "general"
-        },
-        {
-          "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
-          "link": "https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html",
-          "summary": "B2B外贸好消息频传！记者获悉，阿里国际站面向中小商家出海推三重利好：商机保效翻倍、1688商家一盘货做内外贸、AI搜工厂更精准。 而据海关总署最新消息，2026年前11个月，我国货物贸易出口增长18.1%，11月份更是增长23.4%。乘势而上，今年以来，阿里国际站GMV持续保持双位数增长，已成为欧美B2B买家的首选采购入口。 第一重利好：新手全年保效商机翻倍，从360条增至600条 AI时代，出海门槛大幅降低，“有货就能做外贸”成为一种共识。但是难熬的新手期，客从何处来？ 阿里国际站升级“AI保效计划”，在消费行业先行先试，保效商机数量直接翻倍：前2-3个月保障新手商家获得的商机数量，从50条提升到90条；全年保障商机数量，从360条提升到600条。 第二重利好：1688商家一套货盘做两门生意，上国际站“双店经营”有优惠 内贸转外贸，最怕重新选品、重新拍图、重新攒口碑。现在，内外贸系统打",
-          "source": "雷峰网",
-          "published": "2026-12-11T03:16:00+00:00",
-          "published_ts": 1796958960.0,
-          "category": "general"
-        },
-        {
-          "title": "“千问大小姐”上线引版权关注，千问官方已确认购买版权",
-          "link": "https://www.leiphone.com/category/industrynews/pQSTekcsiCpnzg01.html",
-          "summary": "12月11日，由社区创作者和用户共同塑造的IP形象“千问大小姐”正式上线千问APP，其版权问题也受到网友关注。 对此，千问APP在评论区回复，此前围绕“千问大小姐”开展相关二创时，已与创作者进行沟通并取得授权；此次在千问APP内上线角色专属主题，也进一步与相关创作者达成了授权合作。 据了解，“千问大小姐”诞生于社区创作，相关二创作品多次登上视频平台热门。此次入驻千问APP，并不改变其社区共创属性，千问大小姐仍然归属于社区创作者和用户。",
-          "source": "雷峰网",
-          "published": "2026-12-11T03:11:00+00:00",
-          "published_ts": 1796958660.0,
-          "category": "general"
-        },
-        {
-          "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-          "link": "https://www.qbitai.com/2026/12/516515.html",
-          "summary": "接入1.5万插件",
-          "source": "量子位",
-          "published": "2026-12-11T02:50:22+00:00",
-          "published_ts": 1796957422.0,
-          "category": "general"
-        },
-        {
-          "title": "AI 时代，孩子还需要培养阅读能力吗？",
-          "link": "https://sspai.com/post/118462",
-          "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-11T02:45:51+00:00",
-          "published_ts": 1796957151.0,
-          "category": "general"
-        },
-        {
-          "title": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」",
-          "link": "https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html",
-          "summary": "自金山办公 24 年开展民企渠道搭建工作起，雷峰网一直连续追踪进展。 今年上半年，雷峰网曾采访过金山办公民企渠道负责人，当时她透露，2026 年金山办公在民企渠道团队的重点突破口，锁定在离散制造业。 在离散制造业里，他们提出的策略：抓住“链主企业”，帮链主做好平台，链主再通过 WPS 365 协同给上游供应商赋能。也就是所谓的，吃透一家大厂，顺势拿下一整条供应链的客户。 这是一种以点带面的方式，能大大提升市场开拓效率。但也不乏一些声音怀疑，这套打法模式的可行性，真能开花结果，跑通从链主到上下游的路径吗？ 年关将至，近期雷峰网再度与金山办公民企团队了解了他们的进展。 从了解的结果来看，这套打法并非纸上谈兵，过去一年，金山办公民企团队将这一设想付诸实践，在一家装备制造企业展开了尝试。 去年底，他们把 WPS 365 卖进这家企业，帮助其解决内部办公与协同问题。随着文档、账号和业务流程逐渐统一，",
-          "source": "雷峰网",
-          "published": "2026-12-11T01:54:00+00:00",
-          "published_ts": 1796954040.0,
-          "category": "general"
-        },
-        {
-          "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-          "link": "https://www.qbitai.com/2026/12/516470.html",
-          "summary": "全系标配3颗激光雷达+英伟达Thor",
-          "source": "量子位",
-          "published": "2026-12-11T01:44:17+00:00",
-          "published_ts": 1796953457.0,
           "category": "general"
         }
       ]

@@ -1,0 +1,1063 @@
+{
+  "title": "AI 日报",
+  "subtitle": "大模型 · 智能体 · 具身智能",
+  "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
+  "generated_at": "2026-12-15T18:32:49+00:00",
+  "total": 265,
+  "source_count": 17,
+  "error_count": 1,
+  "errors": [
+    "VentureBeat AI: <HTTPError 429: 'Too Many Requests'>"
+  ],
+  "categories": [
+    {
+      "key": "llm",
+      "label": "大模型",
+      "color": "#2563eb",
+      "count": 38,
+      "items": [
+        {
+          "title": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习",
+          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-15T18:00:53+00:00",
+          "published_ts": 1797357653.0,
+          "category": "llm"
+        },
+        {
+          "title": "动态奇怪的机器编程",
+          "link": "https://openai.com/index/dynamic-weird-machine-programming",
+          "summary": "OpenAI 使用 GPT-6 Cyber​​ 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。有些缺陷可能比以前想象的更容易被利用。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_ts": 1797357600.0,
+          "category": "llm"
+        },
+        {
+          "title": "Public的新交易平台是围绕人工智能构建的",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "summary": "数字经纪公司 Public 正在推出内置人工智能功能的新交易平台的候补名单。该平台名为 Public Pro，允许交易者与人工智能助手对话，以拉动股票和显示趋势指标，以及创建自定义交易工具。在公众分享的一个例子中，交易者可以 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-15T16:03:16+00:00",
+          "published_ts": 1797350596.0,
+          "category": "llm"
+        },
+        {
+          "title": "构建稳健且适应领域的表格基础模型",
+          "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-15T15:13:08+00:00",
+          "published_ts": 1797347588.0,
+          "category": "llm"
+        },
+        {
+          "title": "微软前高管乔·贝尔菲奥里 (Joe Belfiore) 带着新的人工智能应用程序回归",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "summary": "有一个新的人工智能聊天应用程序出现 - 但它并没有试图完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，Galileo 是一款由前微软高管 Joe Belfiore 和他的儿子 Alexander 开发的实验性应用程序，旨在连接分散在各个平台上的聊天内容，创建一个可以从中提取信息的数据库 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-15T14:48:54+00:00",
+          "published_ts": 1797346134.0,
+          "category": "llm"
+        },
+        {
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "link": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "AI 可以越来越复杂，但使用 AI 应该越来越简单。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T13:13:03+00:00",
+          "published_ts": 1797340383.0,
+          "category": "llm"
+        },
+        {
+          "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+          "link": "https://www.qbitai.com/2026/12/517454.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-12-15T13:06:02+00:00",
+          "published_ts": 1797339962.0,
+          "category": "llm"
+        },
+        {
+          "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+          "link": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+          "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 用AI整理数 GB的音视频或大体积资料时，传统云端工具要求先上传再排队处理，既受网络带宽限制，也容易引发本地资料外传的顾虑。为从源头解决这一痛点，页问（Tabbit）团队在2.0版本中打造了“本地任务模式”，选用基于Apache-2.0开源协议的Codex CLI作为底层执行引擎。在FrontierHarness v1.1跨模型评测中，Codex CLI在任",
+          "source": "雷峰网",
+          "published": "2026-12-15T12:56:00+00:00",
+          "published_ts": 1797339360.0,
+          "category": "llm"
+        },
+        {
+          "title": "Genmo 推出 Mochi 2：用于机器人控制的 45B 世界模型",
+          "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+          "summary": "Genmo 推出了 Mochi 2 世界模型，这是一个模拟机器人并对其进行零射击控制的 45B 系统。据报告，MolmoSpaces 和 1 NVIDIA B200 上的实时流水线控制的效率为 59.6%。 Genmo 介绍 Mochi 2：机器人控制的 45B 世界模型首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-15T12:30:29+00:00",
+          "published_ts": 1797337829.0,
+          "category": "llm"
+        },
+        {
+          "title": "Neuralwatt 表示，无需新建发电厂即可将推理能力提高一倍——具体方法如下",
+          "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "summary": "Neuralwatt 开发了一款软件，据称可以让当今的数据中心在不需要额外电力的情况下处理两倍的推理量。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T12:00:00+00:00",
+          "published_ts": 1797336000.0,
+          "category": "llm"
+        },
+        {
+          "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
+          "link": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+          "summary": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。 在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树机器人、Rokid 智能眼镜等智能硬件。 随着新版本发布，模思智能同步宣布，12月14日至20日，MOSS-Live 1.1 API 面向开发者限时免费开放。 面向持续在线场景， MOSS-Live 升级全双工实时交互 传统 AI 语音交互方案大多采用 “ 语音识别（ ASR ） + 大语言模型（ LLM ） + 语音",
+          "source": "雷峰网",
+          "published": "2026-12-15T11:28:00+00:00",
+          "published_ts": 1797334080.0,
+          "category": "llm"
+        },
+        {
+          "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+          "link": "https://www.qbitai.com/2026/12/517395.html",
+          "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+          "source": "量子位",
+          "published": "2026-12-15T11:05:05+00:00",
+          "published_ts": 1797332705.0,
+          "category": "llm"
+        },
+        {
+          "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+          "link": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
+          "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长时间仿真。随后，英伟达发布面向物理AI的世界基础模型Cosmos 3，百度也于11月推出自动驾驶世界模型Apollo World。 从自动驾驶公司到AI科技巨头，越来越多企业加入了这场创造驾驶经验的竞争。 12月9日，文远知行发布新一代自研世界模型WeRide GENESIS 2.0，让自动驾驶系统能够在高度可控的数字",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:40:00+00:00",
+          "published_ts": 1797331200.0,
+          "category": "llm"
+        },
+        {
+          "title": "Sarvam 引起了初创公司创始人的关注。保留它们是真正的考验",
+          "link": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
+          "summary": "从金融研究到档案数字化和奉献服务，印度初创公司正在整合 Sarvam 的人工智能模型，为其构建坚实的基础",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T10:30:00+00:00",
+          "published_ts": 1797330600.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+          "link": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html",
+          "summary": "在当下的舆论场，讨论AI、脑机混合实验、超原子这类前沿话题，很容易滑入两个极端。 一派是技术狂热叙事：把模型输出结果直接当作已经实现的终极现实。诸如“AI已经独立完成重大数学猜想证明”“体外神经元实验宣告碳硅混合生命诞生”“新型团簇材料即将颠覆全部工业体系”这类说法不断流传，仿佛硅基文明的新纪元已经到来。 另一派是全盘消解的否定叙事：将大模型简单定性为“只是统计文字拼接”，无视现实发生的能力跃迁，把所有实验室前沿探索一概归为噱头，直接封死技术向前演化的可能性。 两种立场看似完全对立，却掉进同一个思维陷阱：无法分清事实、解释模型、待检验假说、文明思辨四者的边界。 很多科普内容，要么堆砌事件做AI编年史，只记录年份与产品，不去挖掘背后多重系统的耦合逻辑；介绍脑机、新材料的时候，放大可能性，刻意掩盖工程现实约束；纯粹哲学思辨，又会脱离硬件、数据、产业、制度的现实土壤。 本文作为全维推演系列的总收",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:03:00+00:00",
+          "published_ts": 1797328980.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演",
+          "link": "https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html",
+          "summary": "人类文明一路走来，始终缠绕一组古老追问：我们究竟该如何看待眼前可看见、可触碰的“实有”，以及那些隐于背后、不可直接捕捉的“背景、条件、潜能”？ 古代东西方思想围绕“有”与“无”展开漫长思辨；近代粒子物理、量子场论、复杂系统科学刷新人类对物质与实在的理解；而今天，大模型、异构算力、碳硅混合系统到来，又把这套古老命题，扔到了数字文明的现实台面。 很多解读容易滑向两种简化叙事： 一种是把这套思辨包装成“东方古智慧预先证明现代物理”，直接把道家之“无”、佛家之“空”等价于量子真空，把类比当成实证； 另一种是简单二分：西方天生执有、东方天生守无，把复杂思想史简化为文明先天性格。 本推演跳出以上两类误区。 “有生于无”不视作宇宙物理创世定律，而是一套面向有限信息系统的元认知启发框架：一切显化出来、可编码可观测的事态，都不能脱离赖以涌现、存续、消散的隐性条件网络而被完整理解。显化之“有”是涌现结果，背景",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:02:00+00:00",
+          "published_ts": 1797328920.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+          "link": "https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html",
+          "summary": "——勘界存败：从科学哲学、技术社会学到风险法理与碳硅文明的沉思 媒体刊发提示：本文为深度思想评论。文中案件引用仅作为理论推演案例，原告主张、程序性裁定不等同于已查证客观事实与实体判决；GitHub归档为本演进中的公开研究实践，并非绝对不可篡改的文明保险箱；勘伪台账属于制度探索构想，不等于已经落地的行业公共基础设施；文中所有研判与假说，均可依据新证据修订、降级乃至推翻。 2026年，人工智能已经深度嵌入现代社会的肌理。从劳动就业、医疗诊疗，到交通出行、能源调度、公共治理与文化生产，算力、参数与海量数据不断刷新技术演示的能力上限。发布会、标杆Demo、性能榜单，持续向全社会输出一套单向叙事：反复渲染AI能够抵达怎样的高度。资本渴求可量化的增长，媒体偏爱突破性的高光，企业需要正向的市场估值，公众向往技术带来的美好图景。 但在这一片高歌猛进的背后，一场极易被忽视的社会性知识记忆流失正在发生：失效的",
+          "source": "雷峰网",
+          "published": "2026-12-15T09:59:00+00:00",
+          "published_ts": 1797328740.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+          "link": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+          "summary": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行，精彩演示更不等于长期可靠落地。 中国信通院《具身智能发展报告2026》点明产业转向：具身智能正在从舞台式展示，迈向常态化作业模式。它所折射的，不只是算法与硬件的比拼，更是感知、预测、决策、执行、反馈、安全治理能否组成完整稳健系统的时代命题。 产业持续加大对大模型、世界模型、机器人硬件的投入，但仿真环境的亮眼得分，很难直接迁移到真实复杂工况。 斯坦福大学HAI《2026 AI Index Report》给出两组具备参考意义的仿真基准：EquAct在RLBench短时标准化仿真操作任务平均成功率8",
+          "source": "雷峰网",
+          "published": "2026-12-15T09:59:00+00:00",
+          "published_ts": 1797328740.0,
+          "category": "llm"
+        },
+        {
+          "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+          "link": "https://www.leiphone.com/category/industrynews/Ff4S3Rr26FP2mfFD.html",
+          "summary": "副标题：从快照拟合走向多尺度动态适配 研究边界说明：文中“生物钟”“十二时序脉法”“春生夏长、秋收冬藏”“逢盛而进、逢衰而藏”，属于多时间尺度状态建模、阶段识别与策略调节的工程-认知隐喻，不赋予硅基主观意识、情绪与生命意志。X-Y-Z三维分析框架、Y轴内生时序驱动为可编码、可拆解、可证伪的待实证研究假说，尚未经过大规模产业落地与司法实践检验，不代表既定行业标准。“十二时序脉法”为概念索引框架，其完整形式化定义、指标映射规则归入独立技术附件，正文不作固化定义。 2026年，整个人工智能行业正陷入一种广为流传的认知惯性。 资本、算力、人才持续涌向物象识别与行为复刻：海量静态标注数据投喂模型，AI可以精准分辨猫狗、识别人脸、复刻肢体动作，在封闭测试基准上不断刷新分数。市场与行业形成朴素共识：识别越精准、复刻越贴近人类，智能的等级就越高。 但真实世界从来不是一张静止快照。 机器人遭遇关节损耗、地面",
+          "source": "雷峰网",
+          "published": "2026-12-15T09:58:00+00:00",
+          "published_ts": 1797328680.0,
+          "category": "llm"
+        },
+        {
+          "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+          "link": "https://www.qbitai.com/2026/12/517377.html",
+          "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+          "source": "量子位",
+          "published": "2026-12-15T09:41:45+00:00",
+          "published_ts": 1797327705.0,
+          "category": "llm"
+        },
+        {
+          "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+          "link": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+          "summary": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。 数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；面对陌生技能，看一条人类示范视频就能上手，One-Shot成功率从0%升到70%；端侧单次推理100毫秒；一口气拿下控制策略、世界模型、具身视频生成领域的五项榜单SOTA，用的还是同一套通用权重。 发布首日，Kairos 3.2就与沐曦股份、华为云、海光信息、壁仞科技、阿里云等伙伴完成Day-0适配，模型开源与国产算力适配同步落地。 \"具身领域有三类模型。\"大晓机器人董事长、商汤科技联合创始人王晓刚这样定位Kairo",
+          "source": "雷峰网",
+          "published": "2026-12-15T09:32:00+00:00",
+          "published_ts": 1797327120.0,
+          "category": "llm"
+        },
+        {
+          "title": "百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段",
+          "link": "https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html",
+          "summary": "12月12日，在南开大学主办、中再寿险承办的“保险与精算四十人论坛2026年会分论坛”上，百川智能与中再寿险联合发布“个体保险风险预测大模型”及“先见-智能体”应用。基于百川生命世界模型，双方在保险场景中率先实现从传统群体风险预测向精细化个体风险预测的跨越，标志着商业健康险正加速走出“事后理赔”与“严苛筛选”的传统路径，迈向“个体风险量化+前置健康干预”的主动风险减量新阶段。 破局群体精算：生命世界模型重塑健康险全链路范式 继今年7月29日签署合作框架协议后仅四个多月，百川智能与中再寿险便完成“个体保险风险预测”产品落地，直击商业健康险长期依赖群体精算、难以刻画复杂个体病程的行业痛点。依托百川的医学轨迹建模能力与中再寿险的理赔精算底座，双方首次将临床病程认知与保险风险验证纳入同一闭环。经EHRSHOT、EHR-Bench等国际评测及真实理赔数据双重验证，该模型不仅成绩全球领先，更可一次性预",
+          "source": "雷峰网",
+          "published": "2026-12-15T09:12:00+00:00",
+          "published_ts": 1797325920.0,
+          "category": "llm"
+        },
+        {
+          "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+          "link": "https://www.qbitai.com/2026/12/517350.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-12-15T08:49:21+00:00",
+          "published_ts": 1797324561.0,
+          "category": "llm"
+        },
+        {
+          "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+          "link": "https://www.qbitai.com/2026/12/517336.html",
+          "summary": "真机闭环决策迈入亚秒级",
+          "source": "量子位",
+          "published": "2026-12-15T08:30:13+00:00",
+          "published_ts": 1797323413.0,
+          "category": "llm"
+        },
+        {
+          "title": "HappyWan将于12月16日上线4K与4K HDR模式",
+          "link": "https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html",
+          "summary": "12月15日，在HappyWan创作大会上，记者获悉，面向影视与品牌广告等场景，阿里视频大模型HappyWan将于12月16日上线4K与4K HDR模式，支持原生UHD和DCI 4K直出，既能适配电视/大屏的16:9，也能适配影院的更宽画幅。 在4K模式下，不只是画面分辨率与色彩表现提升，人物轮廓、服饰纹理、花瓣脉络等细小细节也更为清晰。配合4:4:4色度采样与10-bit色深，色彩与亮度渐变更平滑，可减少大面积光影过渡中的色带与断层。HDR呈现更宽的明暗与色彩范围，在强光与低照度环境下做到高光不过曝、暗部不失真，也为后期调色留出更大空间。 HappyWan为阿里巴巴ATH多模态生成实验室全新打造的视频生成模型，12月8日正式上线。 雷峰网 雷峰网",
+          "source": "雷峰网",
+          "published": "2026-12-15T08:23:00+00:00",
+          "published_ts": 1797322980.0,
+          "category": "llm"
+        },
+        {
+          "title": "Meesho 如何让 AI 清除低风险的拉取请求",
+          "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "summary": "Meesho 的代码审查系统采用 GPT‑6.1 Sol 和 Codex SDK 构建，可检查已证实的错误并标记高风险更改以供人工审查。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-15T08:00:00+00:00",
+          "published_ts": 1797321600.0,
+          "category": "llm"
+        },
+        {
+          "title": "阿里云发布AI视频解决方案，支持完整作品生成及全球发布",
+          "link": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
+          "summary": "12月15日，在 HappyWan 创作大会上，阿里云发布 AI 视频精品化创作+出海解决方案，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。通过Qwen和HappyWan模型、千问AI云平台与阿里云全球基础设施等层面的协同，AI创作不再只是生成片段，而是完整的作品生成和全球同步发布。 阿里云智能集团公共云事业部副总裁、AI原生业务总经理张亮表示，随着视频生成模型能力提升、成本下降，AI 视频创作的重点正从“能不能生成”转向“能不能做出好作品、让作品走向更广阔的市场”。这意味着，制作团队不仅要考虑单个镜头是否出彩，更要看角色、画面风格和叙事在整部作品中的连贯性；出海也不只是翻译字幕、更换配音，还要考虑不同市场的文化背景和偏好，制作符合本地化剧情逻辑的题材，与本地观众快速产生价值观共鸣。 为此，阿里云发布AI 视频精品化创作+出海解决方案。 在制作阶段，Qwen4-",
+          "source": "雷峰网",
+          "published": "2026-12-15T07:52:00+00:00",
+          "published_ts": 1797321120.0,
+          "category": "llm"
+        },
+        {
+          "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+          "link": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T07:06:14+00:00",
+          "published_ts": 1797318374.0,
+          "category": "llm"
+        },
+        {
+          "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+          "link": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html",
+          "summary": "AI理解物理世界，摸到是第一步。 作者丨 齐铖湧 编辑丨岑 峰 2026 年末，随着通用大模型在理解、推理和任务规划上的能力不断提升，把数字世界的智能延伸到真实物理世界，正在成为 AI 行业关注的新命题。 有具身团队放弃具身基模，转头做场景和交付；也有不少研究者转向 RUA（Robot-Use Agents）。 但行业里，依旧有坚定的学者和公司在持续投入基模训练。他们把具身系统拆成 S0、S1、S2，在大模型和底层控制之间，找到了基模的位置，并且拿到了不少成果。 背后的原因不难理解： S1 必须 onboard（本地部署） ，要快速反应、实时交互，通用大模型很难渗透进来，它因此成了具身基模最被看好的路线。而站在这个位置上的 WAM（世界动作模型），是今年最热闹的方向之一 。 AI科技评论之前盘点过这个领域不少工作：10 月登顶 RoboDojo 的 VPP2，来自清华系具身大厂星动纪元，被",
+          "source": "雷峰网",
+          "published": "2026-12-15T06:56:00+00:00",
+          "published_ts": 1797317760.0,
+          "category": "llm"
+        },
+        {
+          "title": "贾跃亭放弃造车！12年烧掉近40亿美元：交付不足20辆；豆包手机官宣下线智能体服务，官方回应补偿方案；大众汽车在印度败诉面临80亿追税",
+          "link": "https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html",
+          "summary": "要闻提示 1.一年才赚1个亿，印度却要追税80亿！大众申诉被印度法院驳回 2.贾跃亭不造车了！12年烧掉近40亿美元：交付不足20辆 3.豆包手机官宣下线智能体服务，官方回应补偿方案 4.特斯拉官网FSD订阅名单现“中国”？销售：订阅尚未开启，但可买断使用 5.DeepSeek更新V4.1 Flash 模型，通过英伟达和昇腾950DT联合训练 6.理想汽车回应“王兴减持理想汽车套现超 8 亿港元”：个人行为，不涉及美团持股部分 7.沃尔沃汽车CEO内部信曝光：处境十分危急！ 8.美国又出新招！1毫秒就能定位芯片：严防英伟达GPU入华 今日头条 一年才赚1个亿，印度却要追税80亿！大众申诉被印度法院驳回 12月14日，印度孟买高等法院驳回了大众汽车针对印度税务部门12亿美元（约合人民币80亿元）追税要求提出的申诉。法院裁定，印度税务部门可按照相关程序继续推进针对大众汽车的追税行动，并给予大众",
+          "source": "雷峰网",
+          "published": "2026-12-15T06:07:00+00:00",
+          "published_ts": 1797314820.0,
+          "category": "llm"
+        },
+        {
+          "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+          "link": "https://www.qbitai.com/2026/12/517293.html",
+          "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+          "source": "量子位",
+          "published": "2026-12-15T04:17:01+00:00",
+          "published_ts": 1797308221.0,
+          "category": "llm"
+        },
+        {
+          "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+          "link": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "LLM is all you need. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T02:56:52+00:00",
+          "published_ts": 1797303412.0,
+          "category": "llm"
+        },
+        {
+          "title": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB",
+          "link": "https://huggingface.co/blog/phonon-small",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-15T00:00:00+00:00",
+          "published_ts": 1797292800.0,
+          "category": "llm"
+        },
+        {
+          "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+          "link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-14T22:52:57+00:00",
+          "published_ts": 1797288777.0,
+          "category": "llm"
+        },
+        {
+          "title": "OpenAI 的 Skydive 提供高速语音控制计算机使用",
+          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "summary": "Skydive 允许您通过直接与 OpenAI 的模型对话来控制您的计算机。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-14T19:38:11+00:00",
+          "published_ts": 1797277091.0,
+          "category": "llm"
+        },
+        {
+          "title": "OpenAI 声称 ChatGPT 将比 Skydive 更快地使用您的计算机",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "summary": "OpenAI 正在对 ChatGPT 的 macOS 桌面应用程序进行重大升级，称它现在可以控制你的计算机“只需要人类所需时间的一小部分”就能完成任务。它调用更快的界面 Skydive，并使用 OpenAI 的新 GPT-6.1 Terra 模型进行操作，允许它点击应用程序，[...]",
+          "source": "The Verge AI",
+          "published": "2026-12-14T19:34:24+00:00",
+          "published_ts": 1797276864.0,
+          "category": "llm"
+        },
+        {
+          "title": "认识跳伞",
+          "link": "https://openai.com/index/meet-skydive",
+          "summary": "Skydive 让 ChatGPT 实时查看和操作您的 Mac。向其提供打字或语音指令并在其工作时进行指导。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-14T18:00:00+00:00",
+          "published_ts": 1797271200.0,
+          "category": "llm"
+        },
+        {
+          "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+          "link": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "别再问哪个 AI 视频模型最强了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-14T11:43:10+00:00",
+          "published_ts": 1797248590.0,
+          "category": "llm"
+        }
+      ]
+    },
+    {
+      "key": "agent",
+      "label": "智能体",
+      "color": "#7c3aed",
+      "count": 26,
+      "items": [
+        {
+          "title": "Google Flow 中更有用的广告素材代理",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "summary": "展示 Flow 启动影片的视频",
+          "source": "Google AI Blog",
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_ts": 1797357600.0,
+          "category": "agent"
+        },
+        {
+          "title": "英国 CMA 在阻止 Instinct 后命令 WhatsApp 允许其他人工智能代理",
+          "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "summary": "CMA 表示，在调查继续进行期间，Meta 必须允许 WhatsApp 上的竞争对手代理。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T12:41:58+00:00",
+          "published_ts": 1797338518.0,
+          "category": "agent"
+        },
+        {
+          "title": "AI 承担了 2026 年科技裁员的责任，而 GCC 的招聘悄然转向副驾驶和治理",
+          "link": "https://analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced",
+          "summary": "2026 年带来了与人工智能相关的裁员、重大的再培训承诺以及工会推动规则。海湾合作委员会的招聘数据显示了新职位的去向。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T09:30:00+00:00",
+          "published_ts": 1797327000.0,
+          "category": "agent"
+        },
+        {
+          "title": "人工智能的使用正在加速。公司之间的差距也是如此。",
+          "link": "https://openai.com/index/enterprise-ai-in-2027",
+          "summary": "到 2026 年，企业人工智能的使用量将增加一倍以上，并且代理遍布各个行业。了解前沿企业如何与人工智能合作，以及如何为 2027 年的代理企业做好准备。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-15T06:00:00+00:00",
+          "published_ts": 1797314400.0,
+          "category": "agent"
+        },
+        {
+          "title": "2026 To B观察：AI工作平台会取代企业软件吗？",
+          "link": "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html",
+          "summary": "“AI工作平台会取代企业软件吗？” 2026年，中国To B软件领域一个值得关注的变化， 是大厂开始密集推出AI办公产品，AI工作平台加速进入企业市场。 11月，在崔牛会举办的中国企业AI大会上，「EC辩论之夜」两支持不同立场的队伍在现场展开激烈辩论，雷峰网在现场见证了这场激烈精彩的辩论赛。 先回到辩论之夜： 正方的核心判断是，AI工作平台将逐步取代企业软件作为独立产品和独立采购对象的地位，但并不意味着传统软件中的代码、数据、业务能力会消失。未来AI平台仍可能通过MCP等方式调用原有SaaS系统，传统软件继续留在后台提供专业能力，只是用户不再需要直接打开和操作它。 正方认为， 辩论中的“取代”主要指工作入口、任务组织权、用户心智和商业价值的迁移，而非软件物理形态彻底消失。 企业软件可能仍在运行，也可能继续收费，但其独立采购地位和前台交互价值会下降。 反方则认为， AI与企业软件的关系是叠加",
+          "source": "雷峰网",
+          "published": "2026-12-15T05:24:00+00:00",
+          "published_ts": 1797312240.0,
+          "category": "agent"
+        },
+        {
+          "title": "Gemini 现在可以给企业打电话、预订服务并为您购买东西",
+          "link": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
+          "summary": "新代理可以使用 Google 密码管理器在用户许可的情况下登录网站，而无需在此过程中泄露密码。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T05:19:25+00:00",
+          "published_ts": 1797311965.0,
+          "category": "agent"
+        },
+        {
+          "title": "派早报：vivo 发布 vivo S70 系列新机等",
+          "link": "https://sspai.com/post/120722",
+          "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-15T00:20:30+00:00",
+          "published_ts": 1797294030.0,
+          "category": "agent"
+        },
+        {
+          "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+          "link": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T00:04:35+00:00",
+          "published_ts": 1797293075.0,
+          "category": "agent"
+        },
+        {
+          "title": "保险是答案吗？",
+          "link": "https://openai.com/index/is-insurance-the-answer",
+          "summary": "Dean Ball 探讨了保险公司如何利用独立评估来对研究实验室内前沿人工智能代理失去控制的风险进行定价。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-14T18:00:00+00:00",
+          "published_ts": 1797271200.0,
+          "category": "agent"
+        },
+        {
+          "title": "免费的 Gemini Agent 今天开始在 Gemini 应用程序中推出",
+          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "summary": "",
+          "source": "Ars Technica AI",
+          "published": "2026-12-14T17:00:04+00:00",
+          "published_ts": 1797267604.0,
+          "category": "agent"
+        },
+        {
+          "title": "Gemini AI 正在进行缪斯般的代理改造",
+          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "summary": "谷歌正在对 Gemini 进行一次重大改造，使其外观和工作方式与 Meta 的 Muse 等热门人工智能代理更加相似。谷歌在这方面正在追赶。虽然谷歌今年早些时候凭借令人印象深刻的 Gemini Spark 可以说在 AI 代理领域击败了 Meta，但它最初是在谷歌的 AI Ultra 计划背后进行的，并且 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-14T16:49:08+00:00",
+          "published_ts": 1797266948.0,
+          "category": "agent"
+        },
+        {
+          "title": "韩国为公民推出全国代理人工智能服务",
+          "link": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+          "summary": "该服务将于 12 月 15 日起推出，让约 5200 万公民无需下载任何第三方应用程序即可使用人工智能代理。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-14T10:42:16+00:00",
+          "published_ts": 1797244936.0,
+          "category": "agent"
+        },
+        {
+          "title": "企业人工智能代理迎来了突破之年。现在是困难的部分",
+          "link": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part",
+          "summary": "2026 年，企业开始依靠人工智能代理来处理曾经需要多人参与的任务。但许多组织也接受了现实检验。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-14T04:31:52+00:00",
+          "published_ts": 1797222712.0,
+          "category": "agent"
+        },
+        {
+          "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+          "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-14T04:12:13+00:00",
+          "published_ts": 1797221533.0,
+          "category": "agent"
+        },
+        {
+          "title": "TCS为美国健康保险公司推出代理人工智能工具",
+          "link": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+          "summary": "基于AWS的演示系统利用政府健康计划数据和市场信号，帮助保险公司评估竞争对手的产品并准备投标。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-12T02:16:30+00:00",
+          "published_ts": 1797041790.0,
+          "category": "agent"
+        },
+        {
+          "title": "Instinct 被 WhatsApp 屏蔽，其 AI 助手转向其他平台",
+          "link": "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access",
+          "summary": "在经历了一年的监管挑战和 Meta 对第三方人工智能助手的限制之后，这家人工智能初创公司正在转向其他消息平台",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-11T07:56:58+00:00",
+          "published_ts": 1796975818.0,
+          "category": "agent"
+        },
+        {
+          "title": "语音 AI 将于 2026 年开始讲印度语言",
+          "link": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+          "summary": "从本土语音模型和开源语言基础设施到支持语音的政府服务和企业代理，该行业出现了几个主要的",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-11T04:21:10+00:00",
+          "published_ts": 1796962870.0,
+          "category": "agent"
+        },
+        {
+          "title": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "summary": "",
+          "source": "Google AI Blog",
+          "published": "2026-12-09T22:30:00+00:00",
+          "published_ts": 1796855400.0,
+          "category": "agent"
+        },
+        {
+          "title": "我们正在与合作伙伴共同设计一款面向政策制定者的人工智能研究助理。",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "summary": "Google正在参与设计Policy Compass，这是一个人工智能助手，旨在帮助南非的政策制定者测试政策草案。了解详情。",
+          "source": "Google AI Blog",
+          "published": "2026-12-09T17:00:00+00:00",
+          "published_ts": 1796835600.0,
+          "category": "agent"
+        },
+        {
+          "title": "马自达和 OpenAI 如何借助 Astra 重新思考汽车设计",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "summary": "马自达和OpenAI正在探索用于汽车设计的AI代理，利用模拟来测试碰撞部件、改善空气动力学性能，并为未来的研究提供依据。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-09T16:00:00+00:00",
+          "published_ts": 1796832000.0,
+          "category": "agent"
+        },
+        {
+          "title": "您的代理的记忆能找到答案吗？隆重推出 recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-09T00:00:00+00:00",
+          "published_ts": 1796774400.0,
+          "category": "agent"
+        },
+        {
+          "title": "Momentic 构建可适应产品变化的软件测试",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "summary": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-02T00:00:00+00:00",
+          "published_ts": 1796169600.0,
+          "category": "agent"
+        },
+        {
+          "title": "代理如何重塑软件工程",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "summary": "谷歌反重力主角瓦伦·莫汉 (Varun Mohan) 的肖像在户外微笑，戴着眼镜，穿着深绿色针织 Polo 衫。",
+          "source": "Google AI Blog",
+          "published": "2026-11-30T17:00:00+00:00",
+          "published_ts": 1796058000.0,
+          "category": "agent"
+        },
+        {
+          "title": "Netomi 为企业解锁代理网络",
+          "link": "https://openai.com/business/customer-stories/netomi-2026",
+          "summary": "Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。",
+          "source": "OpenAI Blog",
+          "published": "2026-11-30T08:00:00+00:00",
+          "published_ts": 1796025600.0,
+          "category": "agent"
+        },
+        {
+          "title": "完全在 Hub 上评估代理",
+          "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-11-28T00:00:00+00:00",
+          "published_ts": 1795824000.0,
+          "category": "agent"
+        },
+        {
+          "title": "群、群组、团伙：如何构建、训练和评估多智能体系统",
+          "link": "https://huggingface.co/blog/training-swarms",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-11-26T00:00:00+00:00",
+          "published_ts": 1795651200.0,
+          "category": "agent"
+        }
+      ]
+    },
+    {
+      "key": "embodied",
+      "label": "具身智能",
+      "color": "#059669",
+      "count": 11,
+      "items": [
+        {
+          "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-15T15:47:52+00:00",
+          "published_ts": 1797349672.0,
+          "category": "embodied"
+        },
+        {
+          "title": "Aktoria Robotics 筹集了由 Accel 领投的 600 万美元种子轮资金，用于构建机器人训练数据",
+          "link": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
+          "summary": "这家初创公司表示，在成立不到六个月后，它已经实现盈利，每周产生六位数的合同收入。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T14:00:00+00:00",
+          "published_ts": 1797343200.0,
+          "category": "embodied"
+        },
+        {
+          "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+          "link": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+          "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。 相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交流中，他谈起近十年的创业经历，却有着讲不完的故事。 霍达的职业起点并非自动驾驶。他曾任职于诺基亚北京研究院，后赴美国加州大学尔湾分校深造，研究多媒体技术。求学期间，他加入硅谷创业团队，参与开发基于时尚博主搭配数据的AI穿搭推荐产品。公司被收购后，他转入神州优车北美研究院，参与早期自动驾驶研发。 2017年文远知行于硅谷",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:53:00+00:00",
+          "published_ts": 1797331980.0,
+          "category": "embodied"
+        },
+        {
+          "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
+          "link": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
+          "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本关注的赛道之一。但经过数年的研发和商业化探索，一些企业转向辅助驾驶，一些企业则因为资金问题收缩业务，甚至退出市场。 上一批创业公司尚未盈利，新一批企业却开始入场。相比几年前，今天的干线智驾卡车生意，是否已经更容易了？ 自主干线智驾，入场门槛降低 几年前，自动驾驶公司进入一个新的应用场景，通常需要重新采集大量数据，并针对",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:45:00+00:00",
+          "published_ts": 1797331500.0,
+          "category": "embodied"
+        },
+        {
+          "title": "人工智能教会机器人思考。现在他们需要学习移动。",
+          "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "summary": "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。再多的语义理解、互联网数据或人们执行任务的视频都无法解决这个问题，观察一个人也无法解决这个问题。每项工作都必须在机器人自己的身上进行练习。要了解原因，请查看...",
+          "source": "MIT Tech Review AI",
+          "published": "2026-12-15T08:24:23+00:00",
+          "published_ts": 1797323063.0,
+          "category": "embodied"
+        },
+        {
+          "title": "诺伊达的 Alphadroid 凭借 5 台印度制造的机器人进军仓库自动化",
+          "link": "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots",
+          "summary": "这家总部位于诺伊达的机器人公司正在将业务扩展到医疗保健和酒店业以外的领域，其自主机器人已部署在印度零售商和酒店中。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-14T06:34:07+00:00",
+          "published_ts": 1797230047.0,
+          "category": "embodied"
+        },
+        {
+          "title": "MIXI 团队如何使用 Codex 构建软件",
+          "link": "https://openai.com/business/customer-stories/mixi-codex",
+          "summary": "MIXI 使用 Codex 来测试手机游戏并跨团队构建工具。一名从未编写过代码的员工在大约一周内将机器人连接到传感器进行试用。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-14T00:00:00+00:00",
+          "published_ts": 1797206400.0,
+          "category": "embodied"
+        },
+        {
+          "title": "Tech Mahindra与机器人初创公司CynLr合作进军制造业",
+          "link": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+          "summary": "该合作伙伴关系将瞄准汽车、半导体和航空航天制造业，重点关注产品组装和设备维护。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-10T07:30:35+00:00",
+          "published_ts": 1796887835.0,
+          "category": "embodied"
+        },
+        {
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-10T00:00:00+00:00",
+          "published_ts": 1796860800.0,
+          "category": "embodied"
+        },
+        {
+          "title": "亚马逊再次推出派送机器人，为德州顾客提供派送服务",
+          "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+          "summary": "亚马逊的新型送货机器人是其在机器人和无人机领域更广泛布局的一部分。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-08T19:53:50+00:00",
+          "published_ts": 1796759630.0,
+          "category": "embodied"
+        },
+        {
+          "title": "伊朗声称在霍尔木兹海峡附近捕获了营救F-16飞行员的美国无人机船",
+          "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "summary": "伊朗发布了一艘搁浅的美国萨罗尼克海盗船无人船的照片和视频。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-07T19:02:43+00:00",
+          "published_ts": 1796670163.0,
+          "category": "embodied"
+        }
+      ]
+    },
+    {
+      "key": "general",
+      "label": "综合",
+      "color": "#64748b",
+      "count": 38,
+      "items": [
+        {
+          "title": "谷歌宣布推出具有更多“创意控制”功能的 Lyria 4 音乐 AI",
+          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "summary": "DeepMind 团队相信 Lyria 4 可以成为您创意表达的一个元素。",
+          "source": "Ars Technica AI",
+          "published": "2026-12-15T18:00:31+00:00",
+          "published_ts": 1797357631.0,
+          "category": "general"
+        },
+        {
+          "title": "判断泡沫",
+          "link": "https://openai.com/index/the-judgement-bubble",
+          "summary": "Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即使在超级智能人工智能的帮助下，接受建议的成本也为人类的判断留下了空间。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_ts": 1797357600.0,
+          "category": "general"
+        },
+        {
+          "title": "Gemini 4 如何帮助科学家加速他们的研究",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "summary": "抽象 3D 数字艺术，由半透明磨砂玻璃带、蓝色分子几何晶格结构、细金棒和光滑球体组成，排列在渐变蓝色背景的石基座上。",
+          "source": "Google AI Blog",
+          "published": "2026-12-15T17:30:00+00:00",
+          "published_ts": 1797355800.0,
+          "category": "general"
+        },
+        {
+          "title": "维基媒体称其硬件成本已“增加两倍”，而人工智能机器人流量也无济于事",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "summary": "维基百科的非营利组织维基媒体基金会在一篇博客文章中表示，由于 RAM 和其他组件的持续短缺，价格上涨使其硬件成本在过去一年中增加了两倍。目前，其硬件采购成本每年为 1300 万美元，从前几年的 4 至 500 万美元增加到 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-15T16:46:04+00:00",
+          "published_ts": 1797353164.0,
+          "category": "general"
+        },
+        {
+          "title": "据报道，英伟达暂停向中国出口人工智能芯片",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "summary": "尽管美国现行出口管制法在技术上允许英伟达出售这些芯片，但英伟达正在暂停向中国出口多种人工智能芯片。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T15:11:14+00:00",
+          "published_ts": 1797347474.0,
+          "category": "general"
+        },
+        {
+          "title": "根据新数据，科学家如何真正使用人工智能",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "summary": "深蓝色图形，带有发光的连接点网格和文字“谷歌人工智能与经济。科学中的人工智能：早期见解。”",
+          "source": "Google AI Blog",
+          "published": "2026-12-15T15:00:00+00:00",
+          "published_ts": 1797346800.0,
+          "category": "general"
+        },
+        {
+          "title": "Oracle 价值 3000 亿美元的人工智能基础设施建设存在单点故障",
+          "link": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
+          "summary": "Oracle 正在开发多个大型数据中心园区，以满足 OpenAI 不断增长的计算需求。如果 OpenAI 无法履行其合同承诺，",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T14:02:18+00:00",
+          "published_ts": 1797343338.0,
+          "category": "general"
+        },
+        {
+          "title": "Freebuff 融资 1500 万美元，押注广告可以为免费 AI 工具付费",
+          "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "summary": "这家由 Y Combinator 支持的初创公司表示，它拥有 100 万用户，年运营额为 750 万美元。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T14:00:00+00:00",
+          "published_ts": 1797343200.0,
+          "category": "general"
+        },
+        {
+          "title": "我们从 6000 万次 AI 交互中学到的 3 件事",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "summary": "",
+          "source": "Google AI Blog",
+          "published": "2026-12-15T14:00:00+00:00",
+          "published_ts": 1797343200.0,
+          "category": "general"
+        },
+        {
+          "title": "印度最大的深度科技投资在 2026 年遇到障碍",
+          "link": "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026",
+          "summary": "PSLV 的挫折、审批停滞、融资暂停和量子硬件延迟暴露了印度深度技术计划和交付之间的差距。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T12:52:02+00:00",
+          "published_ts": 1797339122.0,
+          "category": "general"
+        },
+        {
+          "title": "Claude 现在允许您在 iOS 和 Android 上创建小部件",
+          "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "summary": "该公司表示，用户只需向克劳德描述该小部件，它就会为您组装一个小部件。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T12:24:20+00:00",
+          "published_ts": 1797337460.0,
+          "category": "general"
+        },
+        {
+          "title": "富士胶片因 Vivi 编码固件疯传而发出警告",
+          "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "summary": "随着易于使用的人工智能编码工具的出现，定制相机固件迅速流行起来，但富士胶片正在劝阻摄影师不要追随这一趋势。在周一发布的一份声明中，富士胶片警告称，修改规格或在其数码相机上安装“正版软件”以外的任何内容的用户可能会对设备“造成损坏”[...]",
+          "source": "The Verge AI",
+          "published": "2026-12-15T11:30:59+00:00",
+          "published_ts": 1797334259.0,
+          "category": "general"
+        },
+        {
+          "title": "国产超节点，“旗舰”来了！",
+          "link": "https://www.qbitai.com/2026/12/517388.html",
+          "summary": "单柜192卡全互连",
+          "source": "量子位",
+          "published": "2026-12-15T10:59:50+00:00",
+          "published_ts": 1797332390.0,
+          "category": "general"
+        },
+        {
+          "title": "超60项配置升级，问界新M7正式上市",
+          "link": "https://www.leiphone.com/category/industrynews/KxEeMYxeMWwQcFf5.html",
+          "summary": "2026年12月15日，幸福旗舰问界新M7正式上市。新车提供增程与纯电双动力、阔五座与享六座布局，采用整车一体架构设计，以超60项配置升级实现全面焕新，为用户带来幸福新答案。 问界新M7价格惊喜，诚意满满！新车售价28.98万元起，2027年1月31日前下定可享至高32000元首销权益，包含10000元通用选配金、价值10000元主驾零重力座椅、价值12000元舒享包等 ，全国规模交付也即将开启。（雷峰网）",
+          "source": "雷峰网",
+          "published": "2026-12-15T10:37:00+00:00",
+          "published_ts": 1797331020.0,
+          "category": "general"
+        },
+        {
+          "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+          "link": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "终于来了！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T09:12:17+00:00",
+          "published_ts": 1797325937.0,
+          "category": "general"
+        },
+        {
+          "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+          "link": "https://sspai.com/post/120727",
+          "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-15T09:03:00+00:00",
+          "published_ts": 1797325380.0,
+          "category": "general"
+        },
+        {
+          "title": "AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？",
+          "link": "https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html",
+          "summary": "作者 | 陈悦琳 编辑 | 包永刚 AI推高了存储需求，却没有让所有存储产品同步进入紧缺周期。 在全球高科技产业研究机构TrendForce集邦咨询主办的“MTS 2027存储产业趋势研讨会”期间，皇虎测试董事长赖俊生透露，过去国内头部企业引入一家新供应商，通常需要三至六个月验证；去年以来，随着缺货持续，部分现货供应商最快几天即可进入采购名单。 供应链的变化反映了市场对DRAM的渴求，也成为AI服务器需求持续增长的一个缩影。集邦咨询预计，2027年全球DRAM供需缺口将进一步扩大。 同样受到AI数据中心需求拉动，NAND市场却呈现不同走势。集邦咨询测算，2027年服务器应用将占全球NAND消耗量近六成，但全球NAND市场仍可能供过于求约3.5%。 HBM、LPDDR挤占DRAM产能，64GB DDR内存条将成主流 DRAM价格的快速上涨，已经把本轮内存超级周期推至台前。 集邦咨询资深分析师",
+          "source": "雷峰网",
+          "published": "2026-12-15T08:26:00+00:00",
+          "published_ts": 1797323160.0,
+          "category": "general"
+        },
+        {
+          "title": "印度的海湾合作委员会将为人工智能人才支付溢价。只是不属于他们自己",
+          "link": "https://analyticsindiamag.com/ai-features/indias-gccs-will-pay-a-premium-for-ai-talent-just-not-their-own",
+          "summary": "印度全球能力中心的大规模招聘已经放缓，但人工智能和网络安全专家的稀缺使得薪资涨幅比核心人才高出四倍",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T07:56:48+00:00",
+          "published_ts": 1797321408.0,
+          "category": "general"
+        },
+        {
+          "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+          "link": "https://sspai.com/post/120587",
+          "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-15T07:37:45+00:00",
+          "published_ts": 1797320265.0,
+          "category": "general"
+        },
+        {
+          "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+          "link": "https://www.qbitai.com/2026/12/517316.html",
+          "summary": "刚官宣超亿元融资就交卷",
+          "source": "量子位",
+          "published": "2026-12-15T07:36:40+00:00",
+          "published_ts": 1797320200.0,
+          "category": "general"
+        },
+        {
+          "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+          "link": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "成也隐私，败也隐私 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T07:00:37+00:00",
+          "published_ts": 1797318037.0,
+          "category": "general"
+        },
+        {
+          "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+          "link": "https://www.qbitai.com/2026/12/517305.html",
+          "summary": "给出AI走出手机的新方向",
+          "source": "量子位",
+          "published": "2026-12-15T05:58:57+00:00",
+          "published_ts": 1797314337.0,
+          "category": "general"
+        },
+        {
+          "title": "在 NVIDIA 的支持下，Perplexity AI 估值达到 350 亿美元",
+          "link": "https://analyticsindiamag.com/ai-news/perplexity-ai-hits-35-bn-valuation-with-nvidias-backing",
+          "summary": "Perplexity 的企业客户（包括财富 100 强公司中的 52 家）目前占其收入的 48%。其 ARR 已达到 10 亿美元。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T05:52:19+00:00",
+          "published_ts": 1797313939.0,
+          "category": "general"
+        },
+        {
+          "title": "Cloudflare 签署价值 86 亿美元的 AI 协议，提供专用 CPU 基础设施",
+          "link": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure",
+          "summary": "这项为期七年的协议包括价值 79 亿美元的专用 CPU 基础设施和超过 7.5 亿美元的云服务。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T05:49:36+00:00",
+          "published_ts": 1797313776.0,
+          "category": "general"
+        },
+        {
+          "title": "NVIDIA 向 L&T 子公司投资 21.86 亿卢比，用于在印度建设人工智能基础设施",
+          "link": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india",
+          "summary": "交易完成后，Vyoma.AI 将持有 LTN Compute 85.96% 的股份，而 NVIDIA 将拥有剩余的 14.04% 的股份。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T05:31:39+00:00",
+          "published_ts": 1797312699.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI 推出 Skydive，通过语音实时控制计算机",
+          "link": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time",
+          "summary": "Skydive 可以实时查看用户的屏幕、单击、键入以及在应用程序之间导航。用户可以监控其行为并提供反馈。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T05:29:28+00:00",
+          "published_ts": 1797312568.0,
+          "category": "general"
+        },
+        {
+          "title": "印度 GCC 2026 年招聘地图：云和安全向上，测试向下",
+          "link": "https://analyticsindiamag.com/gcc/gcc-hiring-map-2026",
+          "summary": "2026 年，印度海湾合作委员会在 14.5 万份招聘广告中招聘了哪些技能：云、网络安全、SAP 和数据工程有所增加；质量保证、测试和业务角色下降。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-15T04:30:00+00:00",
+          "published_ts": 1797309000.0,
+          "category": "general"
+        },
+        {
+          "title": "这个跨年夜，来贵阳和科技一起过节",
+          "link": "https://sspai.com/post/120730",
+          "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-15T03:57:18+00:00",
+          "published_ts": 1797307038.0,
+          "category": "general"
+        },
+        {
+          "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+          "link": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "饭入愁肠愁更愁 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T02:48:18+00:00",
+          "published_ts": 1797302898.0,
+          "category": "general"
+        },
+        {
+          "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+          "link": "https://sspai.com/post/118404",
+          "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
+          "source": "少数派",
+          "published": "2026-12-15T02:45:02+00:00",
+          "published_ts": 1797302702.0,
+          "category": "general"
+        },
+        {
+          "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+          "link": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "少洗一次澡，多聊三千年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T02:36:03+00:00",
+          "published_ts": 1797302163.0,
+          "category": "general"
+        },
+        {
+          "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+          "link": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "坚持理念，也要提速 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T02:35:57+00:00",
+          "published_ts": 1797302157.0,
+          "category": "general"
+        },
+        {
+          "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+          "link": "https://www.qbitai.com/2026/12/517263.html",
+          "summary": "AI动作戏迈入专业影视级",
+          "source": "量子位",
+          "published": "2026-12-15T01:58:15+00:00",
+          "published_ts": 1797299895.0,
+          "category": "general"
+        },
+        {
+          "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+          "link": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T01:04:31+00:00",
+          "published_ts": 1797296671.0,
+          "category": "general"
+        },
+        {
+          "title": "《时代》年度人物的事，能叫偷书吗？",
+          "link": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "他们对于智能的理解走得太远，对于人的理解却没跟上脚步 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-15T01:00:24+00:00",
+          "published_ts": 1797296424.0,
+          "category": "general"
+        },
+        {
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+          "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "summary": "尽管如此，甲骨文的剩余履约义务仍然说明了资本支出和收入之间的差距。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-15T00:46:47+00:00",
+          "published_ts": 1797295607.0,
+          "category": "general"
+        },
+        {
+          "title": "介绍 Diffusers.js：在浏览器中生成本地图像、视频和音乐",
+          "link": "https://huggingface.co/blog/diffusersjs",
+          "summary": "",
+          "source": "Hugging Face Blog",
+          "published": "2026-12-15T00:00:00+00:00",
+          "published_ts": 1797292800.0,
+          "category": "general"
+        },
+        {
+          "title": "苹果表示 Siri Recap 和 Live Rewind 不会随其最新软件更新一起提供",
+          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "summary": "苹果表示，它将继续完善其音频智能功能，同时在其应用程序和设备上推出新的 Siri AI 工具。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-14T19:32:28+00:00",
+          "published_ts": 1797276748.0,
+          "category": "general"
+        }
+      ]
+    }
+  ]
+}

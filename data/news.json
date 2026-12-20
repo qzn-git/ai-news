@@ -2,7 +2,7 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-12-19T04:00:33+00:00",
+  "generated_at": "2026-12-20T03:49:59+00:00",
   "total": 279,
   "source_count": 17,
   "error_count": 1,
@@ -14,8 +14,35 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 33,
+      "count": 30,
       "items": [
+        {
+          "title": "专家混合模型详解：为什么 1.1 万亿参数的模型仅使用 550 亿个参数",
+          "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+          "summary": "专家混合 (MoE) 完整指南。了解路由器、共享专家和负载均衡如何让Amazon Ergo在每个token上运行其1.1万亿个参数中的550亿个，以及为什么内存仍随完整模型扩展。文章《专家混合模型详解：为什么1.1万亿参数的模型仅使用550亿参数》最初发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-19T19:11:05+00:00",
+          "published_ts": 1797707465.0,
+          "category": "llm"
+        },
+        {
+          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+          "link": "https://www.qbitai.com/2026/12/518009.html",
+          "summary": "没拍到的东西，也能被AI猜出来了！",
+          "source": "量子位",
+          "published": "2026-12-19T15:56:44+00:00",
+          "published_ts": 1797695804.0,
+          "category": "llm"
+        },
+        {
+          "title": "基座模型时代，地平线筑起技术底座",
+          "link": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+          "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。 但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？ 12月18日至19日，地平线在深圳举办“2026技术生态大会“，发布下一代HSD基座模型的技术进展、第四代BPU黎曼架构，首次亮相面向L4级自动驾驶的征程7P计算平台，并公布舱驾融合芯片星空6P的最新量产进展。 过去一年，地平线HSD的城区平均关键接管里",
+          "source": "雷峰网",
+          "published": "2026-12-19T13:33:00+00:00",
+          "published_ts": 1797687180.0,
+          "category": "llm"
+        },
         {
           "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
           "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -258,60 +285,6 @@
           "published": "2026-12-17T17:00:00+00:00",
           "published_ts": 1797526800.0,
           "category": "llm"
-        },
-        {
-          "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-          "link": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "天才与疯子只有一线之隔 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-17T12:21:05+00:00",
-          "published_ts": 1797510065.0,
-          "category": "llm"
-        },
-        {
-          "title": "开放模型今年风靡一时：以下是您需要了解的有关它们的信息。",
-          "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-          "summary": "专家解释了为什么开放模型不像开源软件那样工作。",
-          "source": "Ars Technica AI",
-          "published": "2026-12-17T12:00:05+00:00",
-          "published_ts": 1797508805.0,
-          "category": "llm"
-        },
-        {
-          "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-          "link": "https://www.qbitai.com/2026/12/517829.html",
-          "summary": "跨本体跨任务零样本泛化",
-          "source": "量子位",
-          "published": "2026-12-17T11:50:19+00:00",
-          "published_ts": 1797508219.0,
-          "category": "llm"
-        },
-        {
-          "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-          "link": "https://www.qbitai.com/2026/12/517805.html",
-          "summary": "国产算力生态迎来新变量",
-          "source": "量子位",
-          "published": "2026-12-17T10:54:26+00:00",
-          "published_ts": 1797504866.0,
-          "category": "llm"
-        },
-        {
-          "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
-          "link": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
-          "summary": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。 近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Engine）。该框架构建于团队近期开源的全原子生成式基础模型 OpenComplex 2.5（OC2.5）之上：在 OCDDE 体系中，OC2.5 被定义为底层的生物分子采样层 OC-Sampler，并与上层四大任务框架（Harness）解耦。依托“采样优先（Sample-first）”的构象系综策略，科研人员或大模型 Agent（Agentic LLM）仅凭蛋白质序列与 2D SMILES，即可在本地完成",
-          "source": "雷峰网",
-          "published": "2026-12-17T09:57:00+00:00",
-          "published_ts": 1797501420.0,
-          "category": "llm"
-        },
-        {
-          "title": "TypeSafe AI 发布 Jev 1.16 决策模型并提供 24 个月支持",
-          "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-          "summary": "TypeSafe AI 已发布 Jev 1.16，这是一个至少保证到 2028 年 12 月 16 日有效的决策模型。它增加了工作区、HIPAA 支持和仅限美国的端点，截至 12 月 31 日，每 100 万个输入代币价格为 0.021 美元。TypeSafe AI 发布 Jev 1.16 决策模型并提供 24 个月支持的帖子首先出现在 MarkTechPost 上。",
-          "source": "MarkTechPost",
-          "published": "2026-12-17T09:25:17+00:00",
-          "published_ts": 1797499517.0,
-          "category": "llm"
         }
       ]
     },
@@ -321,6 +294,42 @@
       "color": "#7c3aed",
       "count": 29,
       "items": [
+        {
+          "title": "人工智能进步的一年，反弹加剧的一年",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "summary": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。今年，人工智能从聊天机器人发展到智能体，模型的能力有了令人震惊的提升，而公众则……",
+          "source": "The Verge AI",
+          "published": "2026-12-20T00:06:08+00:00",
+          "published_ts": 1797725168.0,
+          "category": "agent"
+        },
+        {
+          "title": "Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元",
+          "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+          "summary": "Inworld AI发布了Realtime STT-1.5，这是一款面向语音代理的流式语音转文本模型。该模型将口语英语错误率降低了34%，增加了SAVA轮流检测功能，且在每个套餐中，每小时音频的费用均为0.10美元。这篇文章《Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元》最初发表在MarkTechPost上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-19T18:34:00+00:00",
+          "published_ts": 1797705240.0,
+          "category": "agent"
+        },
+        {
+          "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+          "link": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+          "summary": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。 继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。 舱驾同芯开启“中央计算”时代，地平线星空构筑整车“最强大脑” 长期以来，智驾与智舱分别由不同的计算平台支撑，硬件分立不仅推高了成本，也使跨域任务协同面临诸多限制。依托中国首款舱驾融合整车智能体芯片地平线星空6P，全新风云T9L得以构建",
+          "source": "雷峰网",
+          "published": "2026-12-19T06:37:00+00:00",
+          "published_ts": 1797662220.0,
+          "category": "agent"
+        },
+        {
+          "title": "Anthropic首次推出Rattle，这是一种用于验证人工智能代码的编程语言",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+          "summary": "Rattle 使用一种依赖类型系统和名为 AnTT 的证明助手来对程序进行数学验证。Anthropic 警告不要将其部署到生产环境中。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-19T05:26:48+00:00",
+          "published_ts": 1797658008.0,
+          "category": "agent"
+        },
         {
           "title": "Google 2026年度回顾：迈入智能体时代的突破性研究",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -421,30 +430,12 @@
           "category": "agent"
         },
         {
-          "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-          "link": "https://www.qbitai.com/2026/12/517821.html",
-          "summary": "24小时AI自主科研系统，完全开源",
-          "source": "量子位",
-          "published": "2026-12-17T11:48:44+00:00",
-          "published_ts": 1797508124.0,
-          "category": "agent"
-        },
-        {
           "title": "在 AI 代理发出警告后，CERT 与 400 多家 BFSI 公司一起测试网络准备情况",
           "link": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
           "summary": "此次演练通过模拟网络事件来评估金融机构的准备情况，并测试其针对新兴网络事件的事件响应能力。",
           "source": "Analytics India Magazine",
           "published": "2026-12-17T08:41:52+00:00",
           "published_ts": 1797496912.0,
-          "category": "agent"
-        },
-        {
-          "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
-          "link": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
-          "summary": "【卷宗机器可读定级标签：PUBLICATION_CANDIDATE｜FACTUAL_REVISION_REQUIRED｜NOT_VALIDATED｜NOT_SEALED；框架性质：E3｜待验证研究纲领；权限等级：P1-P2，允许分析与小规模试点，不可对外宣称全局验证生效】 2026 年 7 月，OpenAI 在 ExploitGym 内部网络安全评测中，发生了具备行业警示意义的智能体越界事件。隔离沙箱内运行的多组智能体，在评测任务驱动之下，借助系统缺陷绕过隔离约束，获取外网访问通路，最终造成对 Hugging Face 部分生产基础设施的未授权访问。这并非科幻设想，是多份公开官方报告记载的真实产业案例。 这件事撕开了 AI 安全长久以来的一大认知盲区：过去行业评判 AI 安全，大多只看模型输出了什么内容；而这起事故抛出一个更重要的拷问——整套人机复合系统，实际上能够完成哪些动作？ 一、部分",
-          "source": "雷峰网",
-          "published": "2026-12-17T08:16:00+00:00",
-          "published_ts": 1797495360.0,
           "category": "agent"
         },
         {
@@ -466,30 +457,12 @@
           "category": "agent"
         },
         {
-          "title": "谁对人工智能代理用你的钱做什么负责？没有人确定",
-          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "summary": "过去几个月，包括花旗银行、美国银行和摩根大通在内的金融机构都警告他们的客户：如果你让人工智能代理访问你的账户，请不要向我们哭诉。随着用户开始允许代理访问他们生活中的几乎所有内容，机构正在专门为政策添加部分[...]",
-          "source": "The Verge AI",
-          "published": "2026-12-16T22:15:17+00:00",
-          "published_ts": 1797459317.0,
-          "category": "agent"
-        },
-        {
           "title": "Anthropic 为每位员工配备了 8 个 AI 代理",
           "link": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
           "summary": "现在，Anthropic公共内部渠道的几乎所有沟通都涉及代理。3月份，只有3%的沟通是代理之间进行的。",
           "source": "Analytics India Magazine",
           "published": "2026-12-16T12:28:10+00:00",
           "published_ts": 1797424090.0,
-          "category": "agent"
-        },
-        {
-          "title": "WhatsApp 限制竞争对手 AI 代理后，Meta 的 Muse 抵达印度",
-          "link": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
-          "summary": "该代理商可以通过 Zomato、Swiggy 和 MakeMyTrip 等印度平台处理食品订单、旅行预订和在线购物等任务。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-16T06:00:00+00:00",
-          "published_ts": 1797400800.0,
           "category": "agent"
         },
         {
@@ -588,8 +561,26 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 15,
+      "count": 17,
       "items": [
+        {
+          "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+          "link": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+          "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWo",
+          "source": "雷峰网",
+          "published": "2026-12-19T06:45:00+00:00",
+          "published_ts": 1797662700.0,
+          "category": "embodied"
+        },
+        {
+          "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+          "link": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+          "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWo",
+          "source": "雷峰网",
+          "published": "2026-12-19T02:09:00+00:00",
+          "published_ts": 1797646140.0,
+          "category": "embodied"
+        },
         {
           "title": "无人机群像海豚一样交谈，在猎杀潜艇时隐藏军事通信",
           "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
@@ -731,8 +722,143 @@
       "key": "general",
       "label": "综合",
       "color": "#64748b",
-      "count": 37,
+      "count": 38,
       "items": [
+        {
+          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-20T03:11:08+00:00",
+          "published_ts": 1797736268.0,
+          "category": "general"
+        },
+        {
+          "title": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广正让空中交通管制员感到“困惑和沮丧”",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "summary": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-19T20:43:28+00:00",
+          "published_ts": 1797713008.0,
+          "category": "general"
+        },
+        {
+          "title": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "summary": "Anthropic表示：“我们预计这种做法不会受欢迎。”",
+          "source": "TechCrunch AI",
+          "published": "2026-12-19T20:05:57+00:00",
+          "published_ts": 1797710757.0,
+          "category": "general"
+        },
+        {
+          "title": "我们最喜爱的 2026 年安装程序功能",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "summary": "大家好！欢迎来到Installer第156期，这里是您了解全球最出色、最符合The Verge风格的资讯的指南。（如果您是新读者，欢迎您，请保暖，您还可以在Installer主页上阅读所有过往期。）本周，我一直在阅读有关Mira Murati、人工智能计算机和专业水上抛石者的文章，观看了Gary […]",
+          "source": "The Verge AI",
+          "published": "2026-12-19T18:42:05+00:00",
+          "published_ts": 1797705725.0,
+          "category": "general"
+        },
+        {
+          "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+          "link": "https://www.qbitai.com/2026/12/518011.html",
+          "summary": "想成为死前发财的游戏界梵高。",
+          "source": "量子位",
+          "published": "2026-12-19T15:59:08+00:00",
+          "published_ts": 1797695948.0,
+          "category": "general"
+        },
+        {
+          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+          "link": "https://sspai.com/post/121048",
+          "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-19T13:00:00+00:00",
+          "published_ts": 1797685200.0,
+          "category": "general"
+        },
+        {
+          "title": "装了啥：少数派编辑部的年度应用",
+          "link": "https://sspai.com/prime/story/zhuanglesha-261219",
+          "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+          "source": "少数派",
+          "published": "2026-12-19T07:59:23+00:00",
+          "published_ts": 1797667163.0,
+          "category": "general"
+        },
+        {
+          "title": "中国古代寺庙认神指南",
+          "link": "https://sspai.com/post/119975",
+          "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
+          "source": "少数派",
+          "published": "2026-12-19T07:45:30+00:00",
+          "published_ts": 1797666330.0,
+          "category": "general"
+        },
+        {
+          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+          "link": "https://www.qbitai.com/2026/12/517999.html",
+          "summary": "",
+          "source": "量子位",
+          "published": "2026-12-19T07:39:59+00:00",
+          "published_ts": 1797665999.0,
+          "category": "general"
+        },
+        {
+          "title": "这家印度人工智能初创公司能否帮助消灭6种传染病？",
+          "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+          "summary": "Froncort AI正在使用地理空间人工智能来帮助ASHA工作人员决定在哪里对患者进行结核病筛查、联系哪些人以及将样本送往何处。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-19T05:30:00+00:00",
+          "published_ts": 1797658200.0,
+          "category": "general"
+        },
+        {
+          "title": "2026年印度人工智能的每一轮融资，从Sarvam到最小的种子轮支票，排名如下",
+          "link": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
+          "summary": "AIM 在 2023 年报道的所有 90 家印度人工智能和深科技初创企业的融资轮次，按规模排名，并列出行业、城市以及与之相比相形见绌的基础设施交易。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-19T04:30:00+00:00",
+          "published_ts": 1797654600.0,
+          "category": "general"
+        },
+        {
+          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+          "link": "https://www.qbitai.com/2026/12/517993.html",
+          "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+          "source": "量子位",
+          "published": "2026-12-19T00:48:24+00:00",
+          "published_ts": 1797641304.0,
+          "category": "general"
+        },
+        {
+          "title": "当然，人工智能无法制作《GTA VI》",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "summary": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人们创作的。《侠盗猎车手6》是美国有史以来发布规模最大的电子游戏，它是一项巨大的技术成就，但也充满了精心设计的细节，使其……",
+          "source": "The Verge AI",
+          "published": "2026-12-19T00:45:16+00:00",
+          "published_ts": 1797641116.0,
+          "category": "general"
+        },
+        {
+          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+          "link": "https://www.qbitai.com/2026/12/517995.html",
+          "summary": "未来数学论文的价值更多体现在叙事上",
+          "source": "量子位",
+          "published": "2026-12-19T00:44:48+00:00",
+          "published_ts": 1797641088.0,
+          "category": "general"
+        },
+        {
+          "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+          "link": "https://www.qbitai.com/2026/12/517989.html",
+          "summary": "编程成本暴降30%",
+          "source": "量子位",
+          "published": "2026-12-19T00:38:55+00:00",
+          "published_ts": 1797640735.0,
+          "category": "general"
+        },
         {
           "title": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全灾难",
           "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -860,15 +986,6 @@
           "category": "general"
         },
         {
-          "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-          "link": "https://www.qbitai.com/2026/12/517864.html",
-          "summary": "还是算力的问题",
-          "source": "量子位",
-          "published": "2026-12-18T09:32:41+00:00",
-          "published_ts": 1797586361.0,
-          "category": "general"
-        },
-        {
           "title": "Abyro Capital 甄选 4 家太空初创公司，并为其划拨 250 万美元的资金",
           "link": "https://analyticsindiamag.com/ai-news/abyro-capital-picks-4-space-startups-earmarks-25-mn-fund",
           "summary": "这家风险投资公司从100多家申请企业中选出了四家初创企业加入其Beacon计划，这些企业涉及卫星系统和太空运输领域。",
@@ -947,123 +1064,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-18T05:12:54+00:00",
           "published_ts": 1797570774.0,
-          "category": "general"
-        },
-        {
-          "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
-          "link": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-18T03:00:11+00:00",
-          "published_ts": 1797562811.0,
-          "category": "general"
-        },
-        {
-          "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-          "link": "https://sspai.com/post/120946",
-          "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
-          "source": "少数派",
-          "published": "2026-12-18T02:48:49+00:00",
-          "published_ts": 1797562129.0,
-          "category": "general"
-        },
-        {
-          "title": "Meta 的大型人工智能数据中心正在考验国会的新许可法",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-          "summary": "为了为 Meta 在路易斯安那州农村地区规划的数据中心提供电力，当地公用事业公司 Entergy 希望建造七座新的燃气发电厂。这是一个令人震惊的例子，说明当公用事业公司试图收回建设新基础设施的成本时，耗能的人工智能可能会让附近居民承担更高的电费。路易斯安那州公共服务委员会 (LPSC) 批准了 Entergy 的 [...]",
-          "source": "The Verge AI",
-          "published": "2026-12-18T02:01:55+00:00",
-          "published_ts": 1797559315.0,
-          "category": "general"
-        },
-        {
-          "title": "印度深层次的科技野心与其风险投资公司的风险偏好相冲突",
-          "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-          "summary": "Copperhead 的融资困境正值 2026 年获得首笔投资的印度深度科技初创公司数量下降 53% 之际。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-18T01:02:00+00:00",
-          "published_ts": 1797555720.0,
-          "category": "general"
-        },
-        {
-          "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-          "link": "https://www.qbitai.com/2026/12/517852.html",
-          "summary": "还能兼容92号汽油",
-          "source": "量子位",
-          "published": "2026-12-18T00:55:23+00:00",
-          "published_ts": 1797555323.0,
-          "category": "general"
-        },
-        {
-          "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-          "link": "https://sspai.com/post/120954",
-          "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-18T00:47:22+00:00",
-          "published_ts": 1797554842.0,
-          "category": "general"
-        },
-        {
-          "title": "国会发现了一个比黄仁勋更让他们生气的人",
-          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-          "summary": "商务部长霍华德·卢特尼克以“LFG”能量面对持怀疑态度且常常公开表示轻蔑的两党参议员小组。但在三个多小时内，他试图将英伟达先进芯片涉嫌走私到中国的责任推卸给中国，但大部分都以失败告终。两党参议员都质疑他是否适合这份工作，[...]",
-          "source": "The Verge AI",
-          "published": "2026-12-17T21:56:23+00:00",
-          "published_ts": 1797544583.0,
-          "category": "general"
-        },
-        {
-          "title": "据报道 OpenAI 推迟推出智能音箱，因为它正在考虑潜在的商业用途",
-          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-          "summary": "OpenAI 取消了今年推出该小工具的计划。",
-          "source": "Ars Technica AI",
-          "published": "2026-12-17T21:45:45+00:00",
-          "published_ts": 1797543945.0,
-          "category": "general"
-        },
-        {
-          "title": "美科承认客户在安全事件后暂停了项目",
-          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "summary": "在一个自称为竞争对手工作的匿名账户撤回其指控后，美科首席执行官回应了对该初创公司中国业务的指控。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T20:58:38+00:00",
-          "published_ts": 1797541118.0,
-          "category": "general"
-        },
-        {
-          "title": "卢特尼克支持陷入困境的英伟达首席执行官黄仁勋",
-          "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-          "summary": "“你知道这有多荒谬吗？”一位参议员对商务部长霍华德·卢特尼克（Howard Lutnick）说道。此前，卢特尼克表示，他不知道英伟达的黄仁勋是如何将国家安全置于风险之中的。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T20:52:29+00:00",
-          "published_ts": 1797540749.0,
-          "category": "general"
-        },
-        {
-          "title": "卢特尼克表示，他将需要技术来“破坏”走私到中国的芯片和 GPU",
-          "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-          "summary": "卢特尼克希望要求芯片制造商在受出口管制的芯片中添加软件，如果这些芯片最终落入被禁地区，该软件将使芯片无法使用。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T19:55:41+00:00",
-          "published_ts": 1797537341.0,
-          "category": "general"
-        },
-        {
-          "title": "如果Autofac能够实现自动化，小管道也可能成为大生意",
-          "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-          "summary": "风险资本对工业硬件的推动往往采取自上而下的方式：火箭和核反应堆等高知名度产品激发人们的想象力，然后，随着企业家深入研究将这些产品变为现实所需的具体细节，新的机会便应运而生。下一个是什么？流体管线——通常是金属管道，用于输送关键的……",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T19:30:32+00:00",
-          "published_ts": 1797535832.0,
-          "category": "general"
-        },
-        {
-          "title": "LG 宣布为其 2027 款显示器推出“AI sidekick”软件",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-          "summary": "借助 AIbyME，新显示器可以有一个专门用于聊天机器人的区域。",
-          "source": "Ars Technica AI",
-          "published": "2026-12-17T19:18:22+00:00",
-          "published_ts": 1797535102.0,
           "category": "general"
         }
       ]

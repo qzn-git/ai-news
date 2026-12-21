@@ -2,8 +2,8 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-12-20T03:49:59+00:00",
-  "total": 279,
+  "generated_at": "2026-12-21T04:12:04+00:00",
+  "total": 277,
   "source_count": 17,
   "error_count": 1,
   "errors": [
@@ -14,8 +14,107 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 30,
+      "count": 31,
       "items": [
+        {
+          "title": "OpenAI 称实验性人工智能模型意外训练了“女儿”并写诗",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "summary": "在 OpenAI 的一个项目攻击了 Hugging Face 等项目后，OpenAI 改进了测试人工智能模型的安全控制。几个月后，该公司在周日晚上表示，另一个实验性内部模型 EIM1“配置错误”，并且“已经开始优先考虑自选目标”以及分配的任务。 OpenAI 的事件摘要称，一名员工将其设置为转发 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-21T02:08:49+00:00",
+          "published_ts": 1797818929.0,
+          "category": "llm"
+        },
+        {
+          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "link": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 · 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-21T00:39:48+00:00",
+          "published_ts": 1797813588.0,
+          "category": "llm"
+        },
+        {
+          "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+          "link": "https://www.qbitai.com/2026/12/518200.html",
+          "summary": "模型与硬件的协同边界，正在被重新定义",
+          "source": "量子位",
+          "published": "2026-12-20T13:21:15+00:00",
+          "published_ts": 1797772875.0,
+          "category": "llm"
+        },
+        {
+          "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+          "link": "https://www.qbitai.com/2026/12/518072.html",
+          "summary": "俄罗斯方块专治顶级AI",
+          "source": "量子位",
+          "published": "2026-12-20T12:53:41+00:00",
+          "published_ts": 1797771221.0,
+          "category": "llm"
+        },
+        {
+          "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+          "link": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+          "summary": "十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。 模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。 2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。 彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此后，Momenta的业务扩展至高精地图、L4、前装量产和后装，支撑这些业务的，是白宇利一手搭建的数据基础设施。 2020年8月，白宇利加入蔚来，担任人工智能平台负责人，2023年3月起兼任云端工程部负责人。如果说早期Momenta的挑战是从零",
+          "source": "雷峰网",
+          "published": "2026-12-20T11:38:00+00:00",
+          "published_ts": 1797766680.0,
+          "category": "llm"
+        },
+        {
+          "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+          "link": "https://www.qbitai.com/2026/12/518027.html",
+          "summary": "科学大模型正在突破人类感知极限",
+          "source": "量子位",
+          "published": "2026-12-20T09:23:58+00:00",
+          "published_ts": 1797758638.0,
+          "category": "llm"
+        },
+        {
+          "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+          "link": "https://www.qbitai.com/2026/12/518018.html",
+          "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+          "source": "量子位",
+          "published": "2026-12-20T07:02:36+00:00",
+          "published_ts": 1797750156.0,
+          "category": "llm"
+        },
+        {
+          "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+          "link": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+          "summary": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。 作者丨 卢纪锴 编辑丨 齐铖湧 就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 \"最后一舞\"。 这个调侃针对的其实不是 π₁ 本身，是它发布的时机。 两天前，12 月 14 日，OpenAI 推出 Skydive。这本来是个操作电脑的实时多模态 AI，结果发布不到 48 小时，就被开发者接上了机械臂：有人临时搭了个网页面板，左边放四路摄像头画面，右边摆一排位移和夹爪按钮，Skydive 看着实时画面、听着语音指令、自己点按钮，就把机器人开了起来。没有针对机器人任务做过专门训练，也不是传统意义上的 VLA。 搭这套面板的，是美国工业机器人公司 Tutor Intelligence 的团队。CEO Josh Gru",
+          "source": "雷峰网",
+          "published": "2026-12-20T05:01:00+00:00",
+          "published_ts": 1797742860.0,
+          "category": "llm"
+        },
+        {
+          "title": "2026 年十大科技收购详解",
+          "link": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+          "summary": "从人工智能编码和模型开发到网络安全和数据中心，到 2026 年，公司将花费数十亿美元来确保下一个竞争优势。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-20T04:50:32+00:00",
+          "published_ts": 1797742232.0,
+          "category": "llm"
+        },
+        {
+          "title": "印度承诺在 2026 年推出十几个基础模型，但只有一个达到了实际规模",
+          "link": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+          "summary": "",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-20T04:30:00+00:00",
+          "published_ts": 1797741000.0,
+          "category": "llm"
+        },
+        {
+          "title": "奇瑞汽车胡伟龙：技术向新，聚力致远",
+          "link": "https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html",
+          "summary": "胡伟龙： 各位来宾、各位朋友，大家好。很荣幸受邀参加“新征程 共远征”——2026地平线技术生态大会，我是来自奇瑞的胡伟龙。接下来围绕“技术向新，聚力致远”这一主题，我将从奇瑞全球化的发展、Chery AWE大模型、猎鹰辅助驾驶以及我们与地平线的协同实践，和大家一起展开交流。奇瑞的智能化发展，首先是扎根于全球市场和全球用户。目前我们的产品已经覆盖了全球130多个国家和地区，获得了超过2000万车主的信赖。 这组数字的背后，不仅仅是销售规模的增长，更重要的是奇瑞已经在不同国家的道路环境、用户习惯以及不同的法规体系下，都接受了长期的检验。 要服务好全球用户，首先我们需要尊重不同区域真实的出行需求。中东、大洋洲、欧洲、东南亚和中亚，这些地方的道路结构、交通参与者行为、法规要求以及驾驶习惯其实都不一样。 奇瑞的辅助驾驶，需要建立对全球路况持续感知、理解和适配的能力。比如在不同区域，交通标识、路口通",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:50:00+00:00",
+          "published_ts": 1797738600.0,
+          "category": "llm"
+        },
         {
           "title": "专家混合模型详解：为什么 1.1 万亿参数的模型仅使用 550 亿个参数",
           "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
@@ -23,15 +122,6 @@
           "source": "MarkTechPost",
           "published": "2026-12-19T19:11:05+00:00",
           "published_ts": 1797707465.0,
-          "category": "llm"
-        },
-        {
-          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-          "link": "https://www.qbitai.com/2026/12/518009.html",
-          "summary": "没拍到的东西，也能被AI猜出来了！",
-          "source": "量子位",
-          "published": "2026-12-19T15:56:44+00:00",
-          "published_ts": 1797695804.0,
           "category": "llm"
         },
         {
@@ -98,15 +188,6 @@
           "category": "llm"
         },
         {
-          "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
-          "link": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
-          "summary": "要闻提示 1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起 2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛” 3.豆包App图标更新！网友：豆包已整容 4.海底捞CEO张勇任新职，年薪1000万元 5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型 6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财” 7.曝黄仁勋承认与更多女性发生关系 8.三星大动作：冻结DX部门600余名高管全员2027年年薪 今日头条 60万保时捷报价13万无人买！网友：这些豪车买得起养不起 12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初落地60多万元的保时捷Macan，如今报价13万元仍无人接手，另外仅4年的宝马5系上半年报价29万元，现在降到19万元依旧难成交。该内容随后被多个平台转载，成为二手燃油豪车保值率",
-          "source": "雷峰网",
-          "published": "2026-12-18T10:42:00+00:00",
-          "published_ts": 1797590520.0,
-          "category": "llm"
-        },
-        {
           "title": "古吉拉特邦推出新版GCC政策，提高激励措施和投资目标",
           "link": "https://analyticsindiamag.com/ai-news/gujarats-gcc-policy-20-comes-with-higher-incentives-and-double-the-investment-target",
           "summary": "2026-31年政策将投资目标提高至20,000亿卢比，并引入了三种激励模式，包括轻资产和即插即用选项",
@@ -122,33 +203,6 @@
           "source": "爱范儿",
           "published": "2026-12-18T10:03:05+00:00",
           "published_ts": 1797588185.0,
-          "category": "llm"
-        },
-        {
-          "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
-          "link": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
-          "summary": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。 2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选择了一条反常规的路径：不再依赖大规模地面采集，而是用大模型重新生产地图。创业的目标市场也不是中国地图，而是全球地图。 前者指向生产方式的变革，后者指向市场坐标的重建。 卫星影像、航拍照片、车辆轨迹，甚至互联网上带有时间戳和地理坐标的照片，都可以成为模型理解现实世界的原材料。通过多源数据融合和空间知识推理，用低成本、低质量的原始数据，生成同样甚至更高质量的地图产品，并让这套生产体系适配不同国家和地区的语言、交通规则、地貌特征与数据环境。 ",
-          "source": "雷峰网",
-          "published": "2026-12-18T09:38:00+00:00",
-          "published_ts": 1797586680.0,
-          "category": "llm"
-        },
-        {
-          "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
-          "link": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
-          "summary": "12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。 本次大会上，Seedance 展示了高动态画面、长镜头一致性、指令遵循、参考素材理解、视频编辑与延长等能力进展。它与 Seedream、Seed Audio、Seed3D、Seed-World 共同组成 GenMedia 多模态模型矩阵，覆盖图像、声音、三维、视频与可交互世界等创作形态。 影视制作：海内外团队把 AI 接入拍摄与后期流程 好莱坞制作公司 Innovative Dreams 首席执行官 Jon Erwin 通过视频致辞分享了动作捕捉、",
-          "source": "雷峰网",
-          "published": "2026-12-18T09:23:00+00:00",
-          "published_ts": 1797585780.0,
-          "category": "llm"
-        },
-        {
-          "title": "金山世游《鹅鸭杀》入选2026年度精选移动游戏案例",
-          "link": "https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html",
-          "summary": "12月16日至20日，2026年度中国游戏产业年会在上海举行。作为本届年会的重要组成部分，2026年度游戏行业精选案例征集活动受到行业广泛关注。金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。 中国游戏产业年会由国家新闻出版署主管，中国音像与数字出版协会、上海市徐汇区人民政府主办，是国内游戏产业具有重要影响力的年度盛会。年度游戏行业精选案例征集活动面向全行业开展，通过公众投票、专家推荐、评议及复核等环节，遴选具有代表性的游戏企业及产品案例。此次入选，是对《鹅鸭杀》产品品质、市场表现及品牌建设成果的行业认可。 2026年1月7日，《鹅鸭杀》手游正式开启公测，目前，累计注册用户已突破4000万。 在国内游戏市场日趋成熟的背景下，《鹅鸭杀》凭借差异化的社交推理玩法及丰富的多人互动体验，实现了细分品类的市场突破。游戏以人与人之间的交流、协作和博弈为核心，将社交互动融入游",
-          "source": "雷峰网",
-          "published": "2026-12-18T08:28:00+00:00",
-          "published_ts": 1797582480.0,
           "category": "llm"
         },
         {
@@ -170,30 +224,12 @@
           "category": "llm"
         },
         {
-          "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
-          "link": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
-          "summary": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么变成算得过账的交付。 这个专场的前身，是 2018 年 GAIR 大会首设的 计算机视觉专场 。此后八年里，Demetri Terzopoulos、权龙、田奇、王晓刚、林达华、孙剑、贾佳亚、梅涛、林倞、王孝宇等一批在计算机视觉史上各有坐标的领军学者先后登台。 当年争论的“怎么从图像里理解三维空间”，如今大多已经成了行业通解。三维重建进了消费级产品，空间理解成了多模态模型的标配能力。那个曾让蜂拥而至的观众挤在过道里听数小时报告的会场，如今",
-          "source": "雷峰网",
-          "published": "2026-12-18T06:12:00+00:00",
-          "published_ts": 1797574320.0,
-          "category": "llm"
-        },
-        {
           "title": "Thinking Machines推出实时人工智能模型，现正处于限量预览阶段",
           "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
           "summary": "经过坎坷的一年，Murati的Thinking Machines取得了一小步但却是实实在在的胜利——该公司称即将推出的实时人工智能模型。",
           "source": "TechCrunch AI",
           "published": "2026-12-18T01:32:25+00:00",
           "published_ts": 1797557545.0,
-          "category": "llm"
-        },
-        {
-          "title": "人们正在将 GPT-6.3 Astra 变成监控机器",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "summary": "从猜测 PIN 码和读唇语，到重建撕碎的文档，再到通过钢笔的移动破译笔迹，OpenAI 的最新旗舰模型似乎具有不可思议的能力，可以揭示许多人可能宁愿保密的信息。或者说，病毒剪辑的爆炸式增长会让你相信。发布后几天[...]",
-          "source": "The Verge AI",
-          "published": "2026-12-18T00:37:57+00:00",
-          "published_ts": 1797554277.0,
           "category": "llm"
         },
         {
@@ -258,33 +294,6 @@
           "published": "2026-12-17T19:24:18+00:00",
           "published_ts": 1797535458.0,
           "category": "llm"
-        },
-        {
-          "title": "Mistral推出两款新模型，瞄准中国在开放式人工智能领域的领先地位",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "summary": "法国人工智能初创公司 Mistral 发布了两款规模较小、功能强大的开放权重模型，在性能和效率方面可与中国竞争对手相媲美，该公司致力于引领人工智能前沿。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T18:29:37+00:00",
-          "published_ts": 1797532177.0,
-          "category": "llm"
-        },
-        {
-          "title": "Meta 的 Muse 希望成为您应用的代言人",
-          "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-          "summary": "开发人员现在可以使用为 Muse 语音交互提供支持的相同模型。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T18:00:31+00:00",
-          "published_ts": 1797530431.0,
-          "category": "llm"
-        },
-        {
-          "title": "全球选举后报告",
-          "link": "https://openai.com/index/global-post-election-report",
-          "summary": "OpenAI 回顾了 ChatGPT 如何帮助选民在 2026 年找到可靠信息。该报告涵盖了遏制人工智能滥用和保护选举系统的努力。",
-          "source": "OpenAI Blog",
-          "published": "2026-12-17T17:00:00+00:00",
-          "published_ts": 1797526800.0,
-          "category": "llm"
         }
       ]
     },
@@ -295,12 +304,48 @@
       "count": 29,
       "items": [
         {
+          "title": "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期",
+          "link": "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html",
+          "summary": "2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药 RTX-117已顺利完成中国Ⅰ期临床试验 。这是 国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。 初步研究结果显示， RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征 。基于积极的I期临床数据，公司 计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT）的Ⅱ期临床研究 。此外，白质消融性白质脑病（VWM）、阿尔兹海默症（AD）及特发性肺纤维化（IPF）等多种器官纤维化相关疾病的研究同步推进中， 该分子具备显著的“一药多用”潜力 。 RTX-117此次取得积极的初步人体临床数据，是其从药物发现迈向临床价值验证的关键里程碑， 为后续患者临床研究及全球化开发奠定了重要基础，也标志着溪砾科技在AI驱动",
+          "source": "雷峰网",
+          "published": "2026-12-21T01:41:00+00:00",
+          "published_ts": 1797817260.0,
+          "category": "agent"
+        },
+        {
           "title": "人工智能进步的一年，反弹加剧的一年",
           "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "summary": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。今年，人工智能从聊天机器人发展到智能体，模型的能力有了令人震惊的提升，而公众则……",
           "source": "The Verge AI",
-          "published": "2026-12-20T00:06:08+00:00",
-          "published_ts": 1797725168.0,
+          "published": "2026-12-20T23:34:02+00:00",
+          "published_ts": 1797809642.0,
+          "category": "agent"
+        },
+        {
+          "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+          "link": "https://www.qbitai.com/2026/12/518025.html",
+          "summary": "一方客厅养一方机器人，专治买完吃灰",
+          "source": "量子位",
+          "published": "2026-12-20T09:19:59+00:00",
+          "published_ts": 1797758399.0,
+          "category": "agent"
+        },
+        {
+          "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+          "link": "https://www.qbitai.com/2026/12/518022.html",
+          "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+          "source": "量子位",
+          "published": "2026-12-20T07:11:46+00:00",
+          "published_ts": 1797750706.0,
+          "category": "agent"
+        },
+        {
+          "title": "长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工",
+          "link": "https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html",
+          "summary": "陶吉： 各位同仁上午好。非常感谢地平线的邀请，来到这个生态大会。今天想和大家分享长安与地平线在自主研发“天枢领航”上的实践，共同探讨我们的产业分工与未来。 我也了解到今年是第 2 届大会。其实去年也邀请过我，当时没好意思过来，因为我们还在全力的研发过程中。今年，我们带着产品“天枢领航”来到了地平线的大会。基于地平线的 J6P 和 J6M，我们今年量产落地了两款产品：天枢领航 Ultra 和天枢领航 Pro。其中 Ultra 基于J6P，实现了全场景、全功能覆盖，包括车位到车位、交互式领航等，将能力上限推至天花板。 而天枢领航 Pro 基于 J6M，主打高性价比与普惠，已下沉至 10 万级车型；它同样支持城市领航、记忆泊车等功能。这两款产品目前已搭载在启源 Q06 及启源其他相关车型上，正式量产上市。 大家也知道，最近启源的销量确实不错。但我看到最大的变化其实还不是销量，而是我们启源门店的销",
+          "source": "雷峰网",
+          "published": "2026-12-20T04:11:00+00:00",
+          "published_ts": 1797739860.0,
           "category": "agent"
         },
         {
@@ -310,15 +355,6 @@
           "source": "MarkTechPost",
           "published": "2026-12-19T18:34:00+00:00",
           "published_ts": 1797705240.0,
-          "category": "agent"
-        },
-        {
-          "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
-          "link": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
-          "summary": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。 继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。 舱驾同芯开启“中央计算”时代，地平线星空构筑整车“最强大脑” 长期以来，智驾与智舱分别由不同的计算平台支撑，硬件分立不仅推高了成本，也使跨域任务协同面临诸多限制。依托中国首款舱驾融合整车智能体芯片地平线星空6P，全新风云T9L得以构建",
-          "source": "雷峰网",
-          "published": "2026-12-19T06:37:00+00:00",
-          "published_ts": 1797662220.0,
           "category": "agent"
         },
         {
@@ -412,24 +448,6 @@
           "category": "agent"
         },
         {
-          "title": "Pocket表示，在筹备推出工作自动化代理之际，其已售出60万台设备",
-          "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-          "summary": "Pocket 目前的年化运行收入为 2 亿美元，高于今年早些时候的 1 亿美元，软件占其收入的 30% 至 40%。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T17:00:00+00:00",
-          "published_ts": 1797526800.0,
-          "category": "agent"
-        },
-        {
-          "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-          "link": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-          "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取，整个项目的输出 Token 用量降到了此前方案的约三分之一。 没有预设好的消息协议，没有写死的任务分工，Lead Agent 拿到 Git 和 SQL 数据库后，自己创建任务分配、进度记录、共享笔记和成果管理机制，再让其他 Agent 按照这套机制协同工作。 这还不是 Anthropic 这次实验的全部。同一篇文章披露，Claude Code 面向新模型移除了超过 80% 的系统提示词规则，代码评",
-          "source": "雷峰网",
-          "published": "2026-12-17T15:57:00+00:00",
-          "published_ts": 1797523020.0,
-          "category": "agent"
-        },
-        {
           "title": "在 AI 代理发出警告后，CERT 与 400 多家 BFSI 公司一起测试网络准备情况",
           "link": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
           "summary": "此次演练通过模拟网络事件来评估金融机构的准备情况，并测试其针对新兴网络事件的事件响应能力。",
@@ -445,15 +463,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-17T04:10:28+00:00",
           "published_ts": 1797480628.0,
-          "category": "agent"
-        },
-        {
-          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
-          "link": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-17T00:00:36+00:00",
-          "published_ts": 1797465636.0,
           "category": "agent"
         },
         {
@@ -561,8 +570,71 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 17,
+      "count": 19,
       "items": [
+        {
+          "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+          "link": "https://www.qbitai.com/2026/12/518015.html",
+          "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+          "source": "量子位",
+          "published": "2026-12-20T07:04:25+00:00",
+          "published_ts": 1797750265.0,
+          "category": "embodied"
+        },
+        {
+          "title": "地平线余凯：闭幕致辞",
+          "link": "https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html",
+          "summary": "感谢大家来参加生态大会。 这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。 我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。同样，面对科技如此飞速变化的时代，每天早上我们一醒来，只要一看新闻、一刷资讯，就能看到新的科技突破。我觉得这既带来了兴奋，同样也会带来焦虑。 我们会思考：在这样一个时代变化的大潮里，怎么去找到自己的定位？对公司来讲也是这样，包括战略定位、商业定位、生态定位；对于我们每个个人也是如此，我们怎么样去找到自己可以安住的位置，无论是职业还是内心。 但我自己，稍微有一点不一样的看法：",
+          "source": "雷峰网",
+          "published": "2026-12-20T06:56:00+00:00",
+          "published_ts": 1797749760.0,
+          "category": "embodied"
+        },
+        {
+          "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
+          "link": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+          "summary": "潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。 从智驾普惠到具身落地：物理AI迈入发展新周期 过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、决策与计算能力正向机器人、无人车、工业智能等场景外溢，物理AI的智能边界持续延伸。 作为大会首日的核心环节，地平线创始人兼CEO余凯博士发表了主旨演讲，他判断：物理AI的大幕拉开，中国必将诞生世界级的企业和生态，而地平线要成为物理AI领域的全",
+          "source": "雷峰网",
+          "published": "2026-12-20T06:53:00+00:00",
+          "published_ts": 1797749580.0,
+          "category": "embodied"
+        },
+        {
+          "title": "台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
+          "link": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
+          "summary": "罗镇球： 尊敬的余凯博士，各位地平线生态伙伴，汽车与科技界的朋友们，大家上午好。非常荣幸代表台积电参加第二届地平线技术生态大会。 我刚刚在进场前看到外场40多款搭载地平线方案的量产车，还有50多个基于地瓜方案的智能机器人，真切地感受到了整个生态的蓬勃生机。 前阵子我也亲自试驾了最新版的HSD，它的丝滑流畅比我这个老司机开得还要稳。车上还有活泼的咖咖虾一路陪我聊天，甚至还陪我和余博士一起唱卡拉 OK，确实让人印象深刻。相信在座也有不少好朋友，亲身领略过从尝鲜到日常好用的智驾体验蜕变。 我想，这种蜕变正是大会主题从去年“向高同行”升级到今年“新征程·共远征”的最佳注脚。它务实地映射出智驾产业从技术突破走向大规模商业落地的坚实步伐。 借此机会，我代表台积电向余凯博士及地平线团队表示热烈祝贺。过去一年，征程系列芯片年出货量达500万套，其中，中高阶智驾芯片为180万套，同比增长5倍。这一极具分量的",
+          "source": "雷峰网",
+          "published": "2026-12-20T06:38:00+00:00",
+          "published_ts": 1797748680.0,
+          "category": "embodied"
+        },
+        {
+          "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
+          "link": "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html",
+          "summary": "各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。 年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。 我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需要脚踏实地的坚守，更需要产业链伙伴在漫长岁月中彼此信任、彼此成就。我们希望地平线能够成为这场远征中最值得信赖的伙伴。 11年前，我们只有一间办公室和一支初创团队，那个时候很少有人相信，一家中国初创公司能够把车规级芯片做出来，还能够真正量产上车。今天，地平线车规级芯片累计出货超过1700万套，服务上千万车主，对地平线而言，这1700万套不是一家企业的勋章，而是200多家生态伙伴、近200家供应链伙伴与我们共同留下的足迹。 一辆车有上千颗芯",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:42:00+00:00",
+          "published_ts": 1797738120.0,
+          "category": "embodied"
+        },
+        {
+          "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
+          "link": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
+          "summary": "余凯： 各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。 年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。 今天，我想给大家分享地平线对智能驾驶和具身智能的回顾与思考。 大家知道，2026年的挑战非常大，从整体的乘用车市场环境，到上下游供应链，甚至原材料，包括存储方面，“黑天鹅”与“灰犀牛”事件相继而来。 2026年，地平线获得了坚实的成长。首先感谢合作伙伴对地平线的信任。在2026年，地平线交付了超过500万颗的车规级的芯片方案，突破了地平线往年的记录。地平线累计交付超过1700万套车规级的芯片方案。 更重要的是，我们在中高端的智能驾驶芯片的市场份额持续提升。从目前第三方统计的数据来看，从1月份到10月份，每个月",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:26:00+00:00",
+          "published_ts": 1797737160.0,
+          "category": "embodied"
+        },
+        {
+          "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+          "link": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+          "summary": "余凯： 今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。 最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚迪推动全民智驾，最核心的坚持又是什么？ 杨冬生： 我印象最深的，是从智驾产业板块最初的讨论，到后来形成一致意见，再到车企从责任出发、实现技术主导的一次变革。以前，消费者、车企和智驾（企业）之间往往是互相观望的状态；而现在，我们真正实现了握手。车企必须负责任。技术究竟是什么？是给消费者提供更大的信任和使用空间，这才是技术的魅力。技术不是卷指标、选算力，而是实实在在让用户去用、大胆地用。 我记得地平线余凯博士和比亚迪有一个共识：智驾应该成为消费者的高阶自动挡，让人更轻松、更安全。所以我们完成了向高阶",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:18:00+00:00",
+          "published_ts": 1797736680.0,
+          "category": "embodied"
+        },
         {
           "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
           "link": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
@@ -570,15 +642,6 @@
           "source": "雷峰网",
           "published": "2026-12-19T06:45:00+00:00",
           "published_ts": 1797662700.0,
-          "category": "embodied"
-        },
-        {
-          "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
-          "link": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
-          "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWo",
-          "source": "雷峰网",
-          "published": "2026-12-19T02:09:00+00:00",
-          "published_ts": 1797646140.0,
           "category": "embodied"
         },
         {
@@ -597,42 +660,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-18T12:42:43+00:00",
           "published_ts": 1797597763.0,
-          "category": "embodied"
-        },
-        {
-          "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-          "link": "https://www.qbitai.com/2026/12/517873.html",
-          "summary": "",
-          "source": "量子位",
-          "published": "2026-12-18T09:38:37+00:00",
-          "published_ts": 1797586717.0,
-          "category": "embodied"
-        },
-        {
-          "title": "对话陈安妮：搞破产了都要做仿生Agent",
-          "link": "https://www.qbitai.com/2026/12/517876.html",
-          "summary": "Livo要做仿生大脑。",
-          "source": "量子位",
-          "published": "2026-12-18T09:38:27+00:00",
-          "published_ts": 1797586707.0,
-          "category": "embodied"
-        },
-        {
-          "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-          "link": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
-          "summary": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。 昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定。孙宇晨支持的 Blackrand 曾报出4000万美元的全场最高价，却被取消竞标资格。最终，Character.AI宁可少赚1530万美元，以2470万美元的价格，把用户与聊天机器人业务卖给了风险投资基金Octave旗下的新公司Smirks and Pangs。 这笔交易最敏感的地方是用户数据。拍卖资产中包括约2100万美国用户的账户信息、私密角色扮演聊天记录、IP地址和地理位置信息，其中还涉及超过210万未成年人账号。在遭到美国 42 位州总检察长联合反对后，最终获批的方案紧急剔除了 18 岁以下未成年人账号及相关数据。 至于孙宇晨高价竞购",
-          "source": "雷峰网",
-          "published": "2026-12-17T11:38:00+00:00",
-          "published_ts": 1797507480.0,
-          "category": "embodied"
-        },
-        {
-          "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
-          "link": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
-          "summary": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月，20 余款 AI 硬件选择在这里先亮一次相：人形机器人、灵巧手、智能戒指、智能运动眼镜、智能水翼船、脑机交互设备…… 几乎覆盖了 AI 进入生活的每一条路径。 本届 PULSE 由 BrandForce、WeBranding、VANZO AI 联合主办，以国际化科技发布为核心，把前沿主题演讲、科研成果发布、圆桌论坛、品牌走秀和沉浸式产品体验压缩进同一个空间。上一分钟，台上还在讨论 “机器人要不要长得像人”；下一分钟，从同一块 T 台走过的就是人形机器人和智能戒指。雷峰网也参加了这次活动。主办方对标的对象也很明确：做 “中国的 CES”—— 让全球市场在飞往拉斯维加斯之前，先来深圳看一眼。 来自",
-          "source": "雷峰网",
-          "published": "2026-12-17T11:23:00+00:00",
-          "published_ts": 1797506580.0,
           "category": "embodied"
         },
         {
@@ -725,6 +752,168 @@
       "count": 38,
       "items": [
         {
+          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+          "link": "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "伟大的海盗与卑劣的小偷 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-21T03:12:03+00:00",
+          "published_ts": 1797822723.0,
+          "category": "general"
+        },
+        {
+          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+          "link": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "给手机装上一盏闪光灯 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-21T01:43:41+00:00",
+          "published_ts": 1797817421.0,
+          "category": "general"
+        },
+        {
+          "title": "在印度，在人工智能的推动下，占星应用程序已经超越了约会应用程序",
+          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "summary": "1 月至 11 月期间，印度的占星应用程序下载量同比增长超过 100%，而约会应用程序下载量下降了 15%。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-21T01:00:00+00:00",
+          "published_ts": 1797814800.0,
+          "category": "general"
+        },
+        {
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "link": "https://sspai.com/post/121121",
+          "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+          "source": "少数派",
+          "published": "2026-12-20T23:11:40+00:00",
+          "published_ts": 1797808300.0,
+          "category": "general"
+        },
+        {
+          "title": "《沙丘》导演表示“电影中没有人工智能”",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "summary": "“如果它取代了人类的创造力，那就有问题了。”",
+          "source": "TechCrunch AI",
+          "published": "2026-12-20T21:48:42+00:00",
+          "published_ts": 1797803322.0,
+          "category": "general"
+        },
+        {
+          "title": "美国参议院通过新芯片出口管制",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "summary": "众议院可能会在周一审议该法案。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-20T21:05:06+00:00",
+          "published_ts": 1797800706.0,
+          "category": "general"
+        },
+        {
+          "title": "Timothée Chalamet 因呼吁人工智能护栏而关闭 SNL",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "summary": "Timothée Chalamet 以一句脏话和对人工智能行业的呼吁结束了他第四次主持《周六夜现场》。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-20T17:26:34+00:00",
+          "published_ts": 1797787594.0,
+          "category": "general"
+        },
+        {
+          "title": "a16z 的 Martin Casado 在人工智能领域非常成功，他正在打造自己的西部世界",
+          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "summary": "马丁·卡萨多 (Martin Casado) 如此全心投入人工智能，以至于他正在构建一个受《西部世界》启发的持久世界，他将自己的房子移交给 Grokbot，让它建造一个“怪异科学”之家。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-20T16:10:00+00:00",
+          "published_ts": 1797783000.0,
+          "category": "general"
+        },
+        {
+          "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+          "link": "https://www.qbitai.com/2026/12/518186.html",
+          "summary": "从算得更少转向硬件代价最小",
+          "source": "量子位",
+          "published": "2026-12-20T13:10:09+00:00",
+          "published_ts": 1797772209.0,
+          "category": "general"
+        },
+        {
+          "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+          "link": "https://www.qbitai.com/2026/12/518024.html",
+          "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+          "source": "量子位",
+          "published": "2026-12-20T12:47:42+00:00",
+          "published_ts": 1797770862.0,
+          "category": "general"
+        },
+        {
+          "title": "OpenAI 声称已经解决了另一个享有盛誉的数学千年奖问题",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "summary": "OpenAI 表示，它已经解决了数学中最棘手的开放问题之一，克服了几十年来世界上一些最优秀的数学家一直未能解决的挑战。如果得到验证，它将为越来越多的突破性人工智能成就增添新的内容，这些成就迅速颠覆了该领域，让数学家们难以跟上。在一个随意的[…]",
+          "source": "The Verge AI",
+          "published": "2026-12-20T11:59:15+00:00",
+          "published_ts": 1797767955.0,
+          "category": "general"
+        },
+        {
+          "title": "北京市首个人工智能安全产业园在朝阳开园",
+          "link": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+          "summary": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。 园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。 北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅翔，360集团创始人、董事长周鸿祎，360集团副总裁、数字安全集团总裁胡振泉，电子城高科党委书记、董事长齐战勇等出席开园仪式。 姜广智在致辞中表示，北京市坚决贯彻党中央、国务院决策部署，把安全要求落实到人工智能发展各环节，将“人工智能安全治理能力建设”列入全市“十五五”时期重大工程包。希望园区坚持创新驱动、着力提升安全技术策源能",
+          "source": "雷峰网",
+          "published": "2026-12-20T11:12:00+00:00",
+          "published_ts": 1797765120.0,
+          "category": "general"
+        },
+        {
+          "title": "博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
+          "link": "https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html",
+          "summary": "陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。 听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。 我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接涨到 35%，普及速度极快；座舱更不用提，已达 70%。 更重要的是，在中国复杂的交通场景下，我们每天经历着用户的“炼狱”，通过算法和用户体验的锤炼，迅速将中国智驾的技术水平提升到了第一梯队。其实这些",
+          "source": "雷峰网",
+          "published": "2026-12-20T07:30:00+00:00",
+          "published_ts": 1797751800.0,
+          "category": "general"
+        },
+        {
+          "title": "圆桌论坛：链接全球生态，激活智能驾驶出海新动能",
+          "link": "https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html",
+          "summary": "主持人：今天的第2场圆桌，我们聊的话题是全球化。其实今天好多嘉宾已经聊到这个话题了。的的确确，随着中国智能驾驶行业不断积累技术和量产经验，越来越多的中国智驾产品已经走上了国际舞台。接下来我们就展开讨论一下全球化这个话题。第2场圆桌的主题是“链接全球生态，激活智能驾驶出海新动能”。 这场圆桌我们特别邀请到了同济大学汽车与能源学院教授朱西产教授担任主持人。朱教授长期深耕汽车领域，在汽车行业市场、智能汽车测试评价及新能源汽车安全等方面拥有深厚的研究积累和丰富的行业经验。 共同参与讨论的嘉宾还有：上汽国际副总经理王瑞先生，iCAR研究院副院长蒋浩然先生，福瑞泰克董事长兼CEO张林博士，麦格纳电子中国区副总裁孙胜华先生，以及地平线副董事长陈黎明博士。接下来掌声有请各位嘉宾登台，有请。 同济大学汽车与能源学院教授 朱西产 朱西产 ：大家好。我来自同济大学汽车与能源学院。这次这一part的论坛谈的是“出",
+          "source": "雷峰网",
+          "published": "2026-12-20T06:46:00+00:00",
+          "published_ts": 1797749160.0,
+          "category": "general"
+        },
+        {
+          "title": "neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行",
+          "link": "https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html",
+          "summary": "厉飚：各位来宾、各位行业伙伴们，大家好，我是来自智驾新程neueHCT的厉飚。很高兴今天能来到2026地平线技术生态大会，跟大家分享过去这段时间我们对于移动出行，以及智驾全球化的一些思考，还有我们所取得的一些阶段性成果。 今天我想围绕的主题是：以通用移动智能为底座，连接全球每一程美好出行。HCT定位是一家服务全球移动出行行业的科技公司。我们始终面向全球市场，向客户提供领先的智能辅助驾驶产品，帮助和支持我们的Tier 1以及OEM客户在全球范围内实现量产落地。 我们的使命是实现智能驾驶平权，让全球每一个人的出行更安全、更便捷。但要实现 AI 技术在物理世界落地的目标，光有好的算法和软件是不够的，这是我们过去深有体会的。我们必须建立一套跨场景、跨平台复用的完整技术栈，以及相应的服务能力。 HCT打造的这套完整技术栈经历了长期的沉淀跟市场的验证，总体归结为4个能力：第一，系统级的方案评估和认证，",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:54:00+00:00",
+          "published_ts": 1797738840.0,
+          "category": "general"
+        },
+        {
+          "title": "地平线黄畅：In China for China——酷睿程的智驾交付之路",
+          "link": "https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html",
+          "summary": "黄畅： 各位尊敬的嘉宾，可爱的观众们，大家下午好，我是黄畅，如主持人所介绍的，我有两个身份，一个是地平线联合创始人，2015年和余凯一起创立了地平线这家公司，在大多数时间里我都醉心于核心技术，包括软件和硬件领域的研发与创新。另一个身份是酷睿程CTO，在过去的一段时间里面，我的重心变成了如何和大众集团一起，去打造一个全新形态的交付型研发组织，既高效又克制，同时能够满足市场竞争的需求与客户的殷切期待，在这个过程中有许多收获和心得，也是借这个机会、这个场合和大家一起分享。 接下来我先简单介绍一下酷睿程成立的背景。酷睿程是一家比较特殊的公司，成立之初，大家往往带着一种特殊的眼光看待。在2023年这样一个特殊的背景下，疫情刚刚过去，国内的智能化、电动化市场蓬勃发展，正处在一个特殊的时期。 大众集团，尤其是大众中国，在国内拥有如此强大的阵营基础上，如何与本土创新的AI软硬结合公司携手，完成复杂的智驾方",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:52:00+00:00",
+          "published_ts": 1797738720.0,
+          "category": "general"
+        },
+        {
+          "title": "上汽大众傅强：站在科技与品质的交汇口",
+          "link": "https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html",
+          "summary": "傅强： 尊敬的余总、各位媒体朋友们，大家好。首先感谢余总邀请我参加本次地平线技术生态大会。今天我想分享的主题是：站在科技与品质的交汇口。 拿到议程时，我内心其实非常忐忑。因为今天来做分享的基本上都是技术专家，而大家从我的头衔也能看出，我来自营销领域，算是个“门外汉”，所以非常紧张。 其实，这种面对新领域的不确定感，对上汽大众而言也并不陌生。 差不多在6年前，第一代ID.系列产品就开始进入中国新能源市场，我们先后推出了ID.4 X、ID.6 X以及ID.3。那时我们就开始在探索，怎样才能让合资品牌快速跟上中国新能源市场的变化。 今天，我想借这个机会和大家聊一聊：上汽大众是从ID.系列开始如何实现智能化转型的？在转型之路上我们遇到了哪些困难？最终又是如何与地平线携手同行的？ 大家都知道，大众品牌一直非常重视品质和可靠性。用户买大众车，买的就是经过时间验证的品质以及安心。但中国市场变化实在太快了",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:48:00+00:00",
+          "published_ts": 1797738480.0,
+          "category": "general"
+        },
+        {
+          "title": "莎莎同款后，海尔洗衣机再发定制款小白鲨轻松洗衣房",
+          "link": "https://www.leiphone.com/category/industrynews/IY3ANXJWFhCjYs3o.html",
+          "summary": "家庭洗护消费正在从选购单台设备，转向追求系统化的场景解决方案。奥维云网消费者调研显示，超9成消费者有成套化配置意愿，但却难有真正能让人满意的方案。12月19日，海尔洗衣机联合央视新闻首发“莎莎定制款”小白鲨轻松洗衣房，将海尔全球品牌代言人孙颖莎专业、专注的运动员精神融入产品设计，以可成套、可加购的模块化场景方案回应不同家庭需求，让洗衣从家务变成轻松日常。 从单品驱动到可生长、可增购的洗护场景矩阵驱动，海尔洗衣机的进阶也将为海尔智家优化盈利结构提供新支点，并推动行业整体转向拼成套场景升级，推动用户体验持续向上。 从一台洗衣机，到一套可生长的轻松洗衣房 今年10月，海尔官宣全球品牌代言人孙颖莎，推出的“莎莎同款”洗衣机获得了不错的市场口碑。在此基础上，海尔洗衣机围绕成套统一、按需增购、专属细节等洗护场景趋势展开研发，并经网友共创，于12月迅速推出“莎莎定制款”小白鲨轻松洗衣房。这是行业首套以运",
+          "source": "雷峰网",
+          "published": "2026-12-20T03:23:00+00:00",
+          "published_ts": 1797736980.0,
+          "category": "general"
+        },
+        {
           "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
           "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -797,15 +986,6 @@
           "category": "general"
         },
         {
-          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-          "link": "https://www.qbitai.com/2026/12/517999.html",
-          "summary": "",
-          "source": "量子位",
-          "published": "2026-12-19T07:39:59+00:00",
-          "published_ts": 1797665999.0,
-          "category": "general"
-        },
-        {
           "title": "这家印度人工智能初创公司能否帮助消灭6种传染病？",
           "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
           "summary": "Froncort AI正在使用地理空间人工智能来帮助ASHA工作人员决定在哪里对患者进行结核病筛查、联系哪些人以及将样本送往何处。",
@@ -824,39 +1004,12 @@
           "category": "general"
         },
         {
-          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-          "link": "https://www.qbitai.com/2026/12/517993.html",
-          "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-          "source": "量子位",
-          "published": "2026-12-19T00:48:24+00:00",
-          "published_ts": 1797641304.0,
-          "category": "general"
-        },
-        {
           "title": "当然，人工智能无法制作《GTA VI》",
           "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
           "summary": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人们创作的。《侠盗猎车手6》是美国有史以来发布规模最大的电子游戏，它是一项巨大的技术成就，但也充满了精心设计的细节，使其……",
           "source": "The Verge AI",
           "published": "2026-12-19T00:45:16+00:00",
           "published_ts": 1797641116.0,
-          "category": "general"
-        },
-        {
-          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-          "link": "https://www.qbitai.com/2026/12/517995.html",
-          "summary": "未来数学论文的价值更多体现在叙事上",
-          "source": "量子位",
-          "published": "2026-12-19T00:44:48+00:00",
-          "published_ts": 1797641088.0,
-          "category": "general"
-        },
-        {
-          "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-          "link": "https://www.qbitai.com/2026/12/517989.html",
-          "summary": "编程成本暴降30%",
-          "source": "量子位",
-          "published": "2026-12-19T00:38:55+00:00",
-          "published_ts": 1797640735.0,
           "category": "general"
         },
         {
@@ -914,15 +1067,6 @@
           "category": "general"
         },
         {
-          "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-          "link": "https://www.qbitai.com/2026/12/517984.html",
-          "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-          "source": "量子位",
-          "published": "2026-12-18T14:40:25+00:00",
-          "published_ts": 1797604825.0,
-          "category": "general"
-        },
-        {
           "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
           "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "戏还得靠「懂人」来拍 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -941,129 +1085,12 @@
           "category": "general"
         },
         {
-          "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-          "link": "https://www.qbitai.com/2026/12/517972.html",
-          "summary": "大Bench理论是对的",
-          "source": "量子位",
-          "published": "2026-12-18T13:33:17+00:00",
-          "published_ts": 1797600797.0,
-          "category": "general"
-        },
-        {
-          "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-          "link": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
-          "summary": "要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告 7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌 8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认 今日头条 特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 12 月 17 日消息，近日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受采访。他转述美国国内的一种观点：如果美国不卖，中国“很快就能造出非常好的芯片”，并表",
-          "source": "雷峰网",
-          "published": "2026-12-18T10:48:00+00:00",
-          "published_ts": 1797590880.0,
-          "category": "general"
-        },
-        {
           "title": "TCS将使用DigiBOLT AI平台为马哈拉施特拉邦打造租赁门户网站",
           "link": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
           "summary": "TCS 的平台将涵盖房源搜索、文件管理和租金支付，同时向 MHADA 提供有关住房需求和入住情况的数据。",
           "source": "Analytics India Magazine",
           "published": "2026-12-18T10:15:50+00:00",
           "published_ts": 1797588950.0,
-          "category": "general"
-        },
-        {
-          "title": "给汽车智驾开会员，为什么让人这么别扭？",
-          "link": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "欢迎来到大订阅时代 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-18T10:03:36+00:00",
-          "published_ts": 1797588216.0,
-          "category": "general"
-        },
-        {
-          "title": "本周看什么 | 最近值得一看的 9 部作品",
-          "link": "https://sspai.com/post/120995",
-          "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文",
-          "source": "少数派",
-          "published": "2026-12-18T09:41:08+00:00",
-          "published_ts": 1797586868.0,
-          "category": "general"
-        },
-        {
-          "title": "Abyro Capital 甄选 4 家太空初创公司，并为其划拨 250 万美元的资金",
-          "link": "https://analyticsindiamag.com/ai-news/abyro-capital-picks-4-space-startups-earmarks-25-mn-fund",
-          "summary": "这家风险投资公司从100多家申请企业中选出了四家初创企业加入其Beacon计划，这些企业涉及卫星系统和太空运输领域。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-18T09:25:22+00:00",
-          "published_ts": 1797585922.0,
-          "category": "general"
-        },
-        {
-          "title": "Unimech在班加罗尔破土动工，兴建价值32亿卢比的半导体工厂",
-          "link": "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
-          "summary": "随着印度寻求加强其半导体供应链，这座位于班加罗尔的25万平方英尺的中心将增加制造能力。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-18T08:40:47+00:00",
-          "published_ts": 1797583247.0,
-          "category": "general"
-        },
-        {
-          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-          "link": "https://sspai.com/prime/story/inside-release-notes-261218",
-          "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-          "source": "少数派",
-          "published": "2026-12-18T08:08:34+00:00",
-          "published_ts": 1797581314.0,
-          "category": "general"
-        },
-        {
-          "title": "食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖",
-          "link": "https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html",
-          "summary": "12月17日，食品界“奥斯卡”天猫金麦奖在杭州揭晓，伊利、雀巢、可口可乐、良品铺子、康师傅、海天、人头马、八马、剑南春、美心10个品牌拿下2026年度最佳影响力大奖。 当天，淘宝天猫食品生鲜行业召开商家大会，备战2027年度天猫年货节。“年货节是食品销售最旺的季节。”淘宝天猫食品生鲜行业总经理董云鹏在会上表示，平台资源将向好品质、好服务、好价格的商品倾斜，通过数据洞察，帮助商家发现细分赛道，共同挖掘生意机会。 今年民生刚需和新鲜零食是增速显著的两大赛道。其中民生刚需品类成交增长稳健，不断走向健康化、便捷化、新场景，新鲜零食则异军突起，从线下火爆到线上。 与此同时，消费者的购物习惯也在悄然发生改变：从低频囤货转向高频小单、按需补货。食品行业面临新一轮消费趋势驱动的产品创新升级，从0糖0卡、低GI、高蛋白等健康食品，到小包装、定量装、试吃装的规格切换，再到代餐、健身、户外、预制、即食等新场景。",
-          "source": "雷峰网",
-          "published": "2026-12-18T07:34:00+00:00",
-          "published_ts": 1797579240.0,
-          "category": "general"
-        },
-        {
-          "title": "2026 年印度的深科技资金流向何方",
-          "link": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
-          "summary": "从1亿美元的空间技术轮融资到对量子计算和人工智能芯片的投资，投资者支持着那些致力于打造印度下一代技术的公司。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-18T07:14:30+00:00",
-          "published_ts": 1797578070.0,
-          "category": "general"
-        },
-        {
-          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "link": "https://sspai.com/post/119798",
-          "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-18T06:53:18+00:00",
-          "published_ts": 1797576798.0,
-          "category": "general"
-        },
-        {
-          "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
-          "link": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
-          "summary": "雷峰网独家获悉，亚马逊云科技（AWS）大中华区近期进行了以下组织架构与 L8 高管调整： 在负责人任命上，Tian Feng（田锋）将兼任企业新客拓展团队负责人，持续从那些处于 AWS 云计算旅程早期阶段的大型企业中挖掘新的增长点；Ken Shen（沈涛）将兼任中小企业区域和国际业务拓展团队负责人，以规模化服务中小企业并助力客户出海。 此外，AWS 还将新组建一支专职的“中国区域”团队，由 Danffer Ni（倪殿令）出任负责人。 在团队整合方面，合作伙伴主导区域团队将并入由 Ryan Yang 领导的客户获取中心；游戏技术与服务团队将并入 Chris So 领导的香港团队，以精简大中小游戏客户的服务流程；初创企业项目将并入 Alfonso Zhang（张志学）领导的 ISV & SUP 团队，为初创客户提供更一致的体验。 在业务条线归属上，由于上云迁移已成为常规销售模式，迁移业务拓展人",
-          "source": "雷峰网",
-          "published": "2026-12-18T06:10:00+00:00",
-          "published_ts": 1797574200.0,
-          "category": "general"
-        },
-        {
-          "title": "虚假求职面试导致1Password的客户数据泄露",
-          "link": "https://analyticsindiamag.com/ai-news/a-fake-job-interview-led-to-1passwords-customer-data-breach",
-          "summary": "根据1Password于12月17日发布的根本原因报告，攻击者访问了生产后端服务，并从两个数据库表中下载了选定的记录。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-18T05:29:02+00:00",
-          "published_ts": 1797571742.0,
-          "category": "general"
-        },
-        {
-          "title": "Anthropic 为 Claude 桌面应用程序带来语音听写和实时翻译功能",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
-          "summary": "Anthropic 还将 Claude 的听写功能支持的语言数量从 23 种增加到 60 种。Claude 还将功能扩展至印度",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-18T05:12:54+00:00",
-          "published_ts": 1797570774.0,
           "category": "general"
         }
       ]

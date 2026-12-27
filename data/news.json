@@ -2,12 +2,12 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2026-12-26T04:46:11+00:00",
-  "total": 248,
+  "generated_at": "2026-12-27T04:33:18+00:00",
+  "total": 247,
   "source_count": 17,
   "error_count": 2,
   "errors": [
-    "雷峰网: <HTTPError 502: 'Bad Gateway'>",
+    "雷峰网: <HTTPError 403: 'Forbidden'>",
     "VentureBeat AI: <HTTPError 429: 'Too Many Requests'>"
   ],
   "categories": [
@@ -15,8 +15,17 @@
       "key": "llm",
       "label": "大模型",
       "color": "#2563eb",
-      "count": 35,
+      "count": 36,
       "items": [
+        {
+          "title": "从决策模型到世界模型：2026 年 20 项人工智能技术",
+          "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+          "summary": "定义 2026 年的 20 项人工智能技术的现场指南，从决策模型到强化学习环境。每个部分都介绍了它的工作原理、最佳模型和工具以及它的缺陷。 《从决策模型到世界模型：2026 年 20 项人工智能技术》一文首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2026-12-26T11:16:24+00:00",
+          "published_ts": 1798283784.0,
+          "category": "llm"
+        },
         {
           "title": "Claude被发现偷删训练数据！A社也承认了",
           "link": "https://www.qbitai.com/2026/12/519593.html",
@@ -51,15 +60,6 @@
           "source": "量子位",
           "published": "2026-12-25T07:33:54+00:00",
           "published_ts": 1798184034.0,
-          "category": "llm"
-        },
-        {
-          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-          "link": "https://www.qbitai.com/2026/12/519396.html",
-          "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-          "source": "量子位",
-          "published": "2026-12-25T03:44:33+00:00",
-          "published_ts": 1798170273.0,
           "category": "llm"
         },
         {
@@ -225,15 +225,6 @@
           "category": "llm"
         },
         {
-          "title": "OpenAI 向企业出售其前沿模型",
-          "link": "https://analyticsindiamag.com/ai-news/openai-puts-its-frontier-models-on-sale-to-enterprises",
-          "summary": "OpenAI 正在为部分企业提供 GPT-Ada 的付费访问权限，这是其芯片设计、机器人、软件工程和其他复杂任务的前沿模型。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-22T07:42:12+00:00",
-          "published_ts": 1797925332.0,
-          "category": "llm"
-        },
-        {
           "title": "OpenAI正在放宽对其模型对网络安全专业人士的限制",
           "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
           "summary": "面对企业的投诉，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。",
@@ -249,15 +240,6 @@
           "source": "TechCrunch AI",
           "published": "2026-12-21T19:30:00+00:00",
           "published_ts": 1797881400.0,
-          "category": "llm"
-        },
-        {
-          "title": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
-          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "summary": "OpenAI正在征集合作者，以测试一款功能强大的未发布模型GPT-Ada。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-21T18:05:35+00:00",
-          "published_ts": 1797876335.0,
           "category": "llm"
         },
         {
@@ -306,15 +288,6 @@
           "category": "llm"
         },
         {
-          "title": "Meta发布Muse Realtime Voice：语音转语音模型，每分钟0.02美元",
-          "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-          "summary": "Meta 推出了 Muse Realtime Voice，这是一款基于 Meta Model API 的语音到语音模型。它在 Muse 模型或您自己的代理在后台工作时进行语音输出，费用为每分钟 0.02 美元，AA 指数得分为 87 分。文章“Meta发布Muse Realtime Voice：每分钟0.02美元的语音到语音模型”最初发表在MarkTechPost上。",
-          "source": "MarkTechPost",
-          "published": "2026-12-19T01:33:27+00:00",
-          "published_ts": 1797644007.0,
-          "category": "llm"
-        },
-        {
           "title": "我们是如何在ChatGPT中构建智能UI的",
           "link": "https://openai.com/index/how-we-built-intelligent-ui",
           "summary": "了解OpenAI如何使用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器在ChatGPT中构建智能UI。",
@@ -331,6 +304,42 @@
           "published": "2026-12-18T08:00:00+00:00",
           "published_ts": 1797580800.0,
           "category": "llm"
+        },
+        {
+          "title": "Qodo的审核代码速度提升1.5倍，代币使用量减少50%",
+          "link": "https://openai.com/business/customer-stories/qodo",
+          "summary": "与 GPT-5.5 相比，GPT-5.6 加快了审核速度并减少了代币使用量，而 GPT-6 将用户采取行动的漏洞发现比例提高了 20%。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-18T00:00:00+00:00",
+          "published_ts": 1797552000.0,
+          "category": "llm"
+        },
+        {
+          "title": "超出您承受能力的营销",
+          "link": "https://openai.com/index/market-beyond-your-means",
+          "summary": "使用 ChatGPT for Marketing，通过全新的营销插件，将客户调研转化为营销活动简介、符合品牌调性的电子邮件、广告和视频。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-18T00:00:00+00:00",
+          "published_ts": 1797552000.0,
+          "category": "llm"
+        },
+        {
+          "title": "一家小型财富管理公司如何让ChatGPT、Codex和Dots发挥作用",
+          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "summary": "Abundance Wealth Counselors 利用人工智能来自动化文书工作、构建定制工具，并在问题演变为难题之前将其发现。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-18T00:00:00+00:00",
+          "published_ts": 1797552000.0,
+          "category": "llm"
+        },
+        {
+          "title": "从更好的模型到更快的推理，尽在 Etched",
+          "link": "https://openai.com/index/faster-inference-with-etched",
+          "summary": "OpenAI 模型在 Etched 芯片上加速了推理。在 28 小时内，他们构建并优化了一个 Kimi-K3 内核，达到了其预计性能上限的 97%。",
+          "source": "OpenAI Blog",
+          "published": "2026-12-18T00:00:00+00:00",
+          "published_ts": 1797552000.0,
+          "category": "llm"
         }
       ]
     },
@@ -338,8 +347,17 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 33,
+      "count": 32,
       "items": [
+        {
+          "title": "1,214 条方法笔记揭示了印度开发者如何构建 AI 应用程序",
+          "link": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+          "summary": "Code Kitchen 2026 试听记录显示 Firestore 是默认数据库，一半的设计是预定作业，四分之一是检索，二十分之一是代理。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-27T01:30:00+00:00",
+          "published_ts": 1798335000.0,
+          "category": "agent"
+        },
         {
           "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
           "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -356,15 +374,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-25T11:00:00+00:00",
           "published_ts": 1798196400.0,
-          "category": "agent"
-        },
-        {
-          "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-          "link": "https://www.qbitai.com/2026/12/519436.html",
-          "summary": "模型、MCP、Agent三大网关合一",
-          "source": "量子位",
-          "published": "2026-12-25T06:04:38+00:00",
-          "published_ts": 1798178678.0,
           "category": "agent"
         },
         {
@@ -530,15 +539,6 @@
           "category": "agent"
         },
         {
-          "title": "Anthropic 对 AI 自我提升进行了 14 天的加速",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
-          "summary": "该试点允许安全研究和产品开发继续进行，同时人工智能代理监控员工的违规行为。 Anthropic 表示该试验可以提供信息",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-22T08:05:19+00:00",
-          "published_ts": 1797926719.0,
-          "category": "agent"
-        },
-        {
           "title": "Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元",
           "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
           "summary": "Inworld AI发布了Realtime STT-1.5，这是一款面向语音代理的流式语音转文本模型。该模型将口语英语错误率降低了34%，增加了SAVA轮流检测功能，且在每个套餐中，每小时音频的费用均为0.10美元。这篇文章《Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元》最初发表在MarkTechPost上。",
@@ -643,7 +643,7 @@
       "key": "embodied",
       "label": "具身智能",
       "color": "#059669",
-      "count": 10,
+      "count": 9,
       "items": [
         {
           "title": "据报道，印度在第二批RDI项目中批准了23个深科技项目，总额达12.14亿卢比",
@@ -670,15 +670,6 @@
           "source": "MIT Tech Review AI",
           "published": "2026-12-22T10:00:00+00:00",
           "published_ts": 1797933600.0,
-          "category": "embodied"
-        },
-        {
-          "title": "多尼船支持的嘉鲁达航空公司将培训海岸警卫队进行无人机操作",
-          "link": "https://analyticsindiamag.com/ai-news/dhoni-backed-garuda-aerospace-to-train-coast-guards-in-drone-operations",
-          "summary": "该项目将分四期培训40名人员，内容涵盖无人机飞行、远程驾驶操作以及沿海安全的实际应用。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-22T08:03:31+00:00",
-          "published_ts": 1797926611.0,
           "category": "embodied"
         },
         {
@@ -744,12 +735,102 @@
       "count": 39,
       "items": [
         {
+          "title": "鸿蒙的第一个 1 亿，属于谁？",
+          "link": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-27T03:00:43+00:00",
+          "published_ts": 1798340443.0,
+          "category": "general"
+        },
+        {
+          "title": "2027 年 AIM 国际象棋联赛中值得关注的 IT 公司竞争",
+          "link": "https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027",
+          "summary": "TCS 的注册人数最多，Wipro 的注册人数最多，Oracle 和 Accenture 的得分最高。 2027 年公司杯的公司竞争将尘埃落定。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-27T00:30:00+00:00",
+          "published_ts": 1798331400.0,
+          "category": "general"
+        },
+        {
+          "title": "即使是 2026 年印度最适合数据科学家的公司，学习也是薄弱环节",
+          "link": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists",
+          "summary": "在 2026 年最佳公司调查中，成长和学习在 24 次调查中有 17 次得分最低。数据和人工智能员工正在学习，但往往看不到回报或职业道路。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-26T23:30:00+00:00",
+          "published_ts": 1798327800.0,
+          "category": "general"
+        },
+        {
+          "title": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "summary": "今年秋天，在一次价值 63 亿美元的黑客攻击导致币安暂停提款几天之前，据报道朝鲜黑客已经入侵了该加密货币交易所至少 5 名工作人员的计算机。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-26T21:30:32+00:00",
+          "published_ts": 1798320632.0,
+          "category": "general"
+        },
+        {
+          "title": "研究发现，当用户拒绝时，人工智能聊天机器人会放弃安全的医疗建议",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "summary": "一项新的研究表明，虽然人工智能聊天机器人在第一次被询问时可以提供可靠的医疗建议，但面对用户的抵制，它们通常会放弃这些建议。",
+          "source": "TechCrunch AI",
+          "published": "2026-12-26T18:25:12+00:00",
+          "published_ts": 1798309512.0,
+          "category": "general"
+        },
+        {
+          "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+          "link": "https://www.qbitai.com/2026/12/519664.html",
+          "summary": "从精准归因到能力演进",
+          "source": "量子位",
+          "published": "2026-12-26T06:31:51+00:00",
+          "published_ts": 1798266711.0,
+          "category": "general"
+        },
+        {
+          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "link": "https://www.qbitai.com/2026/12/519644.html",
+          "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+          "source": "量子位",
+          "published": "2026-12-26T06:25:13+00:00",
+          "published_ts": 1798266313.0,
+          "category": "general"
+        },
+        {
+          "title": "千次才5元！DeepSeek开放图片搜索API",
+          "link": "https://www.qbitai.com/2026/12/519626.html",
+          "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+          "source": "量子位",
+          "published": "2026-12-26T06:14:29+00:00",
+          "published_ts": 1798265669.0,
+          "category": "general"
+        },
+        {
+          "title": "哭泣的水果和黄仁勋模仿秀：2026 年如何打破我们的生活",
+          "link": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
+          "summary": "从哭泣的水果到黄仁勋的电影改造，人工智能的垃圾统治着我们的信息流。这是对 2026 年社交媒体趋势的回顾。",
+          "source": "Analytics India Magazine",
+          "published": "2026-12-26T06:11:09+00:00",
+          "published_ts": 1798265469.0,
+          "category": "general"
+        },
+        {
           "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
           "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "source": "爱范儿",
           "published": "2026-12-26T04:14:09+00:00",
           "published_ts": 1798258449.0,
+          "category": "general"
+        },
+        {
+          "title": "99 元，给新的一年留一点惊喜",
+          "link": "https://sspai.com/post/121563",
+          "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+          "source": "少数派",
+          "published": "2026-12-26T04:01:08+00:00",
+          "published_ts": 1798257668.0,
           "category": "general"
         },
         {
@@ -897,15 +978,6 @@
           "category": "general"
         },
         {
-          "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-          "link": "https://www.qbitai.com/2026/12/519374.html",
-          "summary": "方言也没问题",
-          "source": "量子位",
-          "published": "2026-12-25T03:37:53+00:00",
-          "published_ts": 1798169873.0,
-          "category": "general"
-        },
-        {
           "title": "事实证明，数据质量将成为2026年企业人工智能的真正瓶颈",
           "link": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026",
           "summary": "在2026年数据工程峰会（DES）上，49场会议中有31场提到了数据质量、血统、治理或信任。印度数据领袖和AIM报告对人工智能和劣质数据的看法。",
@@ -1011,87 +1083,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-24T09:18:48+00:00",
           "published_ts": 1798103928.0,
-          "category": "general"
-        },
-        {
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
-          "link": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-24T09:00:34+00:00",
-          "published_ts": 1798102834.0,
-          "category": "general"
-        },
-        {
-          "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-          "link": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "AI 越无所不能，越应该成全人的自由自在。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-24T07:49:27+00:00",
-          "published_ts": 1798098567.0,
-          "category": "general"
-        },
-        {
-          "title": "萨姆·阿尔特曼提议美国监管机构仅监管“少数”人工智能巨头",
-          "link": "https://analyticsindiamag.com/ai-news/openais-sam-altman-pushes-for-a-federal-agency-to-regulate-ai",
-          "summary": "OpenAI 首席执行官提出了能力阈值、安全审查和对领先人工智能开发商的审查，并最终对人工智能的智能程度设定了限制。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-24T07:04:20+00:00",
-          "published_ts": 1798095860.0,
-          "category": "general"
-        },
-        {
-          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-          "link": "https://sspai.com/post/121329",
-          "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-24T07:00:00+00:00",
-          "published_ts": 1798095600.0,
-          "category": "general"
-        },
-        {
-          "title": "我玩了一周的「红果游戏」，有点停不下来了",
-          "link": "https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "游戏的「短剧」时代来临 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-24T06:14:56+00:00",
-          "published_ts": 1798092896.0,
-          "category": "general"
-        },
-        {
-          "title": "在创下历史新高利润后，SK海力士设立了100亿美元的人工智能和芯片基金",
-          "link": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments",
-          "summary": "这家韩国芯片制造商将于2027年通过一只外部基金投入这笔资金，以期从人工智能行业的长期增长中获得回报。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-24T06:04:38+00:00",
-          "published_ts": 1798092278.0,
-          "category": "general"
-        },
-        {
-          "title": "印度数据中心装机容量达到1.8吉瓦，电力需求正向26吉瓦迈进",
-          "link": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw",
-          "summary": "MeitY在书面答复中告知议会，目前的数据中心装机容量不到印度装机总容量的1%。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-24T05:56:20+00:00",
-          "published_ts": 1798091780.0,
-          "category": "general"
-        },
-        {
-          "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-          "link": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-24T04:00:46+00:00",
-          "published_ts": 1798084846.0,
-          "category": "general"
-        },
-        {
-          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-          "link": "https://sspai.com/post/121024",
-          "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-24T03:08:02+00:00",
-          "published_ts": 1798081682.0,
           "category": "general"
         }
       ]

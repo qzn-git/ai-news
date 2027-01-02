@@ -2,8 +2,8 @@
   "title": "AI 日报",
   "subtitle": "大模型 · 智能体 · 具身智能",
   "description": "每天自动聚合大模型、智能体与具身智能领域的AI资讯",
-  "generated_at": "2027-01-01T05:36:09+00:00",
-  "total": 220,
+  "generated_at": "2027-01-02T04:59:29+00:00",
+  "total": 219,
   "source_count": 17,
   "error_count": 2,
   "errors": [
@@ -17,6 +17,42 @@
       "color": "#2563eb",
       "count": 37,
       "items": [
+        {
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "link": "https://www.qbitai.com/2027/01/520632.html",
+          "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+          "source": "量子位",
+          "published": "2027-01-01T14:33:22+00:00",
+          "published_ts": 1798814002.0,
+          "category": "llm"
+        },
+        {
+          "title": "什么是蒸馏攻击？它如何运作和防御",
+          "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+          "summary": "蒸馏攻击未经许可复制人工智能模型的能力。有人向模型发送大量提示，保存答案并根据它们训练竞争对手的模型。本指南解释了它的工作原理、报告的活动有多大以及防御失败的地方。什么是蒸馏攻击？它的工作原理和防御首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2027-01-01T12:28:34+00:00",
+          "published_ts": 1798806514.0,
+          "category": "llm"
+        },
+        {
+          "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+          "link": "https://www.qbitai.com/2027/01/520603.html",
+          "summary": "16张卡单月抠出10万利润",
+          "source": "量子位",
+          "published": "2027-01-01T08:22:55+00:00",
+          "published_ts": 1798791775.0,
+          "category": "llm"
+        },
+        {
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "link": "https://www.qbitai.com/2027/01/520518.html",
+          "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+          "source": "量子位",
+          "published": "2027-01-01T07:35:00+00:00",
+          "published_ts": 1798788900.0,
+          "category": "llm"
+        },
         {
           "title": "CMU 的潜在空间编程将 MiniMax-H3 的物理智商提升至 64.9%",
           "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
@@ -45,48 +81,12 @@
           "category": "llm"
         },
         {
-          "title": "清华三兄弟：Skydive还需要更本质的创新",
-          "link": "https://www.qbitai.com/2026/12/520348.html",
-          "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-          "source": "量子位",
-          "published": "2026-12-31T07:40:32+00:00",
-          "published_ts": 1798702832.0,
-          "category": "llm"
-        },
-        {
           "title": "SpaceX 试图训练 Grok 学习 100 万个 Claude 编码示例：报告",
           "link": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
           "summary": "据报道，SpaceX 工程师使用 Anthropic 的 Claude 输出来训练 Grok 的编码模型，尽管 Anthropic 已承诺租赁高达 1205 亿美元",
           "source": "Analytics India Magazine",
           "published": "2026-12-31T06:40:07+00:00",
           "published_ts": 1798699207.0,
-          "category": "llm"
-        },
-        {
-          "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-          "link": "https://www.qbitai.com/2026/12/520322.html",
-          "summary": "连10后都进命题组了",
-          "source": "量子位",
-          "published": "2026-12-31T06:30:02+00:00",
-          "published_ts": 1798698602.0,
-          "category": "llm"
-        },
-        {
-          "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-          "link": "https://www.qbitai.com/2026/12/520277.html",
-          "summary": "",
-          "source": "量子位",
-          "published": "2026-12-31T03:41:23+00:00",
-          "published_ts": 1798688483.0,
-          "category": "llm"
-        },
-        {
-          "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-          "link": "https://www.qbitai.com/2026/12/520260.html",
-          "summary": "让前沿模型真正服务于生产",
-          "source": "量子位",
-          "published": "2026-12-31T03:16:53+00:00",
-          "published_ts": 1798687013.0,
           "category": "llm"
         },
         {
@@ -252,12 +252,12 @@
           "category": "llm"
         },
         {
-          "title": "热门待办事项应用程序Things现已与ChatGPT和Claude兼容",
-          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "summary": "用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。",
-          "source": "TechCrunch AI",
-          "published": "2026-12-24T15:00:00+00:00",
-          "published_ts": 1798124400.0,
+          "title": "满足 2027 年新技术法规",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "summary": "截至目前，许多州的人工智能和社交媒体用户都生活在新的规则之下，这些规则旨在限制在线心理健康危害、能源成本上涨、未公开的人工智能深度假货等。这些法律包括禁止儿童使用算法社交媒体、要求前沿人工智能模型公司保持透明度，以及限制人工智能 [...]",
+          "source": "The Verge AI",
+          "published": "2026-12-23T22:19:03+00:00",
+          "published_ts": 1798064343.0,
           "category": "llm"
         },
         {
@@ -356,7 +356,7 @@
       "key": "agent",
       "label": "智能体",
       "color": "#7c3aed",
-      "count": 23,
+      "count": 21,
       "items": [
         {
           "title": "人工智能编码代理时代的到来",
@@ -404,15 +404,6 @@
           "category": "agent"
         },
         {
-          "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-          "link": "https://www.qbitai.com/2026/12/520306.html",
-          "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
-          "source": "量子位",
-          "published": "2026-12-31T05:21:39+00:00",
-          "published_ts": 1798694499.0,
-          "category": "agent"
-        },
-        {
           "title": "Coforge 部署 20 多个人工智能代理来自动化客户服务工作流程",
           "link": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform",
           "summary": "扩展后的平台涵盖研究、可访问性审核和设计验证，Coforge 声称原型设计速度提高了 50%。",
@@ -446,15 +437,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-30T07:34:05+00:00",
           "published_ts": 1798616045.0,
-          "category": "agent"
-        },
-        {
-          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-          "link": "https://sspai.com/post/121914",
-          "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文",
-          "source": "少数派",
-          "published": "2026-12-29T23:54:14+00:00",
-          "published_ts": 1798588454.0,
           "category": "agent"
         },
         {
@@ -574,12 +556,12 @@
       "count": 11,
       "items": [
         {
-          "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-          "link": "https://www.qbitai.com/2026/12/520317.html",
-          "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-          "source": "量子位",
-          "published": "2026-12-31T05:28:39+00:00",
-          "published_ts": 1798694919.0,
+          "title": "物理人工智能的重要一年伴随着可能放缓的警告信号",
+          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "summary": "值得关注的物理人工智能趋势正在重塑工作、战争和机器人供应链。",
+          "source": "Ars Technica AI",
+          "published": "2027-01-01T12:00:59+00:00",
+          "published_ts": 1798804859.0,
           "category": "embodied"
         },
         {
@@ -681,6 +663,96 @@
       "count": 40,
       "items": [
         {
+          "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+          "link": "https://sspai.com/post/121503",
+          "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+          "source": "少数派",
+          "published": "2027-01-02T03:02:27+00:00",
+          "published_ts": 1798858947.0,
+          "category": "general"
+        },
+        {
+          "title": "普劳德说黑客可能已经访问了你的私人录音和对话",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "summary": "有人用 Plaud AI 录音机给你录音过吗？黑客现在可能拥有您所说内容的完整录音、转录和/或人工智能摘要。普劳德刚刚宣布了一起数据泄露事件，一名黑客实际上访问了数据。 Plaud 是最受欢迎的独立品牌之一 [...]",
+          "source": "The Verge AI",
+          "published": "2027-01-01T21:55:18+00:00",
+          "published_ts": 1798840518.0,
+          "category": "general"
+        },
+        {
+          "title": "如果您坚持使用社交媒体，如何重新控制您的信息流",
+          "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "summary": "退出社交媒体说起来容易做起来难。但是，如果您厌倦了自己的提要并且不准备完全放弃社交媒体，您可以采取措施回收您的提要并使其再次为您服务。",
+          "source": "TechCrunch AI",
+          "published": "2027-01-01T18:00:00+00:00",
+          "published_ts": 1798826400.0,
+          "category": "general"
+        },
+        {
+          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "summary": "Anthropic 表示，两年多来，它“无意”将 Claude 的聊天标题和位置数据发送到第三方欺诈预防平台 Sift。正如 Axios 和 Business Insider 早些时候报道的那样，Anthropic 在周五的更新中写道，“Sift 不需要所有这些数据，我们不应该发送这些数据”。 Sift 的网站说 […]",
+          "source": "The Verge AI",
+          "published": "2027-01-01T16:56:47+00:00",
+          "published_ts": 1798822607.0,
+          "category": "general"
+        },
+        {
+          "title": "Sabi 推出 Nimbus-1，一款具有 0.5 pF 输入的非接触式 EEG 芯片",
+          "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+          "summary": "Sabi 详细介绍了 Nimbus-1，这是一种非接触式脑电图芯片，无需凝胶即可通过头发读取大脑信号。其 0.5 pF 输入电容比 TI 的 ADS1299 低 40 倍，但该公司尚未公布人体记录。 Sabi 推出 Nimbus-1，这是一款具有 0.5 pF 输入的非接触式 EEG 芯片，该文章首先出现在 MarkTechPost 上。",
+          "source": "MarkTechPost",
+          "published": "2027-01-01T13:30:39+00:00",
+          "published_ts": 1798810239.0,
+          "category": "general"
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "link": "https://sspai.com/post/122079",
+          "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文",
+          "source": "少数派",
+          "published": "2027-01-01T09:00:00+00:00",
+          "published_ts": 1798794000.0,
+          "category": "general"
+        },
+        {
+          "title": "把AI训疯的研究，顶会ICLR给全满分",
+          "link": "https://www.qbitai.com/2027/01/520618.html",
+          "summary": "岁月静好的数据也能训出“降临派”AI。",
+          "source": "量子位",
+          "published": "2027-01-01T08:24:00+00:00",
+          "published_ts": 1798791840.0,
+          "category": "general"
+        },
+        {
+          "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+          "link": "https://www.qbitai.com/2027/01/520542.html",
+          "summary": "刚道歉又翻车了……",
+          "source": "量子位",
+          "published": "2027-01-01T07:36:24+00:00",
+          "published_ts": 1798788984.0,
+          "category": "general"
+        },
+        {
+          "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+          "link": "https://www.qbitai.com/2027/01/520502.html",
+          "summary": "每天摄入的热量少了，身体里的什么变了？",
+          "source": "量子位",
+          "published": "2027-01-01T07:33:15+00:00",
+          "published_ts": 1798788795.0,
+          "category": "general"
+        },
+        {
+          "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+          "link": "https://www.qbitai.com/2027/01/520456.html",
+          "summary": "Siri这下怕是真要提前退休了。",
+          "source": "量子位",
+          "published": "2027-01-01T07:31:09+00:00",
+          "published_ts": 1798788669.0,
+          "category": "general"
+        },
+        {
           "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
           "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -714,6 +786,15 @@
           "source": "The Verge AI",
           "published": "2026-12-31T22:50:12+00:00",
           "published_ts": 1798757412.0,
+          "category": "general"
+        },
+        {
+          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+          "link": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "纯纯回旋镖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "published": "2026-12-31T22:42:08+00:00",
+          "published_ts": 1798756928.0,
           "category": "general"
         },
         {
@@ -897,15 +978,6 @@
           "category": "general"
         },
         {
-          "title": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "summary": "克劳德版本的 Google 文档非常有意义。如果您在工作中花了很多时间与 Claude 在一起，而且我知道有人这样做，那么为什么不在聊天机器人旁边有一个方便的地方来构建可共享文档呢？但当我尝试在 […] 上使用克劳德的办公套件时，有一些棘手的事情困扰着我。",
-          "source": "The Verge AI",
-          "published": "2026-12-30T16:07:27+00:00",
-          "published_ts": 1798646847.0,
-          "category": "general"
-        },
-        {
           "title": "如何让 Google 文档中的 AI 弹出窗口消失",
           "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
           "summary": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。",
@@ -933,15 +1005,6 @@
           "category": "general"
         },
         {
-          "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-          "link": "https://www.qbitai.com/2026/12/520243.html",
-          "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-          "source": "量子位",
-          "published": "2026-12-30T13:32:06+00:00",
-          "published_ts": 1798637526.0,
-          "category": "general"
-        },
-        {
           "title": "印度人工智能在 2026 年筹集了 17 亿美元，让大多数初创公司遭遇冷落",
           "link": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
           "summary": "2026 年，印度的人工智能初创公司吸引了至少四年来最高的资本流入，但资金投入的交易却少得多。这是生态系统的标志",
@@ -957,87 +1020,6 @@
           "source": "Analytics India Magazine",
           "published": "2026-12-30T11:59:08+00:00",
           "published_ts": 1798631948.0,
-          "category": "general"
-        },
-        {
-          "title": "研究显示，人工智能艺术家在六个月内失去了 66% 的 Spotify 听众",
-          "link": "https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months",
-          "summary": "随着Spotify加大力度遏制人工智能垃圾内容，18位人工智能音乐人的月度听众总数在6月至12月期间下降了66%。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T11:37:10+00:00",
-          "published_ts": 1798630630.0,
-          "category": "general"
-        },
-        {
-          "title": "Code Kitchen 2026 年试镜向建筑商透露了 2027 年的哪些信息",
-          "link": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-lessons-for-builders-2027",
-          "summary": "11,660 名报名者和 1,358 份试镜笔记显示了《Code Kitchen》吸引了哪些人、他们何时申请以及该节目测试了 2026 年很少有参赛者练习的技能。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T11:30:00+00:00",
-          "published_ts": 1798630200.0,
-          "category": "general"
-        },
-        {
-          "title": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能",
-          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-          "summary": "去年在 Pixel 10 上首次亮相后，谷歌现在取消了旨在帮助您拍摄更好照片的相机教练功能。谷歌在发给 Pixel 用户的电子邮件中表示，Camera Coach 将于 1 月 31 日自动从 Pixel 10 和 Pixel 11 设备上的相机应用程序中删除，[...]",
-          "source": "The Verge AI",
-          "published": "2026-12-30T11:00:48+00:00",
-          "published_ts": 1798628448.0,
-          "category": "general"
-        },
-        {
-          "title": "17 分钟内 3.63 Cr 消失：Jio 支付银行遭受网络攻击",
-          "link": "https://analyticsindiamag.com/ai-news/jio-financial-flags-vendor-system-cyber-incident-at-jio-payments-bank",
-          "summary": "Jio Financial Services确认其全资子公司Jio Payments Bank发生一起网络安全事件，此前有报道称发生了一起网络欺诈事件，涉案金额达3.63亿卢比。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T10:20:26+00:00",
-          "published_ts": 1798626026.0,
-          "category": "general"
-        },
-        {
-          "title": "华为2026年收入将创历史新高1500亿美元",
-          "link": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
-          "summary": "华为Atlas 950集群现已规模化服务AI开发者，公司目标2027年Ascend芯片出货量超过200万颗",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T10:14:05+00:00",
-          "published_ts": 1798625645.0,
-          "category": "general"
-        },
-        {
-          "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-          "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "国产实时交互 AI 又进化了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "published": "2026-12-30T09:41:53+00:00",
-          "published_ts": 1798623713.0,
-          "category": "general"
-        },
-        {
-          "title": "Rigetti 在班加罗尔的 C-DAC 安装 108 量子位量子计算机",
-          "link": "https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru",
-          "summary": "班加罗尔的部署标志着印度量子计划的一个里程碑，C-DAC 接受该系统投入运营。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T09:37:48+00:00",
-          "published_ts": 1798623468.0,
-          "category": "general"
-        },
-        {
-          "title": "怀疑经理的数据科学家也怀疑自己在公司的未来",
-          "link": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
-          "summary": "Best Firm 2026 调查数据显示，如果管理者忽视了基本习惯，数据和 AI 员工就不太确定留在公司会对自己的职业生涯有所帮助。",
-          "source": "Analytics India Magazine",
-          "published": "2026-12-30T09:30:00+00:00",
-          "published_ts": 1798623000.0,
-          "category": "general"
-        },
-        {
-          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-          "link": "https://sspai.com/post/121517",
-          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-          "source": "少数派",
-          "published": "2026-12-30T09:00:14+00:00",
-          "published_ts": 1798621214.0,
           "category": "general"
         }
       ]
